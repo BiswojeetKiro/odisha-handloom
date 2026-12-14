@@ -103,7 +103,7 @@
         <div class="rv">${eyebrow(s.eyebrow)}<h2>${esc(s.title)}</h2><p class="lead">${esc(s.text)}</p><ul class="ticks">${(s.bullets || []).map(b => `<li>${esc(b)}</li>`).join("")}</ul>${s.linkLabel ? `<a class="more" href="${url(s.link)}">${esc(s.linkLabel)}</a>` : ""}</div></div></section>`,
     heritage: s => `<div class="temple" aria-hidden="true"></div><section class="band heritage"><div class="wrap split"><div class="rv">${eyebrow(s.eyebrow)}<h2>${esc(s.title)}</h2><p class="lead">${esc(s.text)}</p>
         <div class="legend">${(s.colours || []).map(c => `<span><i style="background:${esc(c.hex)}"></i>${esc(c.name)}: ${esc(c.meaning)}</span>`).join("")}</div></div>
-        <div class="rv">${shawlArt(s.colours || [])}<figcaption style="color:rgba(247,242,232,.55)">Artwork inspired by the geometric embroidery; not a photograph of a shawl.</figcaption></div></div></section><div class="temple flip" aria-hidden="true"></div>`,
+        <div class="rv">${weaveArt(s.colours || [])}<figcaption style="color:rgba(247,242,232,.55)">Artwork: the tussar cocoon and its stalk, our striped weaves and the temple border on our eri stole.</figcaption></div></div></section><div class="temple flip" aria-hidden="true"></div>`,
     features: s => `<section class="band"><div class="wrap">${head(s)}<div class="features">${(s.items || []).map((f, i) => `<div class="feature rv"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">${icons[i % icons.length]}</svg><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p></div>`).join("")}</div></div></section>`,
     gallery: s => `<section class="band tint"><div class="wrap">${head(s)}<div class="gallery">${(s.images || []).map(g => `<figure class="rv"><button type="button" data-zoom="${url(g.image)}" aria-label="Enlarge ${esc(g.caption)}"><img src="${url(g.image)}" alt="${esc(g.caption)}" loading="lazy"></button><figcaption>${esc(g.caption)}</figcaption></figure>`).join("")}</div></div></section>`,
     enquiry: s => `<section class="band" id="enquiry"><div class="wrap enquiry"><div class="rv">${eyebrow(s.eyebrow)}<h2>${esc(s.title)}</h2><p class="lead">${esc(s.text)}</p>${contactLines()}</div><div class="rv">${enquiryForm()}</div></div></section>`,
@@ -117,17 +117,21 @@
     banner: s => `<section class="pagehead"><div>${eyebrow(s.eyebrow)}<h2>${esc(s.title)}</h2><p>${esc(s.text)}</p>${s.linkLabel ? `<a class="btn ghost" style="color:inherit;border-color:currentColor" href="${url(s.link)}">${esc(s.linkLabel)}</a>` : ""}</div><figure><img src="${url(s.image)}" alt="" loading="lazy"></figure></section>`
   };
 
-  function shawlArt(colours) {
+  // cocoon on its stalk, a striped weave, and the temple border: drawn in the colours listed beside it
+  function weaveArt(colours) {
     const c = i => esc(colours[i % (colours.length || 1)]?.hex || "#d8b878");
-    let out = "";
-    [40, 130, 220].forEach((y, row) => {
-      for (let i = 0; i < 9; i++) {
-        const x = 20 + i * 62;
-        out += `<path d="M${x} ${y + 60} L${x + 31} ${y} L${x + 62} ${y + 60}" stroke="${c(row)}"/><path d="M${x + 14} ${y + 60} L${x + 31} ${y + 27} L${x + 48} ${y + 60}" stroke="${c(row + 1)}"/><path d="M${x + 31} ${y + 42} l8 9 -8 9 -8 -9z" stroke="${c(row + 2)}"/>`;
-      }
-      out += `<line x1="20" y1="${y + 68}" x2="578" y2="${y + 68}" stroke="${c(row + 2)}"/><line x1="20" y1="${y + 74}" x2="578" y2="${y + 74}" stroke="${c(row)}"/>`;
-    });
-    return `<svg class="shawl" viewBox="0 0 600 320" aria-label="Geometric embroidery pattern in green, yellow and red"><rect width="600" height="320" fill="#efe7d4"/><g fill="none" stroke-width="3.5">${out}</g></svg>`;
+    let top = "", cloth = "", border = "";
+    for (let i = 0; i < 9; i++) {
+      const x = 20 + i * 62, m = x + 31;
+      top += `<path d="M${m} 28V46" stroke="${c(1)}"/><circle cx="${m}" cy="51" r="5" stroke="${c(1)}"/><ellipse cx="${m}" cy="78" rx="16" ry="22" stroke="${c(0)}"/><ellipse cx="${m}" cy="78" rx="8" ry="13" stroke="${c(0)}"/><path d="M${m} 72l6 6-6 6-6-6z" stroke="${c(1)}"/>`;
+      border += `<path d="M${x + 2} 272H${x + 12}V258H${x + 19}V246Q${x + 22} 228 ${m} 219Q${x + 40} 228 ${x + 43} 246V258H${x + 50}V272H${x + 60}" stroke="${c(2)}"/><path d="M${x + 25} 272V259Q${m} 246 ${x + 37} 259V272" stroke="${c(2)}"/><circle cx="${m}" cy="212" r="3.5" stroke="${c(2)}"/>`;
+    }
+    for (let x = 36; x < 578; x += 31) cloth += `<path d="M${x} 118V188" stroke="${c(1)}" stroke-width="1.2" opacity=".55"/>`;
+    [[124, 0, 7], [138, 1, 2], [152, 0, 7], [181, 0, 7]].forEach(([y, k, w]) => cloth += `<path d="M20 ${y}H578" stroke="${c(k)}" stroke-width="${w}"/>`);
+    [[166, "26 5 9 4"], [194, "14 4 30 6"]].forEach(([y, d]) => cloth += `<path d="M20 ${y}H578" stroke="#2b2a33" stroke-width="3" stroke-dasharray="${d}"/>`);
+    let dots = "";
+    for (let x = 24; x <= 576; x += 16) dots += `<circle cx="${x}" cy="291" r="2.6" fill="${c(2)}" stroke="none"/>`;
+    return `<svg class="shawl" viewBox="0 0 600 320" role="img" aria-label="Tussar cocoons on their stalks, a striped weave and a temple border"><rect width="600" height="320" fill="#efe7d4"/><g fill="none" stroke-width="3">${`<path d="M20 28Q160 20 300 28T578 28" stroke="${c(1)}"/>`}${top}${cloth}${border}<path d="M20 281H578M20 301H578" stroke="${c(2)}"/>${dots}</g></svg>`;
   }
 
   /* ---------- fabric studio: every weave rendered into furnished rooms ---------- */
@@ -230,7 +234,7 @@
       return `<div class="wrap crumbs"><a href="index.html">Home</a> / <a href="craft.html">The craft</a> / ${esc(f.name)}</div>
         <section class="band"><div class="wrap split"><div>${eyebrow(f.local)}<h1>${esc(f.name)}</h1><p class="lead"><em>${esc(f.tagline)}.</em></p><p>${esc(f.story)}</p>
           <ul class="ticks">${(f.traits || []).map(t => `<li>${esc(t)}</li>`).join("")}</ul><p><strong>Best for:</strong> ${esc(f.uses)}</p></div>
-          <figure>${f.image ? `<img src="${url(f.image)}" alt="${esc(f.name)}">` : shawlArt([{ hex: "#d8b878" }, { hex: "#a9772f" }])}</figure></div></section>
+          <figure>${f.image ? `<img src="${url(f.image)}" alt="${esc(f.name)}">` : weaveArt([{ hex: "#d8b878" }, { hex: "#a9772f" }])}</figure></div></section>
         <section class="band tint"><div class="wrap">${head({ eyebrow: "How it is made", title: "Step by step" })}${flow(f.steps)}</div></section>
         ${made.length ? `<section class="band"><div class="wrap">${head({ eyebrow: "Made with " + f.name, title: "In our collection" })}<div class="grid">${made.map(productCard).join("")}</div></div></section>` : ""}` + enquiryBand(f.name);
     }

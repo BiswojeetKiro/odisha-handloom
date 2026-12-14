@@ -157,24 +157,24 @@
         {
           "type": "heritage",
           "visible": true,
-          "eyebrow": "Living heritage",
-          "title": "Kapada-Ganda: the chief's cloth of the Dongaria Kondh",
-          "text": "From the Niyamgiri hills of Rayagada and Kalahandi comes a shawl woven at home and embroidered by young women in geometric lines of three colours. It takes several weeks to make, and it is made in only a few villages. Available to buyers as a special, limited commission.",
+          "eyebrow": "The story in our weaves",
+          "title": "Cocoon, stalk and border: how our cloth gets its character",
+          "text": "The tussar silkworm hangs its cocoon from a dark stalk, the peduncle. Once set aside, it is now spun into our earthy pinstripe. Hand-drawn ghicha gives the black stripe cloth its raised, uneven line, and eri, spun without harming the moth, carries an indigo temple border.",
           "colours": [
             {
-              "name": "Green",
-              "hex": "#3f7a46",
-              "meaning": "Nature"
-            },
-            {
-              "name": "Yellow",
+              "name": "Gold",
               "hex": "#e0ad2b",
-              "meaning": "Auspiciousness"
+              "meaning": "Tussar silk"
             },
             {
-              "name": "Red",
-              "hex": "#a8321f",
-              "meaning": "Energy and power"
+              "name": "Brown",
+              "hex": "#96603a",
+              "meaning": "Peduncle yarn"
+            },
+            {
+              "name": "Indigo",
+              "hex": "#4b57b4",
+              "meaning": "Eri temple border"
             }
           ]
         },
