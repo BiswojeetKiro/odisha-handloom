@@ -26,15 +26,16 @@
 
   /* ---------- ornaments ---------- */
   const logo = '<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#1d1915"/><path fill="#d8b878" d="M4 31h32v3H4zM8 29l4-4v-3l4-3v-3l4-6 4 6v3l4 3v3l4 4z"/><circle cx="20" cy="23" r="2.4" fill="#8c2d21"/></svg>';
+  /* Ashoka Chakra in outline, to the proportions of the one on the national flag:
+     rim radii 9.25 and 8, hub 1.6, 24 tapering spokes, and a half-round between each pair. */
   const wheel = () => {
-    let spokes = "";
-    for (let i = 0; i < 24; i++) {
-      const a = i * 15;
-      spokes += i % 3 === 0
-        ? `<path transform="rotate(${a} 200 200)" d="M197 165 L193 70 L200 52 L207 70 L203 165Z"/><circle transform="rotate(${a} 200 200)" cx="200" cy="105" r="11"/>`
-        : `<line transform="rotate(${a} 200 200)" x1="200" y1="160" x2="200" y2="48"/>`;
-    }
-    return `<svg class="wheel" viewBox="0 0 400 400" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="200" cy="200" r="196"/><circle cx="200" cy="200" r="176"/><circle cx="200" cy="200" r="152" stroke-dasharray="3 7" stroke-width="6"/><circle cx="200" cy="200" r="40"/><circle cx="200" cy="200" r="18"/>${spokes}</svg>`;
+    const k = 196 / 9.25, rim = 8 * k, hub = 1.6 * k, bead = .4 * k;
+    const n = v => +v.toFixed(2);
+    const spoke = `M${n(-.2 * k)} ${n(hub)}L${n(-.3 * k)} ${n(2.2 * k)}L0 ${n(rim)}L${n(.3 * k)} ${n(2.2 * k)}L${n(.2 * k)} ${n(hub)}`;
+    const half = `M${n(-bead)} ${n(rim)}A${n(bead)} ${n(bead)} 0 0 1 ${n(bead)} ${n(rim)}`;
+    let parts = "";
+    for (let i = 0; i < 24; i++) parts += `<path d="${spoke}" transform="rotate(${i * 15})"/><path d="${half}" transform="rotate(${i * 15 + 7.5})"/>`;
+    return `<svg class="wheel" viewBox="0 0 400 400" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><g transform="translate(200 200)"><circle r="${n(9.25 * k)}"/><circle r="${n(rim)}"/><circle r="${n(hub)}"/>${parts}</g></svg>`;
   };
   const threads = () => `<svg class="threads" viewBox="0 0 1440 56" preserveAspectRatio="none" aria-hidden="true">${["#a9772f", "#8c2d21", "#232a48", "#d8b878"].map((c, i) => `<path stroke="${c}" style="animation-delay:${i * .25}s" d="M0 ${14 + i * 10} C 240 ${-6 + i * 14}, 480 ${50 - i * 6}, 720 ${20 + i * 8} S 1200 ${i * 12}, 1440 ${24 + i * 7}"/>`).join("")}</svg>`;
   const icons = [
