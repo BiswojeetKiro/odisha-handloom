@@ -189,8 +189,8 @@
               "text": "Production spread across weaving households, with one approved sample as the standard for all of them."
             },
             {
-              "title": "Factory-direct pricing",
-              "text": "We work directly with the looms, so volume quotes stay competitive."
+              "title": "Price on enquiry",
+              "text": "We work directly with the looms. Contact us with your quantity and we will discuss the price."
             },
             {
               "title": "Made to your brief",
@@ -247,7 +247,7 @@
           "visible": true,
           "eyebrow": "Start a conversation",
           "title": "Tell us what you are looking for",
-          "text": "Samples, price list for volume, or a custom weave. Write to us and we will reply by email."
+          "text": "Samples, a quote for volume, or a custom weave. Write to us and we will reply by email."
         }
       ]
     },
