@@ -53,7 +53,7 @@
   const productCard = p => `<a class="card rv" href="product.html?id=${encodeURIComponent(p.id)}">
       <figure><img src="${url(p.image)}" alt="${esc(p.name)}" loading="lazy">${p.detail ? `<img class="alt" src="${url(p.detail)}" alt="" loading="lazy">` : ""}</figure>
       <h3>${esc(p.name)}</h3><p>${esc(p.short)}</p><span class="more">View more</span></a>`;
-  const fibreTile = f => `<a class="fibre" href="product.html?fibre=${encodeURIComponent(f.id)}">
+  const fibreTile = f => `<a class="fibre" data-peek="${esc(f.id)}" href="product.html?fibre=${encodeURIComponent(f.id)}">
       ${f.swatch || f.image ? `<img class="swatch" src="${url(f.swatch || f.image)}" alt="" loading="lazy">` : '<span class="swatch woven"></span>'}
       <small>${esc(f.local)}</small><h3>${esc(f.name)}</h3><p>${esc(f.tagline)}</p><span class="more">Read more</span></a>`;
 
@@ -98,10 +98,15 @@
       return `<section class="band"><div class="wrap">${head(s)}<div class="grid">${all.slice(0, +s.limit || 8).map(productCard).join("")}</div>${s.linkLabel ? `<p class="center"><a class="btn ghost" href="${url(s.link)}">${esc(s.linkLabel)}</a></p>` : ""}</div></section>`;
     },
     process: s => `<section class="band"><div class="wrap">${head(s)}<ol class="steps">${(s.steps || []).map(t => `<li class="step rv"><figure><img src="${url(t.image)}" alt="${esc(t.caption || t.title)}" loading="lazy">${t.caption ? `<figcaption>${esc(t.caption)}</figcaption>` : ""}</figure><div><h3>${esc(t.title)}</h3><p>${esc(t.text)}</p></div></li>`).join("")}</ol></div></section>`,
-    studio: s => `<section class="band tint"><div class="wrap">${head(s)}<div class="studio rv"><div class="stage"></div><div>
-        <h4>Choose a weave</h4><div class="swatches">${D.products.filter(p => p.category === "fabric" && p.detail).map((p, i) => `<button type="button" data-fab="${esc(p.id)}" aria-pressed="${i === 0}" aria-label="${esc(p.name)}" title="${esc(p.name)}"><img src="${url(p.detail)}" alt=""></button>`).join("")}</div>
-        <h4>See it as</h4><div class="filters">${Object.keys(SCENES).map((k, i) => `<button type="button" class="chip" data-scene="${k}" aria-pressed="${i === 0}">${SCENES[k].name}</button>`).join("")}</div>
-        <h4 class="fab-name"></h4><p class="note fab-note"></p><a class="more fab-link" href="fabrics.html">View this fabric</a></div></div></div></section>`,
+    studio: s => `<section class="band dark studio-band" id="rooms"><div class="wrap">${head(s)}<div class="studio rv">
+        <div class="studio-bar"><div class="rooms" role="group" aria-label="Choose a room"></div></div>
+        <div class="stage"><img alt="" decoding="async"><span class="stage-load" aria-hidden="true"></span>
+          <button type="button" class="stage-nav prev" data-step="-1" aria-label="Previous room">&#8249;</button><button type="button" class="stage-nav next" data-step="1" aria-label="Next room">&#8250;</button>
+          <button type="button" class="stage-zoom" aria-label="Enlarge this room view">Enlarge &#10530;</button></div>
+        <div class="stage-info"><div><h3 class="fab-name" aria-live="polite"></h3><p class="fab-note"></p></div><a class="btn ghost fab-link" href="fabrics.html">View this weave</a></div>
+        <div class="rail-head"><h4>Choose a weave</h4><div><button type="button" data-scroll="-1" aria-label="Scroll weaves left">&#8249;</button><button type="button" data-scroll="1" aria-label="Scroll weaves right">&#8250;</button></div></div>
+        <div class="rail" role="group" aria-label="Choose a weave"></div>
+      </div></div></section>`,
     split: s => `<section class="band"><div class="wrap split"><figure class="rv"><img src="${url(s.image)}" alt="${esc(s.caption || "")}" loading="lazy">${s.caption ? `<figcaption>${esc(s.caption)}</figcaption>` : ""}</figure>
         <div class="rv">${eyebrow(s.eyebrow)}<h2>${esc(s.title)}</h2><p class="lead">${esc(s.text)}</p><ul class="ticks">${(s.bullets || []).map(b => `<li>${esc(b)}</li>`).join("")}</ul>${s.linkLabel ? `<a class="more" href="${url(s.link)}">${esc(s.linkLabel)}</a>` : ""}</div></div></section>`,
     heritage: s => `<div class="temple" aria-hidden="true"></div><section class="band heritage"><div class="wrap split"><div class="rv">${eyebrow(s.eyebrow)}<h2>${esc(s.title)}</h2><p class="lead">${esc(s.text)}</p>
@@ -133,46 +138,74 @@
     return `<svg class="shawl" viewBox="0 0 600 320" aria-label="Geometric embroidery pattern in green, yellow and red"><rect width="600" height="320" fill="#efe7d4"/><g fill="none" stroke-width="3.5">${out}</g></svg>`;
   }
 
-  /* ---------- fabric studio: the real weave photograph mapped onto drawn objects ---------- */
-  const SCENES = {
-    cushion: { name: "Cushions", tile: 330, shapes: '<path d="M170 175Q300 205 430 175Q405 300 430 425Q300 398 170 425Q195 300 170 175Z"/><path d="M455 230Q545 248 640 225Q622 325 645 425Q550 405 450 428Q472 325 455 230Z"/>', extra: '<rect x="0" y="428" width="800" height="172" fill="#cdbb9b"/><rect x="0" y="428" width="800" height="10" fill="#b9a582"/>' },
-    curtain: { name: "Curtains", tile: 320, shapes: '<path d="M70 55H300Q270 200 215 330Q250 450 300 560H70Z"/><path d="M730 55H500Q530 200 585 330Q550 450 500 560H730Z"/>', extra: '<rect x="250" y="80" width="300" height="420" fill="#f9f5ea"/><path d="M400 80V500M250 260H550" stroke="#b9a582" stroke-width="8"/><rect x="40" y="42" width="720" height="14" rx="7" fill="#3a2c1c"/><rect y="560" width="800" height="40" fill="#b9a582"/>', folds: true },
-    runner: { name: "Table runner", tile: 280, shapes: '<path d="M345 230H455L520 470V545H280V470Z"/>', extra: '<path d="M175 230H625L760 470H40Z" fill="#6a4a2e"/><path d="M40 470H760V500H40Z" fill="#533820"/><path d="M80 500V580M720 500V580" stroke="#533820" stroke-width="26"/><ellipse cx="220" cy="360" rx="62" ry="26" fill="#f3eee2"/><ellipse cx="585" cy="360" rx="62" ry="26" fill="#f3eee2"/>' },
-    bed: { name: "Bed throw", tile: 460, shapes: '<path d="M115 330H685L745 520H55Z"/><path d="M55 520H745V565H55Z"/>', extra: '<rect x="120" y="120" width="560" height="220" rx="18" fill="#7c6248"/><rect x="165" y="235" width="210" height="100" rx="40" fill="#fbf8f0"/><rect x="425" y="235" width="210" height="100" rx="40" fill="#fbf8f0"/>' },
-    lamp: { name: "Lampshade", tile: 300, shapes: '<path d="M300 130H500L560 330H240Z"/>', extra: '<ellipse cx="400" cy="340" rx="300" ry="190" fill="#fff3cf" opacity=".55"/><path d="M400 330V500" stroke="#3a2c1c" stroke-width="12"/><ellipse cx="400" cy="505" rx="80" ry="18" fill="#3a2c1c"/><rect y="520" width="800" height="80" fill="#8a6b4a"/>' }
-  };
-  function drawScene(stage, key, fab) {
-    const s = SCENES[key], t = s.tile, src = url(fab.detail);
-    const tile = (x, y, sx, sy) => `<image href="${src}" width="${t}" height="${t}" preserveAspectRatio="xMidYMid slice" transform="translate(${x} ${y}) scale(${sx} ${sy})"/>`;
-    const folds = s.folds ? '<pattern id="folds" width="56" height="10" patternUnits="userSpaceOnUse"><rect width="56" height="10" fill="url(#fg)"/></pattern><linearGradient id="fg"><stop offset="0" stop-opacity=".34"/><stop offset=".5" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-opacity=".34"/></linearGradient>' : "";
-    stage.innerHTML = `<svg viewBox="0 0 800 600" role="img" aria-label="${esc(fab.name)} shown as ${esc(s.name)}"><defs>
-      <pattern id="weave" width="${t * 2}" height="${t * 2}" patternUnits="userSpaceOnUse">${tile(0, 0, 1, 1)}${tile(t * 2, 0, -1, 1)}${tile(0, t * 2, 1, -1)}${tile(t * 2, t * 2, -1, -1)}</pattern>
-      <radialGradient id="shade" cx=".45" cy=".4" r=".75"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".6" stop-opacity="0"/><stop offset="1" stop-opacity=".42"/></radialGradient>${folds}
-      <filter id="drop" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-opacity=".25"/></filter></defs>
-      <rect width="800" height="600" fill="#e7ddc9"/>${s.extra}
-      <g filter="url(#drop)"><g fill="url(#weave)">${s.shapes}</g></g>
-      ${s.folds ? `<g fill="url(#folds)">${s.shapes}</g>` : ""}<g fill="url(#shade)">${s.shapes}</g></svg>`;
-  }
+  /* ---------- fabric studio: every weave rendered into furnished rooms ---------- */
   function wireStudio() {
     $$(".studio").forEach(box => {
-      const fabs = D.products.filter(p => p.category === "fabric" && p.detail);
-      if (!fabs.length) return;
-      let fab = fabs[0], scene = Object.keys(SCENES)[0];
-      const paint = () => {
-        drawScene($(".stage", box), scene, fab);
-        $(".fab-name", box).textContent = fab.name;
-        $(".fab-note", box).textContent = fab.short + " Illustrative visualisation.";
-        $(".fab-link", box).href = "product.html?id=" + encodeURIComponent(fab.id);
+      const rooms = D.studio?.rooms || [], looks = (D.studio?.looks || []).filter(l => l.visible !== false);
+      if (!rooms.length || !looks.length) { box.closest("section").remove(); return; }
+      let room = 0, look = 0, wanted = "";
+      const stage = $(".stage", box), img = $("img", stage), rail = $(".rail", box), tabs = $(".rooms", box);
+      tabs.innerHTML = rooms.map((r, i) => `<button type="button" data-room="${i}">${esc(r.name)}</button>`).join("");
+      rail.innerHTML = looks.map((l, i) => `<button type="button" data-look="${i}"><img src="${url(l.swatch)}" alt="" loading="lazy"><span>${esc(l.name)}</span></button>`).join("");
+      const source = (l, r) => (l.views || {})[r.key] || "";
+      const setSrc = (el, src) => {
+        // the half-width copy only exists for the built-in renders, not for photos uploaded in the editor
+        if (src.startsWith("assets/img/rooms/")) {
+          el.sizes = "(max-width: 1180px) 100vw, 1180px";
+          el.srcset = `${url(src.replace(/\.jpg$/, "-s.jpg"))} 800w, ${url(src)} 1440w`;
+        } else el.removeAttribute("srcset");
+        el.src = url(src);
+      };
+      const keep = (strip, el) => strip.scrollTo({ left: el.offsetLeft - (strip.clientWidth - el.offsetWidth) / 2, behavior: "smooth" });
+      const paint = first => {
+        const l = looks[look], r = rooms[room], src = source(l, r) || Object.values(l.views || {})[0] || "";
+        $$("[data-room]", tabs).forEach((b, i) => b.setAttribute("aria-pressed", i === room));
+        $$("[data-look]", rail).forEach((b, i) => b.setAttribute("aria-pressed", i === look));
+        if (!first) { keep(tabs, tabs.children[room]); keep(rail, rail.children[look]); }
+        $(".fab-name", box).textContent = l.name;
+        $(".fab-note", box).textContent = `${r.name}. ${r.text || ""} Visualisation rendered from photographs of our weave.`;
+        const link = $(".fab-link", box);
+        link.hidden = !l.product;
+        link.href = "product.html?id=" + encodeURIComponent(l.product || "");
+        img.alt = `${l.name} in the ${r.name.toLowerCase()}`;
+        wanted = src;
+        if (first) return setSrc(img, src);   // show the first view straight away, no preload
+        stage.classList.add("loading");
+        const next = new Image();
+        setSrc(next, src);
+        const show = () => {
+          if (wanted !== src) return;
+          setSrc(img, src);
+          stage.classList.remove("loading");
+          img.classList.remove("swap");
+          void img.offsetWidth;
+          img.classList.add("swap");
+        };
+        next.decode().then(show, show);
       };
       box.addEventListener("click", e => {
-        const f = e.target.closest("[data-fab]"), s = e.target.closest("[data-scene]");
-        if (f) fab = fabs.find(x => x.id === f.dataset.fab);
-        if (s) scene = s.dataset.scene;
-        if (!f && !s) return;
-        $$(f ? "[data-fab]" : "[data-scene]", box).forEach(b => b.setAttribute("aria-pressed", b === (f || s)));
+        const r = e.target.closest("[data-room]"), l = e.target.closest("[data-look]"), step = e.target.closest("[data-step]"), sc = e.target.closest("[data-scroll]");
+        if (sc) return rail.scrollBy({ left: +sc.dataset.scroll * rail.clientWidth * .8, behavior: "smooth" });
+        if (e.target.closest(".stage-zoom")) {
+          const dlg = $("#lightbox");
+          $("img", dlg).src = url(source(looks[look], rooms[room]));
+          $("img", dlg).alt = img.alt;
+          return dlg.showModal();
+        }
+        if (r) room = +r.dataset.room;
+        else if (l) look = +l.dataset.look;
+        else if (step) room = (room + +step.dataset.step + rooms.length) % rooms.length;
+        else return;
         paint();
       });
-      paint();
+      let x0 = null;
+      stage.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, { passive: true });
+      stage.addEventListener("touchend", e => {
+        const d = x0 === null ? 0 : e.changedTouches[0].clientX - x0;
+        x0 = null;
+        if (Math.abs(d) > 45) { room = (room + (d < 0 ? 1 : -1) + rooms.length) % rooms.length; paint(); }
+      });
+      paint(true);
     });
   }
 
@@ -183,7 +216,7 @@
     const pg = D.pages[key], items = D.products.filter(p => p.category === category);
     const used = D.fibres.filter(f => items.some(p => p.fibre === f.id));
     const extra = category === "fabric"
-      ? R.studio({ eyebrow: "Home furnishing & value addition", title: "Imagine it made up", text: "Cushions, curtains, runners, throws and shades. Illustrations built from photographs of our fabrics." })
+      ? R.studio({ eyebrow: "Home furnishing & value addition", title: "Imagine it made up", text: "Sofa cushions, bed linen, curtains, table cloths and lampshades. Choose a weave and walk it through six rooms." })
       : "";
     return R.pagehead({ eyebrow: pg.eyebrow, title: pg.heading, text: pg.intro, image: pg.image }) +
       `<section class="band"><div class="wrap"><div class="filters" data-filters><button type="button" class="chip" aria-pressed="true" data-f="">All</button>${used.map(f => `<button type="button" class="chip" aria-pressed="false" data-f="${esc(f.id)}">${esc(f.name)}</button>`).join("")}</div>
@@ -279,7 +312,47 @@
     } finally { btn.disabled = false; }
   }
 
+  /* "Read more" on a fibre: a scrollable card first, the full page only if asked. */
+  function peek(id) {
+    const f = fibreOf(id);
+    let dlg = $("#peek");
+    if (!dlg) {
+      document.body.insertAdjacentHTML("beforeend", '<dialog class="peek" id="peek" aria-labelledby="peek-title"></dialog>');
+      dlg = $("#peek");
+      dlg.addEventListener("click", e => { if (e.target === dlg || e.target.closest("[data-close]")) dlg.close(); });
+      dlg.addEventListener("close", () => document.documentElement.classList.remove("locked"));
+    }
+    const made = D.products.filter(p => p.fibre === f.id);
+    const full = "product.html?fibre=" + encodeURIComponent(f.id);
+    dlg.innerHTML = `<div class="peek-card">
+      <button type="button" class="peek-x" data-close aria-label="Close">&#10005;</button>
+      <div class="peek-scroll" tabindex="0">
+        <div class="peek-hero${f.image ? "" : " plain"}">${f.image ? `<img src="${url(f.image)}" alt="">` : ""}<div>${eyebrow(f.local)}<h2 id="peek-title">${esc(f.name)}</h2><p>${esc(f.tagline)}</p></div></div>
+        <div class="temple" aria-hidden="true"></div>
+        <div class="peek-body">
+          <p class="peek-story">${esc(f.story)}</p>
+          <h3>What makes it special</h3><ul class="ticks">${(f.traits || []).map(t => `<li>${esc(t)}</li>`).join("")}</ul>
+          <h3>How it is made</h3><ol class="peek-steps">${(f.steps || []).map(t => `<li><h4>${esc(t.title)}</h4><p>${esc(t.text)}</p></li>`).join("")}</ol>
+          <p><strong>Best for:</strong> ${esc(f.uses)}</p>
+          ${made.length ? `<h3>In our collection</h3><div class="peek-row">${made.map(p => `<a href="product.html?id=${encodeURIComponent(p.id)}"><img src="${url(p.image)}" alt="" loading="lazy"><span>${esc(p.name)}</span></a>`).join("")}</div>` : ""}
+        </div>
+      </div>
+      <div class="peek-foot"><a class="btn" href="${full}">Open full page</a><button type="button" class="btn ghost" data-close>Close</button></div>
+    </div>`;
+    document.documentElement.classList.add("locked");
+    dlg.showModal();
+    $(".peek-scroll", dlg).scrollTop = 0;
+    $(".peek-scroll", dlg).focus({ preventScroll: true });
+  }
+
   function wire() {
+    document.addEventListener("click", e => {
+      const a = e.target.closest("[data-peek]");
+      // leave modified clicks alone so "open in new tab" keeps working
+      if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0 || !fibreOf(a.dataset.peek)) return;
+      e.preventDefault();
+      peek(a.dataset.peek);
+    });
     wireStudio();
     document.addEventListener("submit", e => { if (e.target.matches("form.enq")) { e.preventDefault(); send(e.target); } });
     const box = $("#lightbox");

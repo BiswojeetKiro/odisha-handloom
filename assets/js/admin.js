@@ -8,7 +8,7 @@
     return n;
   };
   const clone = v => JSON.parse(JSON.stringify(v));
-  const IMG_KEYS = ["image", "inset", "detail", "swatch"];
+  const IMG_KEYS = ["image", "inset", "detail", "swatch", "living", "bedroom", "window", "dining", "lamp", "veranda"];
   const LONG = ["text", "story", "intro", "summary", "short", "footerNote"];
   const LABELS = { primaryLabel: "Main button text", primaryLink: "Main button link", secondaryLabel: "Second button text", secondaryLink: "Second button link", inset: "Small overlay photo", detail: "Close-up photo", swatch: "Round swatch photo", local: "Other name", short: "One-line description", image: "Photo", visible: "Show on website", linkLabel: "Link text", footerNote: "Footer note", hex: "Colour code" };
   const label = k => LABELS[k] || k.replace(/([A-Z])/g, " $1").replace(/^./, c => c.toUpperCase());
@@ -28,7 +28,8 @@
     products: { id: "", category: "scarf", name: "New product", fibre: "tussar", image: "", detail: "", gallery: [], short: "", story: "", weave: "", colour: "" },
     fibres: { id: "", name: "New fibre", local: "", tagline: "", image: "", swatch: "", story: "", traits: [], uses: "", steps: [{ title: "", text: "" }] },
     images: { image: "", caption: "" }, gallery: "", items: { title: "", text: "" }, cards: clone(SECTION.cards.cards[0]),
-    steps: { title: "", text: "", image: "", caption: "" }, words: "", bullets: "", traits: "", stages: "", colours: { name: "", hex: "#a9772f", meaning: "" }
+    steps: { title: "", text: "", image: "", caption: "" }, looks: { name: "New weave", product: "", visible: true, swatch: "", views: { living: "", bedroom: "", window: "", dining: "", lamp: "", veranda: "" } },
+    rooms: { key: "", name: "", text: "" }, words: "", bullets: "", traits: "", stages: "", colours: { name: "", hex: "#a9772f", meaning: "" }
   };
   const TABS = [
     ["Contact details", d => d, "settings", "Email used by the enquiry form, phone, WhatsApp and address. Leave a field empty to hide it."],
@@ -38,6 +39,7 @@
     ["Craft page", d => d.pages.craft, "sections", "Sections of The Craft page."],
     ["About page", d => d.pages.about, "sections", "Sections of the About page."],
     ["Contact page", d => d.pages, "contact", "Heading area of the Contact page."],
+    ["Room views", d => d, "studio", "The furnished rooms in “One fabric, many lives”. Rename, reorder, hide a weave, or upload your own photo for any room."],
     ["Products", d => d, "products", "Scarves and fabrics. Order here is the order on the site."],
     ["Fibres", d => d, "fibres", "The fibre stories shown under “Read more”."]
   ];

@@ -135,7 +135,7 @@
           "visible": true,
           "eyebrow": "Premium value addition",
           "title": "One fabric, many lives",
-          "text": "Choose a weave and see how it could live in a home. These are illustrations made from photographs of our actual fabrics."
+          "text": "Choose a weave and walk it through six rooms: sofa, bed, window, dining table, lamplight and veranda. Each view is a 3D visualisation using textures made from photographs of our own weaves."
         },
         {
           "type": "split",
@@ -900,5 +900,237 @@
       "weave": "Pencil stripe",
       "colour": "Warm beige with grey"
     }
-  ]
+  ],
+  "studio": {
+    "rooms": [
+      {
+        "key": "living",
+        "name": "Living room",
+        "text": "Sofa cushions, throw and table runner."
+      },
+      {
+        "key": "bedroom",
+        "name": "Bedroom",
+        "text": "Pillows, bed throw, headboard panel and drape."
+      },
+      {
+        "key": "window",
+        "name": "Window & curtains",
+        "text": "Curtains, window seat, bolsters and cushions."
+      },
+      {
+        "key": "dining",
+        "name": "Dining table",
+        "text": "Table cloth, napkins and lamp shade."
+      },
+      {
+        "key": "lamp",
+        "name": "Lamplight",
+        "text": "Lamp shade, cushion and table square."
+      },
+      {
+        "key": "veranda",
+        "name": "Garden veranda",
+        "text": "Daybed mattress and cushions."
+      }
+    ],
+    "looks": [
+      {
+        "name": "Mulberry Silk Check",
+        "product": "mulberry-check",
+        "visible": true,
+        "swatch": "assets/img/rooms/swatch-mulberry-check.jpg",
+        "views": {
+          "living": "assets/img/rooms/living-mulberry-check.jpg",
+          "bedroom": "assets/img/rooms/bedroom-mulberry-check.jpg",
+          "window": "assets/img/rooms/window-mulberry-check.jpg",
+          "dining": "assets/img/rooms/dining-mulberry-check.jpg",
+          "lamp": "assets/img/rooms/lamp-mulberry-check.jpg",
+          "veranda": "assets/img/rooms/veranda-mulberry-check.jpg"
+        }
+      },
+      {
+        "name": "Black Ghicha Stripe",
+        "product": "cotton-ghicha-stripe",
+        "visible": true,
+        "swatch": "assets/img/rooms/swatch-ghicha-stripe.jpg",
+        "views": {
+          "living": "assets/img/rooms/living-ghicha-stripe.jpg",
+          "bedroom": "assets/img/rooms/bedroom-ghicha-stripe.jpg",
+          "window": "assets/img/rooms/window-ghicha-stripe.jpg",
+          "dining": "assets/img/rooms/dining-ghicha-stripe.jpg",
+          "lamp": "assets/img/rooms/lamp-ghicha-stripe.jpg",
+          "veranda": "assets/img/rooms/veranda-ghicha-stripe.jpg"
+        }
+      },
+      {
+        "name": "Peduncle Pinstripe",
+        "product": "peduncle-pinstripe",
+        "visible": true,
+        "swatch": "assets/img/rooms/swatch-peduncle-pinstripe.jpg",
+        "views": {
+          "living": "assets/img/rooms/living-peduncle-pinstripe.jpg",
+          "bedroom": "assets/img/rooms/bedroom-peduncle-pinstripe.jpg",
+          "window": "assets/img/rooms/window-peduncle-pinstripe.jpg",
+          "dining": "assets/img/rooms/dining-peduncle-pinstripe.jpg",
+          "lamp": "assets/img/rooms/lamp-peduncle-pinstripe.jpg",
+          "veranda": "assets/img/rooms/veranda-peduncle-pinstripe.jpg"
+        }
+      },
+      {
+        "name": "Tussar Broad Stripe",
+        "product": "mulberry-tussar-band",
+        "visible": true,
+        "swatch": "assets/img/rooms/swatch-tussar-band.jpg",
+        "views": {
+          "living": "assets/img/rooms/living-tussar-band.jpg",
+          "bedroom": "assets/img/rooms/bedroom-tussar-band.jpg",
+          "window": "assets/img/rooms/window-tussar-band.jpg",
+          "dining": "assets/img/rooms/dining-tussar-band.jpg",
+          "lamp": "assets/img/rooms/lamp-tussar-band.jpg",
+          "veranda": "assets/img/rooms/veranda-tussar-band.jpg"
+        }
+      },
+      {
+        "name": "Silk Pencil Stripe",
+        "product": "silk-pencil-stripe",
+        "visible": true,
+        "swatch": "assets/img/rooms/swatch-pencil-stripe.jpg",
+        "views": {
+          "living": "assets/img/rooms/living-pencil-stripe.jpg",
+          "bedroom": "assets/img/rooms/bedroom-pencil-stripe.jpg",
+          "window": "assets/img/rooms/window-pencil-stripe.jpg",
+          "dining": "assets/img/rooms/dining-pencil-stripe.jpg",
+          "lamp": "assets/img/rooms/lamp-pencil-stripe.jpg",
+          "veranda": "assets/img/rooms/veranda-pencil-stripe.jpg"
+        }
+      },
+      {
+        "name": "Sea-green Eri",
+        "product": "eri-dyed-stole",
+        "visible": true,
+        "swatch": "assets/img/rooms/swatch-eri-sage.jpg",
+        "views": {
+          "living": "assets/img/rooms/living-eri-sage.jpg",
+          "bedroom": "assets/img/rooms/bedroom-eri-sage.jpg",
+          "window": "assets/img/rooms/window-eri-sage.jpg",
+          "dining": "assets/img/rooms/dining-eri-sage.jpg",
+          "lamp": "assets/img/rooms/lamp-eri-sage.jpg",
+          "veranda": "assets/img/rooms/veranda-eri-sage.jpg"
+        }
+      },
+      {
+        "name": "Honey Ghicha Stripe",
+        "product": "tussar-ghicha-stole",
+        "visible": true,
+        "swatch": "assets/img/rooms/swatch-tussar-ghicha.jpg",
+        "views": {
+          "living": "assets/img/rooms/living-tussar-ghicha.jpg",
+          "bedroom": "assets/img/rooms/bedroom-tussar-ghicha.jpg",
+          "window": "assets/img/rooms/window-tussar-ghicha.jpg",
+          "dining": "assets/img/rooms/dining-tussar-ghicha.jpg",
+          "lamp": "assets/img/rooms/lamp-tussar-ghicha.jpg",
+          "veranda": "assets/img/rooms/veranda-tussar-ghicha.jpg"
+        }
+      },
+      {
+        "name": "Tussar Eri Slub",
+        "product": "tussar-eri-stole",
+        "visible": true,
+        "swatch": "assets/img/rooms/swatch-tussar-eri.jpg",
+        "views": {
+          "living": "assets/img/rooms/living-tussar-eri.jpg",
+          "bedroom": "assets/img/rooms/bedroom-tussar-eri.jpg",
+          "window": "assets/img/rooms/window-tussar-eri.jpg",
+          "dining": "assets/img/rooms/dining-tussar-eri.jpg",
+          "lamp": "assets/img/rooms/lamp-tussar-eri.jpg",
+          "veranda": "assets/img/rooms/veranda-tussar-eri.jpg"
+        }
+      },
+      {
+        "name": "Natural Eri",
+        "product": "eri-stole",
+        "visible": true,
+        "swatch": "assets/img/rooms/swatch-eri-natural.jpg",
+        "views": {
+          "living": "assets/img/rooms/living-eri-natural.jpg",
+          "bedroom": "assets/img/rooms/bedroom-eri-natural.jpg",
+          "window": "assets/img/rooms/window-eri-natural.jpg",
+          "dining": "assets/img/rooms/dining-eri-natural.jpg",
+          "lamp": "assets/img/rooms/lamp-eri-natural.jpg",
+          "veranda": "assets/img/rooms/veranda-eri-natural.jpg"
+        }
+      },
+      {
+        "name": "Ivory Mulberry",
+        "product": "mulberry-silk-stole",
+        "visible": true,
+        "swatch": "assets/img/rooms/swatch-mulberry-ivory.jpg",
+        "views": {
+          "living": "assets/img/rooms/living-mulberry-ivory.jpg",
+          "bedroom": "assets/img/rooms/bedroom-mulberry-ivory.jpg",
+          "window": "assets/img/rooms/window-mulberry-ivory.jpg",
+          "dining": "assets/img/rooms/dining-mulberry-ivory.jpg",
+          "lamp": "assets/img/rooms/lamp-mulberry-ivory.jpg",
+          "veranda": "assets/img/rooms/veranda-mulberry-ivory.jpg"
+        }
+      },
+      {
+        "name": "White Linen",
+        "product": "linen-stole",
+        "visible": true,
+        "swatch": "assets/img/rooms/swatch-linen-white.jpg",
+        "views": {
+          "living": "assets/img/rooms/living-linen-white.jpg",
+          "bedroom": "assets/img/rooms/bedroom-linen-white.jpg",
+          "window": "assets/img/rooms/window-linen-white.jpg",
+          "dining": "assets/img/rooms/dining-linen-white.jpg",
+          "lamp": "assets/img/rooms/lamp-linen-white.jpg",
+          "veranda": "assets/img/rooms/veranda-linen-white.jpg"
+        }
+      },
+      {
+        "name": "Crinkle Weave",
+        "product": "wrinkle-stole",
+        "visible": true,
+        "swatch": "assets/img/rooms/swatch-wrinkle.jpg",
+        "views": {
+          "living": "assets/img/rooms/living-wrinkle.jpg",
+          "bedroom": "assets/img/rooms/bedroom-wrinkle.jpg",
+          "window": "assets/img/rooms/window-wrinkle.jpg",
+          "dining": "assets/img/rooms/dining-wrinkle.jpg",
+          "lamp": "assets/img/rooms/lamp-wrinkle.jpg",
+          "veranda": "assets/img/rooms/veranda-wrinkle.jpg"
+        }
+      },
+      {
+        "name": "Sage Herringbone",
+        "product": "cotton-herringbone",
+        "visible": true,
+        "swatch": "assets/img/rooms/swatch-herringbone-sage.jpg",
+        "views": {
+          "living": "assets/img/rooms/living-herringbone-sage.jpg",
+          "bedroom": "assets/img/rooms/bedroom-herringbone-sage.jpg",
+          "window": "assets/img/rooms/window-herringbone-sage.jpg",
+          "dining": "assets/img/rooms/dining-herringbone-sage.jpg",
+          "lamp": "assets/img/rooms/lamp-herringbone-sage.jpg",
+          "veranda": "assets/img/rooms/veranda-herringbone-sage.jpg"
+        }
+      },
+      {
+        "name": "Indigo Temple Border",
+        "product": "eri-temple-border",
+        "visible": true,
+        "swatch": "assets/img/rooms/swatch-temple-border.jpg",
+        "views": {
+          "living": "assets/img/rooms/living-temple-border.jpg",
+          "bedroom": "assets/img/rooms/bedroom-temple-border.jpg",
+          "window": "assets/img/rooms/window-temple-border.jpg",
+          "dining": "assets/img/rooms/dining-temple-border.jpg",
+          "lamp": "assets/img/rooms/lamp-temple-border.jpg",
+          "veranda": "assets/img/rooms/veranda-temple-border.jpg"
+        }
+      }
+    ]
+  }
 }
