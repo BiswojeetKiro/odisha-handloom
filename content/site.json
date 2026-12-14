@@ -1,0 +1,904 @@
+{
+  "settings": {
+    "brand": "Odisha Handloom",
+    "tagline": "Handwoven scarves & fabrics from Odisha, India",
+    "city": "Bhubaneswar, Odisha, India",
+    "email": "biswajeetkiro@gmail.com",
+    "phone": "",
+    "whatsapp": "",
+    "address": "Bhubaneswar, Odisha, India",
+    "footerNote": "Made with the handloom weavers and artisans of Odisha."
+  },
+  "pages": {
+    "home": {
+      "title": "Odisha Handloom | Handwoven silk scarves & fabrics from India",
+      "sections": [
+        {
+          "type": "hero",
+          "visible": true,
+          "eyebrow": "Bhubaneswar · Odisha · India",
+          "title": "Cloth with a memory of the forest",
+          "text": "Tussar gathered from sal and arjun groves. Eri spun without hurting the moth. Scarves and fabrics woven by hand with the artisans of Odisha, for brands, stores and importers around the world.",
+          "image": "assets/img/places/sari-weaving.jpg",
+          "inset": "assets/img/products/scarf-tussar-ghicha.jpg",
+          "primaryLabel": "Explore the collection",
+          "primaryLink": "scarves.html",
+          "secondaryLabel": "Request samples",
+          "secondaryLink": "contact.html"
+        },
+        {
+          "type": "marquee",
+          "visible": true,
+          "words": [
+            "Tussar",
+            "Eri Peace Silk",
+            "Mulberry Silk",
+            "Tussar Peduncle",
+            "Ghicha",
+            "Linen",
+            "Handspun Cotton",
+            "Tissue Silk"
+          ]
+        },
+        {
+          "type": "statement",
+          "visible": true,
+          "eyebrow": "Why we exist",
+          "title": "To carry Odisha's loom to the world, without losing the hand behind it",
+          "text": "We work collectively with weaving families and artisans across Odisha. They bring generations of skill. We bring design briefs, quality checks, packing and export coordination, so that a small village loom can serve a buyer on another continent."
+        },
+        {
+          "type": "cards",
+          "visible": true,
+          "eyebrow": "What we make",
+          "title": "Two lines, one loom tradition",
+          "cards": [
+            {
+              "title": "Scarves & Stoles",
+              "text": "Mulberry, Eri, Tussar, linen and cotton. Fringed, finished and ready for your label.",
+              "image": "assets/img/products/scarf-eri-dyed.jpg",
+              "link": "scarves.html",
+              "linkLabel": "View scarves"
+            },
+            {
+              "title": "Handwoven Fabrics",
+              "text": "Shirting, apparel and home furnishing yardage in silk, silk blends and textured yarns.",
+              "image": "assets/img/products/fabric-tussar-band.jpg",
+              "link": "fabrics.html",
+              "linkLabel": "View fabrics"
+            }
+          ]
+        },
+        {
+          "type": "fibres",
+          "visible": true,
+          "eyebrow": "Know your fibre",
+          "title": "Each yarn has its own character",
+          "text": "Tap any fibre to read its story and see how it becomes cloth."
+        },
+        {
+          "type": "products",
+          "visible": true,
+          "eyebrow": "From the current collection",
+          "title": "Scarves fresh off the loom",
+          "category": "scarf",
+          "limit": 8,
+          "linkLabel": "See all scarves",
+          "link": "scarves.html"
+        },
+        {
+          "type": "process",
+          "visible": true,
+          "eyebrow": "From forest to fibre to loom",
+          "title": "How a length of tussar is born",
+          "steps": [
+            {
+              "title": "Rearing in the wild",
+              "text": "Silkworms feed on sal, asan and arjun leaves in the forests of districts such as Keonjhar, Mayurbhanj and Gajapati, tended by tribal communities.",
+              "image": "assets/img/places/eri-worm.jpg",
+              "caption": "Silkworms reared outdoors (Eri, shown)"
+            },
+            {
+              "title": "Gathering cocoons",
+              "text": "Cocoons are collected, sorted by size and shade, and strung up. The natural dull gold of the shell becomes the colour of the cloth.",
+              "image": "assets/img/places/cocoons.jpg",
+              "caption": "Tasar cocoons"
+            },
+            {
+              "title": "Saving the stem",
+              "text": "The stalk that held each cocoon to its branch is called the peduncle. It is spun too, into a dark, textured yarn, so nothing is wasted.",
+              "image": "assets/img/places/museum4.jpg",
+              "caption": "Tussar peduncles"
+            },
+            {
+              "title": "Reeling and spinning",
+              "text": "Softened cocoons are reeled into filament or spun into slubbed yarns such as ghicha. Uneven by nature, this is what gives the fabric its grain.",
+              "image": "assets/img/places/museum5.jpg",
+              "caption": "Yarns at the Odisha Crafts Museum"
+            },
+            {
+              "title": "Dyeing",
+              "text": "Hanks are dipped, lifted and dried by hand. Many of our pieces stay undyed to keep the fibre's own shade.",
+              "image": "assets/img/places/dye.jpg",
+              "caption": "Hand dyeing of yarn"
+            },
+            {
+              "title": "Weaving",
+              "text": "On a pit loom or frame loom, the weaver passes the shuttle pick by pick, reading tension by feel. A single length can take days.",
+              "image": "assets/img/places/loom.jpg",
+              "caption": "Sambalpuri ikat loom, Odisha"
+            }
+          ]
+        },
+        {
+          "type": "studio",
+          "visible": true,
+          "eyebrow": "Premium value addition",
+          "title": "One fabric, many lives",
+          "text": "Choose a weave and see how it could live in a home. These are illustrations made from photographs of our actual fabrics."
+        },
+        {
+          "type": "split",
+          "visible": true,
+          "eyebrow": "The people",
+          "title": "We weave with them, not just buy from them",
+          "text": "Our work starts at the weaver's doorstep. We agree the yarn, count, border and colour together, check the first metres on the loom, and plan batches around the household's rhythm, so quality holds as volume grows.",
+          "image": "assets/img/places/sari-weaving.jpg",
+          "caption": "A weaver at the loom, Odisha",
+          "bullets": [
+            "Fair, agreed rates before a warp is set",
+            "Sampling before every bulk order",
+            "Small batches that can be scaled across clusters",
+            "Traditional motifs kept alive through new products"
+          ],
+          "linkLabel": "How we work",
+          "link": "about.html"
+        },
+        {
+          "type": "heritage",
+          "visible": true,
+          "eyebrow": "Living heritage",
+          "title": "Kapada-Ganda: the chief's cloth of the Dongaria Kondh",
+          "text": "From the Niyamgiri hills of Rayagada and Kalahandi comes a shawl woven at home and embroidered by young women in geometric lines of three colours. It takes several weeks to make, and it is made in only a few villages. Available to buyers as a special, limited commission.",
+          "colours": [
+            {
+              "name": "Green",
+              "hex": "#3f7a46",
+              "meaning": "Nature"
+            },
+            {
+              "name": "Yellow",
+              "hex": "#e0ad2b",
+              "meaning": "Auspiciousness"
+            },
+            {
+              "name": "Red",
+              "hex": "#a8321f",
+              "meaning": "Energy and power"
+            }
+          ]
+        },
+        {
+          "type": "features",
+          "visible": true,
+          "eyebrow": "For buyers & importers",
+          "title": "Built for wholesale and export",
+          "items": [
+            {
+              "title": "Volume with consistency",
+              "text": "Production spread across weaving households, with one approved sample as the standard for all of them."
+            },
+            {
+              "title": "Factory-direct pricing",
+              "text": "We work directly with the looms, so volume quotes stay competitive."
+            },
+            {
+              "title": "Made to your brief",
+              "text": "Custom colourways, stripes, checks, borders, sizes and finishing, plus private labelling on request."
+            },
+            {
+              "title": "Checked before it ships",
+              "text": "Each piece is inspected for weave faults, measurement and finish before packing."
+            },
+            {
+              "title": "Natural fibres",
+              "text": "Silk, linen and cotton yarns, many left in their undyed natural shades."
+            },
+            {
+              "title": "Clear communication",
+              "text": "Minimum quantity, lead time and shipping terms confirmed in writing with every quotation."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "visible": true,
+          "eyebrow": "Odisha",
+          "title": "The land that shapes the weave",
+          "images": [
+            {
+              "image": "assets/img/places/konark.jpg",
+              "caption": "Stone wheel, Konark Sun Temple"
+            },
+            {
+              "image": "assets/img/places/museum1.jpg",
+              "caption": "Ikat textile with woven script"
+            },
+            {
+              "image": "assets/img/places/lingaraj.jpg",
+              "caption": "Lingaraj Temple, Bhubaneswar"
+            },
+            {
+              "image": "assets/img/places/yarn.jpg",
+              "caption": "Dyed yarn"
+            },
+            {
+              "image": "assets/img/places/museum3.jpg",
+              "caption": "Reeling and cocoons"
+            },
+            {
+              "image": "assets/img/places/museum2.jpg",
+              "caption": "Basket of cocoons"
+            }
+          ]
+        },
+        {
+          "type": "enquiry",
+          "visible": true,
+          "eyebrow": "Start a conversation",
+          "title": "Tell us what you are looking for",
+          "text": "Samples, price list for volume, or a custom weave. Write to us and we will reply by email."
+        }
+      ]
+    },
+    "scarves": {
+      "title": "Handwoven Scarves & Stoles | Odisha Handloom",
+      "eyebrow": "Scarves & Stoles",
+      "heading": "Light on the shoulder, rich in the hand",
+      "intro": "Each stole is woven on a handloom, then finished with hand-tied or twisted fringe. Small differences in the yarn are the signature of handwork.",
+      "image": "assets/img/products/scarf-tussar-ghicha.jpg"
+    },
+    "fabrics": {
+      "title": "Handloom Silk & Blended Fabrics | Odisha Handloom",
+      "eyebrow": "Fabrics",
+      "heading": "Yardage with a grain you can feel",
+      "intro": "For shirting, jackets, dresses, cushions, curtains and table linen. Ask for swatches, width, weight and volume pricing.",
+      "image": "assets/img/products/fabric-peduncle-pinstripe.jpg"
+    },
+    "craft": {
+      "title": "The Craft: fibres, process and stories | Odisha Handloom",
+      "sections": [
+        {
+          "type": "pagehead",
+          "visible": true,
+          "eyebrow": "The craft",
+          "title": "Every thread has a biography",
+          "text": "Where the fibre comes from, how it is turned into yarn, and why it behaves the way it does.",
+          "image": "assets/img/places/cocoons.jpg"
+        },
+        {
+          "type": "fibres",
+          "visible": true,
+          "eyebrow": "Fibres",
+          "title": "Eight yarns we work with",
+          "text": "Open a fibre for its story, steps and qualities."
+        },
+        {
+          "type": "lifecycle",
+          "visible": true,
+          "eyebrow": "The silk cycle",
+          "title": "From egg to cloth",
+          "stages": [
+            "Egg",
+            "Silkworm",
+            "Cocoon",
+            "Yarn",
+            "Loom",
+            "Cloth"
+          ]
+        },
+        {
+          "type": "process",
+          "visible": true,
+          "eyebrow": "The journey",
+          "title": "Six stages, mostly by hand",
+          "steps": [
+            {
+              "title": "Fibre",
+              "text": "Cocoons from forest and farm, flax and cotton from the field.",
+              "image": "assets/img/places/museum2.jpg",
+              "caption": "Cocoons"
+            },
+            {
+              "title": "Yarn",
+              "text": "Reeled for lustre or spun for texture. Count and twist decide the drape.",
+              "image": "assets/img/places/museum3.jpg",
+              "caption": "Reeling display"
+            },
+            {
+              "title": "Colour",
+              "text": "Dyed in hanks, or left natural.",
+              "image": "assets/img/places/yarn.jpg",
+              "caption": "Dyed yarn"
+            },
+            {
+              "title": "Warp",
+              "text": "Hundreds of parallel threads are measured, sized and drawn into the loom. In ikat, the yarn is tied and dyed to the pattern before this step.",
+              "image": "assets/img/places/loom.jpg",
+              "caption": "Sambalpuri ikat loom"
+            },
+            {
+              "title": "Weft",
+              "text": "The shuttle goes across, the reed beats it home, and the cloth grows a few centimetres at a time.",
+              "image": "assets/img/places/sari-weaving.jpg",
+              "caption": "Weaving in progress"
+            },
+            {
+              "title": "Finishing",
+              "text": "Cloth is taken off the loom, checked, fringes tied, washed where needed and folded.",
+              "image": "assets/img/products/scarf-cotton-herringbone.jpg",
+              "caption": "Hand-tied fringe"
+            }
+          ]
+        },
+        {
+          "type": "features",
+          "visible": true,
+          "eyebrow": "Care",
+          "title": "Looking after handloom",
+          "items": [
+            {
+              "title": "Wash gently",
+              "text": "Dry clean silk for the first wash; afterwards a mild hand wash in cool water."
+            },
+            {
+              "title": "Dry in shade",
+              "text": "Avoid wringing and harsh sun to keep lustre and colour."
+            },
+            {
+              "title": "Press with care",
+              "text": "Iron on low to medium heat, on the reverse side."
+            },
+            {
+              "title": "Is it real silk?",
+              "text": "Burn a few loose threads. Real silk smells like burnt hair."
+            }
+          ]
+        },
+        {
+          "type": "enquiry",
+          "visible": true,
+          "eyebrow": "Samples",
+          "title": "Feel it before you order",
+          "text": "Ask us for a swatch set of the weaves you like."
+        }
+      ]
+    },
+    "about": {
+      "title": "About us | Odisha Handloom, Bhubaneswar",
+      "sections": [
+        {
+          "type": "pagehead",
+          "visible": true,
+          "eyebrow": "About us",
+          "title": "A collective of looms, one promise of quality",
+          "text": "Odisha Handloom is based in Bhubaneswar. We work with handloom weavers and artisans of Odisha to make scarves and fabrics for buyers in India and abroad.",
+          "image": "assets/img/places/lingaraj.jpg"
+        },
+        {
+          "type": "split",
+          "visible": true,
+          "eyebrow": "Our purpose",
+          "title": "Keep the loom busy, keep the craft alive",
+          "text": "Handloom survives when weavers have steady work. By connecting their skill with wholesale and export demand, we aim to make weaving a livelihood the next generation chooses.",
+          "image": "assets/img/places/loom.jpg",
+          "caption": "Sambalpuri ikat loom, Odisha",
+          "bullets": [
+            "Steady, planned orders for weaving households",
+            "Design support for global markets",
+            "Honest description of every fibre and blend"
+          ],
+          "linkLabel": "",
+          "link": ""
+        },
+        {
+          "type": "process",
+          "visible": true,
+          "eyebrow": "Working with us",
+          "title": "From enquiry to shipment",
+          "steps": [
+            {
+              "title": "Your brief",
+              "text": "Tell us the product, fibre, colours, quantity and target date.",
+              "image": "assets/img/places/museum1.jpg",
+              "caption": ""
+            },
+            {
+              "title": "Swatches & samples",
+              "text": "We share swatches and weave a sample for your approval.",
+              "image": "assets/img/products/fabric-mulberry-check.jpg",
+              "caption": ""
+            },
+            {
+              "title": "Quotation",
+              "text": "Price per piece or metre, minimum quantity, lead time and terms.",
+              "image": "assets/img/products/fabric-ghicha-stripe.jpg",
+              "caption": ""
+            },
+            {
+              "title": "Weaving",
+              "text": "Production is scheduled across looms, with checks along the way.",
+              "image": "assets/img/places/sari-weaving.jpg",
+              "caption": ""
+            },
+            {
+              "title": "Quality & packing",
+              "text": "Inspection, labelling and export packing.",
+              "image": "assets/img/products/scarf-eri.jpg",
+              "caption": ""
+            },
+            {
+              "title": "Dispatch",
+              "text": "Shipping to you or your forwarder, with documents shared.",
+              "image": "assets/img/places/konark.jpg",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "type": "enquiry",
+          "visible": true,
+          "eyebrow": "Work with us",
+          "title": "Let's weave your next collection",
+          "text": "Buyers, designers, importers and artisans are all welcome to write."
+        }
+      ]
+    },
+    "contact": {
+      "title": "Contact | Odisha Handloom",
+      "eyebrow": "Contact",
+      "heading": "Write to the loom",
+      "intro": "Share a few details and your enquiry reaches us by email. We reply with samples, availability and pricing."
+    }
+  },
+  "fibres": [
+    {
+      "id": "tussar",
+      "name": "Tussar",
+      "local": "Kosa · Wild Silk",
+      "tagline": "A fragment of the forest",
+      "image": "assets/img/places/cocoons.jpg",
+      "story": "Tussar, called Kosa in Sanskrit, comes from silkworms reared in the open on sal, asan and arjun trees. In Odisha it is produced by tribal communities of Keonjhar, Mayurbhanj and Gajapati. Its natural dull gold shifts between two shades as the light moves across it.",
+      "traits": [
+        "Textured, grainy surface",
+        "Porous, lighter and cooler than many silks",
+        "Natural gold tone",
+        "Comfortable in warm climates"
+      ],
+      "uses": "Stoles, jackets, shirting, sarees, cushions",
+      "steps": [
+        {
+          "title": "Forest rearing",
+          "text": "Silkworms feed on host trees in the wild."
+        },
+        {
+          "title": "Cocoon harvest",
+          "text": "Cocoons are collected and sorted."
+        },
+        {
+          "title": "Softening",
+          "text": "Cocoons are cooked to loosen the natural gum."
+        },
+        {
+          "title": "Reeling",
+          "text": "Filament is drawn and twisted into yarn."
+        },
+        {
+          "title": "Handweaving",
+          "text": "Woven on the loom, often with the natural colour intact."
+        }
+      ],
+      "swatch": "assets/img/places/cocoons.jpg"
+    },
+    {
+      "id": "peduncle",
+      "name": "Tussar Peduncle",
+      "local": "The yarn of life",
+      "tagline": "Nothing wasted",
+      "image": "assets/img/places/museum4.jpg",
+      "story": "Before it spins its cocoon, the tussar silkworm builds a stiff dark stalk to hang it from the twig. This peduncle was once woven into the warm Katia chaddar worn by men in Odisha. Finer spun peduncle yarn now makes elegant material for jackets, kurtas and shirts.",
+      "traits": [
+        "Dark brown natural colour",
+        "Warm and substantial drape",
+        "Uses material once treated as waste",
+        "Blends well with tussar and mulberry"
+      ],
+      "uses": "Jackets, kurtas, shirting, throws",
+      "steps": [
+        {
+          "title": "Collect",
+          "text": "Stalks are cut from harvested cocoons."
+        },
+        {
+          "title": "Clean",
+          "text": "They are boiled, washed and dried."
+        },
+        {
+          "title": "Spin",
+          "text": "Fibres are spun into a slubbed yarn."
+        },
+        {
+          "title": "Weave",
+          "text": "Usually as weft against a finer tussar warp."
+        }
+      ],
+      "swatch": "assets/img/places/museum4.jpg"
+    },
+    {
+      "id": "eri",
+      "name": "Eri Silk",
+      "local": "Endi · Ahimsa (peace) silk",
+      "tagline": "Silk that lets the moth live",
+      "image": "assets/img/products/scarf-eri.jpg",
+      "story": "The name comes from the Assamese word for castor, the leaf the worm eats. Eri yarn is processed from open cocoons without sacrificing the pupa, which is why it is known as Ahimsa silk. In Odisha, eri shawls called chadars have long been woven with a cotton warp and eri weft.",
+      "traits": [
+        "Soft, wool-like handle",
+        "Strong, durable and elastic",
+        "Warm in winter, cool in summer",
+        "Blends with wool, cashmere, bamboo, linen and ramie"
+      ],
+      "uses": "Stoles, shawls, sarees, home furnishings",
+      "steps": [
+        {
+          "title": "Castor feeding",
+          "text": "Worms are reared on castor leaves."
+        },
+        {
+          "title": "Moth emerges",
+          "text": "The moth leaves the open cocoon alive."
+        },
+        {
+          "title": "Degumming",
+          "text": "Empty cocoons are boiled and cleaned."
+        },
+        {
+          "title": "Spinning",
+          "text": "Short fibres are spun, like wool or cotton."
+        },
+        {
+          "title": "Weaving",
+          "text": "Handwoven into soft, matte cloth."
+        }
+      ],
+      "swatch": "assets/img/texture/scarf-eri.jpg"
+    },
+    {
+      "id": "mulberry",
+      "name": "Mulberry Silk",
+      "local": "Bombyx mori",
+      "tagline": "The classic lustre",
+      "image": "assets/img/products/scarf-mulberry-silk.jpg",
+      "story": "Mulberry silk comes from the domesticated Bombyx mori silkworm, raised on mulberry leaves. Its cocoon unwinds as a long, continuous filament, giving the smoothest and most even of silk yarns.",
+      "traits": [
+        "Smooth with soft sheen",
+        "Fine and even weave",
+        "Takes colour beautifully",
+        "Fluid drape"
+      ],
+      "uses": "Scarves, shirting, dresses, linings",
+      "steps": [
+        {
+          "title": "Sericulture",
+          "text": "Worms are raised on mulberry leaves."
+        },
+        {
+          "title": "Cocooning",
+          "text": "Each worm spins one continuous filament."
+        },
+        {
+          "title": "Reeling",
+          "text": "Cocoons are softened and unwound together."
+        },
+        {
+          "title": "Twisting",
+          "text": "Filaments are twisted into yarn."
+        },
+        {
+          "title": "Weaving",
+          "text": "Woven into fine, lustrous cloth."
+        }
+      ],
+      "swatch": "assets/img/texture/scarf-mulberry-silk.jpg"
+    },
+    {
+      "id": "ghicha",
+      "name": "Ghicha",
+      "local": "Hand-drawn wild silk",
+      "tagline": "Texture you can read with your fingers",
+      "image": "assets/img/products/fabric-ghicha-stripe.jpg",
+      "story": "Ghicha is drawn by hand from tussar cocoons that cannot be reeled as continuous filament. The thick-and-thin yarn leaves a lively, irregular line in the cloth.",
+      "traits": [
+        "Bold slubs",
+        "Matte, earthy finish",
+        "Excellent contrast in stripes",
+        "Each metre slightly different"
+      ],
+      "uses": "Shirting, jackets, stoles, upholstery accents",
+      "steps": [
+        {
+          "title": "Select",
+          "text": "Pierced or uneven cocoons are set aside."
+        },
+        {
+          "title": "Draw",
+          "text": "Fibre is pulled and twisted by hand."
+        },
+        {
+          "title": "Weave",
+          "text": "Used as weft to build texture."
+        }
+      ],
+      "swatch": "assets/img/texture/fabric-ghicha-stripe.jpg"
+    },
+    {
+      "id": "linen",
+      "name": "Linen",
+      "local": "Flax fibre",
+      "tagline": "Cool, crisp and honest",
+      "image": "assets/img/products/scarf-linen.jpg",
+      "story": "Linen is made from the flax plant. Woven on a handloom it has an airy, dry handle that becomes softer with every wash.",
+      "traits": [
+        "Highly breathable",
+        "Absorbent",
+        "Softens with use",
+        "Relaxed, natural creases"
+      ],
+      "uses": "Summer stoles, shirting, table linen, curtains",
+      "steps": [
+        {
+          "title": "Flax",
+          "text": "Stems are retted to free the fibre."
+        },
+        {
+          "title": "Spin",
+          "text": "Long fibres are spun into yarn."
+        },
+        {
+          "title": "Weave",
+          "text": "Handwoven with an open, airy sett."
+        }
+      ],
+      "swatch": "assets/img/texture/scarf-linen.jpg"
+    },
+    {
+      "id": "cotton",
+      "name": "Cotton",
+      "local": "Including herringbone and crinkle weaves",
+      "tagline": "Everyday softness",
+      "image": "assets/img/products/scarf-cotton-herringbone.jpg",
+      "story": "Cotton is the backbone of Odisha's looms. Changing only the weave or the yarn twist gives a herringbone, a crinkle or a plain cloth with a completely different feel.",
+      "traits": [
+        "Soft against skin",
+        "Easy care",
+        "Year-round wear",
+        "Great for colour and pattern"
+      ],
+      "uses": "Scarves, towels, apparel, home textiles",
+      "steps": [
+        {
+          "title": "Yarn",
+          "text": "Cotton is spun and selected by count."
+        },
+        {
+          "title": "Set the weave",
+          "text": "Plain, twill, herringbone or crinkle."
+        },
+        {
+          "title": "Weave & finish",
+          "text": "Washed, fringed and folded."
+        }
+      ],
+      "swatch": "assets/img/texture/scarf-cotton-herringbone.jpg"
+    },
+    {
+      "id": "tissue",
+      "name": "Tissue Silk",
+      "local": "Sheer and shimmering",
+      "tagline": "Light as a veil",
+      "image": "",
+      "story": "Tissue is a very light, sheer weave that typically pairs a fine silk yarn with a metallic or high-lustre thread to give a soft glow. Samples are made to order.",
+      "traits": [
+        "Sheer and featherweight",
+        "Gentle shimmer",
+        "Occasion wear",
+        "Made to order"
+      ],
+      "uses": "Evening stoles, dupattas, overlays",
+      "steps": [
+        {
+          "title": "Fine warp",
+          "text": "A delicate silk warp is set."
+        },
+        {
+          "title": "Lustre weft",
+          "text": "A shining thread is woven across."
+        },
+        {
+          "title": "Careful finish",
+          "text": "Handled and packed flat."
+        }
+      ],
+      "swatch": ""
+    }
+  ],
+  "products": [
+    {
+      "id": "mulberry-silk-stole",
+      "category": "scarf",
+      "name": "Mulberry Silk Stole",
+      "fibre": "mulberry",
+      "image": "assets/img/products/scarf-mulberry-silk.jpg",
+      "detail": "assets/img/texture/scarf-mulberry-silk.jpg",
+      "short": "Fine ivory silk with hand-knotted fringe.",
+      "story": "A quiet, luminous stole in natural ivory. Fine mulberry yarn gives a smooth surface that drapes close and takes dye evenly if you want your own colour.",
+      "weave": "Plain weave",
+      "colour": "Natural ivory, dyeable to order"
+    },
+    {
+      "id": "eri-dyed-stole",
+      "category": "scarf",
+      "name": "Eri Silk Dyed Stole",
+      "fibre": "eri",
+      "image": "assets/img/products/scarf-eri-dyed.jpg",
+      "detail": "assets/img/texture/scarf-eri-dyed.jpg",
+      "short": "Sea-green peace silk with golden twisted tassels.",
+      "story": "Eri holds colour with a soft, matte depth. A sea-green body is finished with twisted tassels in warm mustard.",
+      "weave": "Plain weave",
+      "colour": "Sea green with mustard, custom colours on request"
+    },
+    {
+      "id": "eri-stole",
+      "category": "scarf",
+      "name": "Eri Stole",
+      "fibre": "eri",
+      "image": "assets/img/products/scarf-eri.jpg",
+      "detail": "assets/img/texture/scarf-eri.jpg",
+      "short": "Undyed Ahimsa silk, soft and warm.",
+      "story": "Left in its own cream shade, this stole shows the woolly softness that makes eri loved in both summer and winter.",
+      "weave": "Plain weave",
+      "colour": "Natural cream"
+    },
+    {
+      "id": "tussar-ghicha-stole",
+      "category": "scarf",
+      "name": "Tussar Ghicha Stole",
+      "fibre": "ghicha",
+      "image": "assets/img/products/scarf-tussar-ghicha.jpg",
+      "detail": "assets/img/texture/scarf-tussar-ghicha.jpg",
+      "short": "Honey and white bands with a raw grain.",
+      "story": "Bands of hand-drawn ghicha and pale yarn create a stripe that is never perfectly regular, which is the point.",
+      "weave": "Striped plain weave",
+      "colour": "Natural honey and off-white"
+    },
+    {
+      "id": "tussar-eri-stole",
+      "category": "scarf",
+      "name": "Tussar Eri Stole",
+      "fibre": "tussar",
+      "image": "assets/img/products/scarf-tussar-eri.jpg",
+      "detail": "assets/img/texture/scarf-tussar-eri.jpg",
+      "short": "Two wild silks in one cloth.",
+      "story": "The crisp grain of tussar meets the softness of eri. Dark flecks run through a sandy ground like lines on bark.",
+      "weave": "Plain weave with slubbed weft",
+      "colour": "Natural sand with dark flecks"
+    },
+    {
+      "id": "linen-stole",
+      "category": "scarf",
+      "name": "Linen Stole",
+      "fibre": "linen",
+      "image": "assets/img/products/scarf-linen.jpg",
+      "detail": "assets/img/texture/scarf-linen.jpg",
+      "short": "Airy white linen for warm days.",
+      "story": "A simple white stole that breathes, softens with washing and goes with everything.",
+      "weave": "Open plain weave",
+      "colour": "White"
+    },
+    {
+      "id": "wrinkle-stole",
+      "category": "scarf",
+      "name": "Wrinkle Stole",
+      "fibre": "cotton",
+      "image": "assets/img/products/scarf-wrinkle.jpg",
+      "detail": "assets/img/texture/scarf-wrinkle.jpg",
+      "short": "Crinkled texture, no ironing needed.",
+      "story": "A crinkle finish gives movement and stretch. Packs small and comes out looking exactly right.",
+      "weave": "Crinkle weave",
+      "colour": "Pale grey-ivory"
+    },
+    {
+      "id": "cotton-herringbone",
+      "category": "scarf",
+      "name": "Cotton Herringbone",
+      "fibre": "cotton",
+      "image": "assets/img/products/scarf-cotton-herringbone.jpg",
+      "detail": "assets/img/texture/scarf-cotton-herringbone.jpg",
+      "short": "Sage band, chevron weave, knotted fringe.",
+      "story": "The herringbone twill shows as fine chevrons up close. A broad sage band and macramé-style knots finish it.",
+      "weave": "Herringbone twill",
+      "colour": "White with sage band"
+    },
+    {
+      "id": "eri-temple-border",
+      "category": "scarf",
+      "name": "Eri Temple-Border Stole",
+      "fibre": "eri",
+      "image": "assets/img/products/scarf-eri-temple-border.jpg",
+      "detail": "",
+      "short": "Ivory eri with an indigo temple border.",
+      "story": "Odisha's temple spires march along the border in deep indigo, followed by rows of dots and fine lines.",
+      "weave": "Plain weave with woven border",
+      "colour": "Ivory and indigo"
+    },
+    {
+      "id": "mulberry-check",
+      "category": "fabric",
+      "name": "Mulberry Silk Check",
+      "fibre": "mulberry",
+      "image": "assets/img/products/fabric-mulberry-check.jpg",
+      "detail": "assets/img/texture/fabric-mulberry-check.jpg",
+      "short": "Indigo windowpane on lustrous ivory.",
+      "story": "A crisp check in pure mulberry yarn, woven for premium shirting.",
+      "weave": "Yarn-dyed check",
+      "colour": "Ivory with indigo lines"
+    },
+    {
+      "id": "cotton-ghicha-stripe",
+      "category": "fabric",
+      "name": "Cotton Ghicha Stripe",
+      "fibre": "ghicha",
+      "image": "assets/img/products/fabric-ghicha-stripe.jpg",
+      "detail": "assets/img/texture/fabric-ghicha-stripe.jpg",
+      "short": "Raw silk grain with bold black lines.",
+      "story": "Cotton meets ghicha: a rugged, graphic cloth that looks as good on a sofa as on a jacket.",
+      "weave": "Striped, cotton and ghicha",
+      "colour": "Grey-beige with black"
+    },
+    {
+      "id": "peduncle-pinstripe",
+      "category": "fabric",
+      "name": "Mulberry Peduncle Pinstripe",
+      "fibre": "peduncle",
+      "image": "assets/img/products/fabric-peduncle-pinstripe.jpg",
+      "detail": "assets/img/texture/fabric-peduncle-pinstripe.jpg",
+      "short": "Taupe peduncle ground with fine white lines.",
+      "story": "The natural brown of peduncle yarn against bright mulberry pinstripes. Quietly luxurious for shirts and jackets.",
+      "weave": "Pinstripe",
+      "colour": "Natural taupe and white"
+    },
+    {
+      "id": "mulberry-tussar-band",
+      "category": "fabric",
+      "name": "Mulberry Tussar Broad Stripe",
+      "fibre": "tussar",
+      "image": "assets/img/products/fabric-tussar-band.jpg",
+      "detail": "assets/img/texture/fabric-tussar-band.jpg",
+      "short": "Wide natural bands with a satin glow.",
+      "story": "Alternating mulberry and tussar bands, undyed. A natural choice for dresses, cushions and curtains.",
+      "weave": "Broad stripe",
+      "colour": "Pearl and natural tussar"
+    },
+    {
+      "id": "silk-pencil-stripe",
+      "category": "fabric",
+      "name": "Silk Pencil Stripe",
+      "fibre": "tussar",
+      "image": "assets/img/products/fabric-tussar-fine-stripe.jpg",
+      "detail": "assets/img/texture/fabric-tussar-fine-stripe.jpg",
+      "short": "Slim grey stripe on warm beige silk.",
+      "story": "A tailoring stripe on a softly shining silk ground.",
+      "weave": "Pencil stripe",
+      "colour": "Warm beige with grey"
+    }
+  ]
+}
