@@ -1,6 +1,6 @@
-# Odisha Handloom
+# Odisha Handloom Exports
 
-Portfolio website for Odisha Handloom, Bhubaneswar: handwoven scarves and fabrics. Plain HTML, CSS and JavaScript, no build step.
+Portfolio website for Odisha Handloom Exports, Bhubaneswar: handwoven scarves and fabrics. Plain HTML, CSS and JavaScript, no build step.
 
 ## Editing content
 Open `admin.html` on the live site. Edit, press **Preview**, then **Publish**.

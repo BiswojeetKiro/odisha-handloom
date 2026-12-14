@@ -1,6 +1,6 @@
 {
   "settings": {
-    "brand": "Odisha Handloom",
+    "brand": "Odisha Handloom Exports",
     "tagline": "Handwoven scarves & fabrics from Odisha, India",
     "city": "Bhubaneswar, Odisha, India",
     "email": "biswajeetkiro@gmail.com",
@@ -11,7 +11,7 @@
   },
   "pages": {
     "home": {
-      "title": "Odisha Handloom | Handwoven silk scarves & fabrics from India",
+      "title": "Odisha Handloom Exports | Handwoven silk scarves & fabrics from India",
       "sections": [
         {
           "type": "hero",
@@ -252,21 +252,21 @@
       ]
     },
     "scarves": {
-      "title": "Handwoven Scarves & Stoles | Odisha Handloom",
+      "title": "Handwoven Scarves & Stoles | Odisha Handloom Exports",
       "eyebrow": "Scarves & Stoles",
       "heading": "Light on the shoulder, rich in the hand",
       "intro": "Each stole is woven on a handloom, then finished with hand-tied or twisted fringe. Small differences in the yarn are the signature of handwork.",
       "image": "assets/img/products/scarf-tussar-ghicha.jpg"
     },
     "fabrics": {
-      "title": "Handloom Silk & Blended Fabrics | Odisha Handloom",
+      "title": "Handloom Silk & Blended Fabrics | Odisha Handloom Exports",
       "eyebrow": "Fabrics",
       "heading": "Yardage with a grain you can feel",
       "intro": "For shirting, jackets, dresses, cushions, curtains and table linen. Ask for swatches, width, weight and volume pricing.",
       "image": "assets/img/products/fabric-peduncle-pinstripe.jpg"
     },
     "craft": {
-      "title": "The Craft: fibres, process and stories | Odisha Handloom",
+      "title": "The Craft: fibres, process and stories | Odisha Handloom Exports",
       "sections": [
         {
           "type": "pagehead",
@@ -375,14 +375,14 @@
       ]
     },
     "about": {
-      "title": "About us | Odisha Handloom, Bhubaneswar",
+      "title": "About us | Odisha Handloom Exports, Bhubaneswar",
       "sections": [
         {
           "type": "pagehead",
           "visible": true,
           "eyebrow": "About us",
           "title": "A collective of looms, one promise of quality",
-          "text": "Odisha Handloom is based in Bhubaneswar. We work with handloom weavers and artisans of Odisha to make scarves and fabrics for buyers in India and abroad.",
+          "text": "Odisha Handloom Exports is based in Bhubaneswar. We work with handloom weavers and artisans of Odisha to make scarves and fabrics for buyers in India and abroad.",
           "image": "assets/img/places/lingaraj.jpg"
         },
         {
@@ -455,7 +455,7 @@
       ]
     },
     "contact": {
-      "title": "Contact | Odisha Handloom",
+      "title": "Contact | Odisha Handloom Exports",
       "eyebrow": "Contact",
       "heading": "Write to the loom",
       "intro": "Share a few details and your enquiry reaches us by email. We reply with samples, availability and pricing."
