@@ -4,42 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#1b1612">
 <title>Admin | Odisha Handloom Exports</title>
 <link rel="stylesheet" href="assets/css/admin.css">
 </head>
 <body>
-<header>
-  <strong>Odisha Handloom Exports · Admin</strong>
-  <span id="state" role="status"></span>
-  <div class="actions">
-    <button type="button" id="preview">Preview</button>
-    <button type="button" id="publish" class="primary">Publish</button>
-    <details class="menu"><summary>More</summary>
-      <div>
-        <button type="button" id="export">Download backup</button>
-        <label class="file">Restore backup<input type="file" id="import" accept="application/json"></label>
-        <button type="button" id="discard">Discard my draft</button>
-        <a href="index.html">View website</a>
-      </div>
-    </details>
-  </div>
-</header>
-<div class="layout">
-  <nav id="tabs" aria-label="Areas"></nav>
-  <main id="editor">Loading…</main>
+<div id="app" aria-live="polite">
+  <p class="boot">Loading the dashboard…</p>
 </div>
-<dialog id="gh">
-  <form method="dialog">
-    <h2>Publish to the live website</h2>
-    <p>Publishing saves your changes to your GitHub repository. You need an access token once: GitHub → Settings → Developer settings → Fine-grained tokens. Give it access to this repository only, with <b>Contents: Read and write</b>.</p>
-    <label>GitHub username<input name="owner" required autocomplete="off"></label>
-    <label>Repository name<input name="repo" required autocomplete="off"></label>
-    <label>Branch<input name="branch" required value="main"></label>
-    <label>Access token<input name="token" type="password" required autocomplete="off"></label>
-    <label class="check"><input type="checkbox" name="remember"> Remember the token on this device (only on your own computer)</label>
-    <div class="row"><button value="cancel" formnovalidate>Cancel</button><button value="go" class="primary">Publish now</button></div>
-  </form>
-</dialog>
+<noscript><p class="boot">The dashboard needs JavaScript.</p></noscript>
 <script src="assets/js/admin.js"></script>
 </body>
 </html>
