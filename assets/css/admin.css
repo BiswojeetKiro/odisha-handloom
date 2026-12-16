@@ -160,7 +160,8 @@ table.t { width: 100%; border-collapse: collapse; }
 .pcard { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #fff; cursor: pointer; text-align: left; padding: 0; transition: box-shadow .15s, border-color .15s, transform .15s; display: block; width: 100%; }
 .pcard:hover { box-shadow: 0 8px 24px rgba(23, 19, 15, .12); border-color: var(--brass); transform: translateY(-2px); }
 .pcard .ph2 { aspect-ratio: 4 / 3; background: #efe9dc; display: grid; place-items: center; color: var(--faint); }
-.pcard img { width: 100%; height: 100%; object-fit: cover; }
+.pcard .ph2 { position: relative; overflow: hidden; }
+.pcard img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .pcard .pb { padding: 12px 14px 14px; }
 .pcard b { display: block; font-weight: 650; }
 .pcard small { color: var(--muted); display: block; margin-top: 2px; }

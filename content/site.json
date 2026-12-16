@@ -155,28 +155,11 @@
           "link": "about.html"
         },
         {
-          "type": "heritage",
+          "type": "swatchbook",
           "visible": true,
-          "eyebrow": "The story in our weaves",
-          "title": "Cocoon, stalk and border: how our cloth gets its character",
-          "text": "The tussar silkworm hangs its cocoon from a dark stalk, the peduncle. Once set aside, it is now spun into our earthy pinstripe. Hand-drawn ghicha gives the black stripe cloth its raised, uneven line, and eri, spun without harming the moth, carries an indigo temple border.",
-          "colours": [
-            {
-              "name": "Gold",
-              "hex": "#e0ad2b",
-              "meaning": "Tussar silk"
-            },
-            {
-              "name": "Brown",
-              "hex": "#96603a",
-              "meaning": "Peduncle yarn"
-            },
-            {
-              "name": "Indigo",
-              "hex": "#4b57b4",
-              "meaning": "Eri temple border"
-            }
-          ]
+          "eyebrow": "The fabric book",
+          "title": "Turn the pages, see every weave up close",
+          "text": "Cut pieces from our own cloth, bound like a sample book. Turn a page to compare grain, stripe and colour, then ask us for swatches of the ones you like."
         },
         {
           "type": "features",
@@ -1132,5 +1115,147 @@
         }
       }
     ]
-  }
+  },
+  "swatches": [
+    {
+      "name": "Mulberry Silk Check",
+      "image": "assets/img/texture/fabric-mulberry-check.webp",
+      "fibre": "mulberry",
+      "weave": "Yarn-dyed check",
+      "colour": "Ivory with indigo lines",
+      "uses": "Scarves, shirting, dresses, linings",
+      "text": "Indigo windowpane on lustrous ivory.",
+      "product": "mulberry-check"
+    },
+    {
+      "name": "Cotton Ghicha Stripe",
+      "image": "assets/img/texture/fabric-ghicha-stripe.webp",
+      "fibre": "ghicha",
+      "weave": "Striped, cotton and ghicha",
+      "colour": "Grey-beige with black",
+      "uses": "Shirting, jackets, stoles, upholstery accents",
+      "text": "Raw silk grain with bold black lines.",
+      "product": "cotton-ghicha-stripe"
+    },
+    {
+      "name": "Mulberry Peduncle Pinstripe",
+      "image": "assets/img/texture/fabric-peduncle-pinstripe.webp",
+      "fibre": "peduncle",
+      "weave": "Pinstripe",
+      "colour": "Natural taupe and white",
+      "uses": "Jackets, kurtas, shirting, throws",
+      "text": "Taupe peduncle ground with fine white lines.",
+      "product": "peduncle-pinstripe"
+    },
+    {
+      "name": "Mulberry Tussar Broad Stripe",
+      "image": "assets/img/texture/fabric-tussar-band.webp",
+      "fibre": "tussar",
+      "weave": "Broad stripe",
+      "colour": "Pearl and natural tussar",
+      "uses": "Stoles, jackets, shirting, sarees, cushions",
+      "text": "Wide natural bands with a satin glow.",
+      "product": "mulberry-tussar-band"
+    },
+    {
+      "name": "Silk Pencil Stripe",
+      "image": "assets/img/texture/fabric-tussar-fine-stripe.webp",
+      "fibre": "tussar",
+      "weave": "Pencil stripe",
+      "colour": "Warm beige with grey",
+      "uses": "Stoles, jackets, shirting, sarees, cushions",
+      "text": "Slim grey stripe on warm beige silk.",
+      "product": "silk-pencil-stripe"
+    },
+    {
+      "name": "Mulberry Silk Stole",
+      "image": "assets/img/texture/scarf-mulberry-silk.webp",
+      "fibre": "mulberry",
+      "weave": "Plain weave",
+      "colour": "Natural ivory, dyeable to order",
+      "uses": "Scarves, shirting, dresses, linings",
+      "text": "Fine ivory silk with hand-knotted fringe.",
+      "product": "mulberry-silk-stole"
+    },
+    {
+      "name": "Eri Silk Dyed Stole",
+      "image": "assets/img/texture/scarf-eri-dyed.webp",
+      "fibre": "eri",
+      "weave": "Plain weave",
+      "colour": "Sea green with mustard, custom colours on request",
+      "uses": "Stoles, shawls, sarees, home furnishings",
+      "text": "Sea-green peace silk with golden twisted tassels.",
+      "product": "eri-dyed-stole"
+    },
+    {
+      "name": "Eri Stole",
+      "image": "assets/img/texture/scarf-eri.webp",
+      "fibre": "eri",
+      "weave": "Plain weave",
+      "colour": "Natural cream",
+      "uses": "Stoles, shawls, sarees, home furnishings",
+      "text": "Undyed Ahimsa silk, soft and warm.",
+      "product": "eri-stole"
+    },
+    {
+      "name": "Tussar Ghicha Stole",
+      "image": "assets/img/texture/scarf-tussar-ghicha.webp",
+      "fibre": "ghicha",
+      "weave": "Striped plain weave",
+      "colour": "Natural honey and off-white",
+      "uses": "Shirting, jackets, stoles, upholstery accents",
+      "text": "Honey and white bands with a raw grain.",
+      "product": "tussar-ghicha-stole"
+    },
+    {
+      "name": "Tussar Eri Stole",
+      "image": "assets/img/texture/scarf-tussar-eri.webp",
+      "fibre": "tussar",
+      "weave": "Plain weave with slubbed weft",
+      "colour": "Natural sand with dark flecks",
+      "uses": "Stoles, jackets, shirting, sarees, cushions",
+      "text": "Two wild silks in one cloth.",
+      "product": "tussar-eri-stole"
+    },
+    {
+      "name": "Linen Stole",
+      "image": "assets/img/texture/scarf-linen.webp",
+      "fibre": "linen",
+      "weave": "Open plain weave",
+      "colour": "White",
+      "uses": "Summer stoles, shirting, table linen, curtains",
+      "text": "Airy white linen for warm days.",
+      "product": "linen-stole"
+    },
+    {
+      "name": "Wrinkle Stole",
+      "image": "assets/img/texture/scarf-wrinkle.webp",
+      "fibre": "cotton",
+      "weave": "Crinkle weave",
+      "colour": "Pale grey-ivory",
+      "uses": "Scarves, towels, apparel, home textiles",
+      "text": "Crinkled texture, no ironing needed.",
+      "product": "wrinkle-stole"
+    },
+    {
+      "name": "Cotton Herringbone",
+      "image": "assets/img/texture/scarf-cotton-herringbone.webp",
+      "fibre": "cotton",
+      "weave": "Herringbone twill",
+      "colour": "White with sage band",
+      "uses": "Scarves, towels, apparel, home textiles",
+      "text": "Sage band, chevron weave, knotted fringe.",
+      "product": "cotton-herringbone"
+    },
+    {
+      "name": "Eri Temple-Border Stole",
+      "image": "assets/img/products/scarf-eri-temple-border.webp",
+      "fibre": "eri",
+      "weave": "Plain weave with woven border",
+      "colour": "Ivory and indigo",
+      "uses": "Stoles, shawls, sarees, home furnishings",
+      "text": "Ivory eri with an indigo temple border.",
+      "product": "eri-temple-border"
+    }
+  ]
 }

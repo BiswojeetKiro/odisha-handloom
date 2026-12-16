@@ -95,9 +95,11 @@
     process: ["Step by step", "loom", "Numbered story with photos"], studio: ["Room views", "image", "One fabric in many rooms"], split: ["Photo and text", "image", "A photo beside a heading and text"],
     heritage: ["Story band", "book", "A dark band with story and artwork"], features: ["Highlights", "star", "Short points with icons"], gallery: ["Photo gallery", "grid", "A grid of enlargeable photos"],
     enquiry: ["Enquiry form", "mail", "Contact details and the enquiry form"], lifecycle: ["Cycle diagram", "loom", "A circle of stages"], pagehead: ["Page header", "flag", "Heading with a photo"],
+    swatchbook: ["Fabric book", "book", "Turning pages of cut fabric pieces (edit the pieces under Fabric book)"],
     text: ["Heading and text", "quote", "A centred heading and paragraph"], banner: ["Banner", "flag", "A call-to-action banner with photo"]
   };
   const TEMPLATES = {
+    swatchbook: { type: "swatchbook", visible: true, eyebrow: "The fabric book", title: "Turn the pages", text: "" },
     text: { type: "text", visible: true, eyebrow: "", title: "New heading", text: "" },
     split: { type: "split", visible: true, eyebrow: "", title: "New section", text: "", image: "", caption: "", bullets: [], linkLabel: "", link: "" },
     banner: { type: "banner", visible: true, eyebrow: "", title: "New banner", text: "", image: "", linkLabel: "", link: "contact.html" },
@@ -113,6 +115,7 @@
     fibres: { id: "", name: "New fibre", local: "", tagline: "", image: "", swatch: "", story: "", traits: [], uses: "", steps: [{ title: "", text: "" }] },
     images: { image: "", caption: "" }, items: { title: "", text: "" }, cards: { title: "", text: "", image: "", link: "", linkLabel: "View more" },
     steps: { title: "", text: "", image: "", caption: "" }, colours: { name: "", hex: "#a9772f", meaning: "" },
+    swatches: { name: "New fabric", image: "", fibre: "tussar", weave: "", colour: "", uses: "", text: "", product: "" },
     looks: { name: "New weave", product: "", visible: true, swatch: "", views: { living: "", bedroom: "", window: "", dining: "", lamp: "", veranda: "" } },
     rooms: { key: "", name: "", text: "" }
   };
@@ -131,6 +134,7 @@
     { group: "Catalogue", items: [
       { id: "products", label: "Products", icon: "box", count: () => D.products.length },
       { id: "fibres", label: "Fibres", icon: "leaf", count: () => D.fibres.length },
+      { id: "book", label: "Fabric book", icon: "book", count: () => (D.swatches || []).length },
       { id: "rooms", label: "Room views", icon: "image", count: () => (D.studio?.looks || []).length }] },
     { group: "Settings", items: [{ id: "settings", label: "Business details", icon: "gear", form: () => D.settings }] }
   ];
@@ -147,7 +151,7 @@
   const AREA = p => {
     const s = p.split("/");
     if (s[0] === "pages") return { home: "Home page", craft: "The Craft page", about: "About page", scarves: "Scarves page", fabrics: "Fabrics page", contact: "Contact page" }[s[1]] || "Pages";
-    return { products: "Products", fibres: "Fibres", studio: "Room views", settings: "Business details" }[s[0]] || s[0];
+    return { products: "Products", fibres: "Fibres", studio: "Room views", swatches: "Fabric book", settings: "Business details" }[s[0]] || s[0];
   };
   let diffCache = { json: "", map: null };
   function changes() {
@@ -525,6 +529,22 @@
   }
   function addFibre() { const f = clone(BLANK.fibres); f.id = "fibre-" + Date.now().toString(36); D.fibres.push(f); save(); log("Added a fibre"); render(); editFibre(f); }
 
+  function bookView() {
+    const list = D.swatches = D.swatches || [];
+    const move = (i, by) => { [list[i], list[i + by]] = [list[i + by], list[i]]; save(); render(); };
+    const cards = el("div", { class: "cards" }, list.map((x, i) => el("div", { class: "pcard", role: "button", tabIndex: 0, onclick: () => editSwatch(x), onkeydown: e => { if (e.key === "Enter" && e.target === e.currentTarget) editSwatch(x); } },
+      el("div", { class: "ph2" }, x.image ? el("img", { src: x.image, alt: "", loading: "lazy" }) : ico("image")),
+      el("div", { class: "pb" }, el("b", {}, `${i + 1}. ${x.name}`), el("small", {}, x.weave || "No weave noted"),
+        el("div", { style: "display:flex;gap:2px;margin-top:8px", onclick: e => e.stopPropagation() },
+          el("button", { class: "icon-btn", type: "button", "aria-label": "Earlier page", disabled: i === 0, onclick: () => move(i, -1) }, ico("up")),
+          el("button", { class: "icon-btn", type: "button", "aria-label": "Later page", disabled: i === list.length - 1, onclick: () => move(i, 1) }, ico("down")),
+          el("button", { class: "icon-btn", type: "button", "aria-label": "Delete", onclick: async () => { if (await confirmBox("Remove this page?", `“${x.name}” will leave the fabric book.`, "Remove", true)) { list.splice(i, 1); save(); log(`Removed “${x.name}” from the fabric book`); render(); } } }, ico("trash")))))));
+    return [head("Fabric book", "The turning sample book on the home page. Each card is one page, in this order. Use a close, flat photo of the cloth.", addBtn("Add fabric", addSwatch)),
+      el("section", { class: "card" }, list.length ? cards : el("div", { class: "empty" }, el("b", {}, "The book is empty"), "Add your first piece of fabric."))];
+  }
+  function editSwatch(x) { openEditor({ title: x.name || "Fabric", subtitle: "Fabric book page", obj: x, key: "swatches", logName: `fabric “${x.name}”` }); }
+  function addSwatch() { const x = clone(BLANK.swatches); D.swatches.push(x); save(); log("Added a page to the fabric book"); render(); editSwatch(x); }
+
   function roomsView() {
     D.studio = D.studio || { rooms: [], looks: [] };
     const rooms = D.studio.rooms, looks = D.studio.looks;
@@ -564,6 +584,7 @@
     else if (item.form) content = formView(item.form(), item.label, item.id === "settings" ? "Contact details used across the website and by the enquiry form." : `Heading area of the ${item.label.replace(" page", "")} page.`, item.id);
     else if (item.id === "products") content = productsView();
     else if (item.id === "fibres") content = fibresView();
+    else if (item.id === "book") content = bookView();
     else content = roomsView();
     view().replaceChildren(el("div", { class: "inner" }, ...content));
     paintStatus();
@@ -652,6 +673,7 @@
       ...flatNav.map(n => ({ t: n.label, k: "Go to", fn: () => goto(n.id) })),
       ...D.products.map(p => ({ t: p.name, k: "Product", fn: () => { goto("products"); setTimeout(() => editProduct(p), 50); } })),
       ...D.fibres.map(f => ({ t: f.name, k: "Fibre", fn: () => { goto("fibres"); setTimeout(() => editFibre(f), 50); } })),
+      ...(D.swatches || []).map(x => ({ t: x.name, k: "Fabric book", fn: () => { goto("book"); setTimeout(() => editSwatch(x), 50); } })),
       ...D.pages.home.sections.map(s => ({ t: s.title || SEC[s.type]?.[0] || s.type, k: "Home section", fn: () => { goto("home"); setTimeout(() => editSection(s, "Home page"), 50); } })),
       { t: "Publish changes", k: "Action", fn: openPublish }, { t: "Preview the website", k: "Action", fn: () => { if (save()) window.open("index.html?preview=1", "oh-preview"); } }
     ];
