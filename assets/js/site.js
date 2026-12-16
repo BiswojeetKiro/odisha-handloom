@@ -104,11 +104,10 @@
     heritage: s => `<div class="temple" aria-hidden="true"></div><section class="band heritage"><div class="wrap split"><div class="rv">${eyebrow(s.eyebrow)}<h2>${esc(s.title)}</h2><p class="lead">${esc(s.text)}</p>
         <div class="legend">${(s.colours || []).map(c => `<span><i style="background:${esc(c.hex)}"></i>${esc(c.name)}: ${esc(c.meaning)}</span>`).join("")}</div></div>
         <div class="rv">${weaveArt(s.colours || [])}<figcaption style="color:rgba(247,242,232,.55)">Artwork: the tussar cocoon and its stalk, our striped weaves and the temple border on our eri stole.</figcaption></div></div></section><div class="temple flip" aria-hidden="true"></div>`,
-    swatchbook: s => `<div class="temple" aria-hidden="true"></div><section class="band heritage"><div class="wrap split"><div class="rv">${eyebrow(s.eyebrow)}<h2>${esc(s.title)}</h2><p class="lead">${esc(s.text)}</p></div>
+    swatchbook: s => `<div class="temple" aria-hidden="true"></div><section class="band heritage book-band"><div class="wrap split"><div class="rv">${eyebrow(s.eyebrow)}<h2>${esc(s.title)}</h2><p class="lead">${esc(s.text)}</p></div>
         <div class="rv swatchbook" tabindex="0" role="group" aria-label="Fabric sample book">
-          <div class="book"><div class="page"></div></div>
+          <div class="book"><div class="page" aria-live="polite"></div></div>
           <div class="book-bar"><button type="button" data-turn="-1" aria-label="Previous fabric">&#8249;</button><span class="book-count"></span><button type="button" data-turn="1" aria-label="Next fabric">&#8250;</button></div>
-          <div class="book-info" aria-live="polite"></div>
         </div></div></section><div class="temple flip" aria-hidden="true"></div>`,
     features: s => `<section class="band"><div class="wrap">${head(s)}<div class="features">${(s.items || []).map((f, i) => `<div class="feature rv"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">${icons[i % icons.length]}</svg><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p></div>`).join("")}</div></div></section>`,
     gallery: s => `<section class="band tint"><div class="wrap">${head(s)}<div class="gallery">${(s.images || []).map(g => `<figure class="rv"><button type="button" data-zoom="${url(g.image)}" aria-label="Enlarge ${esc(g.caption)}"><img src="${url(g.image)}" alt="${esc(g.caption)}" loading="lazy"></button><figcaption>${esc(g.caption)}</figcaption></figure>`).join("")}</div></div></section>`,
@@ -365,14 +364,14 @@
     if (!root) return;
     const list = (D.swatches || []).filter(x => x.image);
     if (!list.length) { root.hidden = true; return; }
-    const book = $(".book", root), base = $(".page", root), count = $(".book-count", root), info = $(".book-info", root);
+    const book = $(".book", root), base = $(".page", root), count = $(".book-count", root);
     let at = 0, busy = false;
-    const leaf = x => `<div class="cut"><div class="cloth" style="background-image:url('${url(x.image)}')"></div></div><div class="tag"><b>${esc(x.name)}</b><span>${esc((fibreOf(x.fibre) || {}).name || "")}</span></div>`;
-    const details = () => {
-      const x = list[at], made = D.products.find(p => p.id === x.product);
-      count.textContent = `${at + 1} / ${list.length}`;
-      info.innerHTML = `<h3>${esc(x.name)}</h3>${x.text ? `<p>${esc(x.text)}</p>` : ""}<dl>${[["Fibre", (fibreOf(x.fibre) || {}).name], ["Weave", x.weave], ["Colour", x.colour], ["Best for", x.uses]].filter(r => r[1]).map(r => `<div><dt>${r[0]}</dt><dd>${esc(r[1])}</dd></div>`).join("")}</dl>${made ? `<a class="more" href="product.html?id=${encodeURIComponent(made.id)}">View this piece</a>` : `<a class="more" href="contact.html">Ask for a swatch</a>`}`;
+    // everything about a fabric sits on its own page, so picture and words are seen together
+    const leaf = x => {
+      const fibre = (fibreOf(x.fibre) || {}).name, made = D.products.find(p => p.id === x.product);
+      return `<div class="cut"><div class="cloth" style="background-image:url('${url(x.image)}')"></div></div><div class="note"><h3>${esc(x.name)}</h3>${x.text ? `<p>${esc(x.text)}</p>` : ""}<dl>${[["Fibre", fibre], ["Weave", x.weave], ["Colour", x.colour], ["Best for", x.uses]].filter(r => r[1]).map(r => `<div><dt>${r[0]}</dt><dd>${esc(r[1])}</dd></div>`).join("")}</dl>${made ? `<a href="product.html?id=${encodeURIComponent(made.id)}">View this piece</a>` : `<a href="contact.html">Ask for a swatch</a>`}</div>`;
     };
+    const details = () => { count.textContent = `${at + 1} / ${list.length}`; };
     function turn(step) {
       if (busy || list.length < 2) return;
       const next = (at + step + list.length) % list.length;
@@ -419,7 +418,7 @@
       };
       requestAnimationFrame(frame);
     }
-    root.addEventListener("click", e => { const b = e.target.closest("[data-turn]"); if (b) turn(+b.dataset.turn); else if (e.target.closest(".book")) turn(1); });
+    root.addEventListener("click", e => { const b = e.target.closest("[data-turn]"); if (b) turn(+b.dataset.turn); else if (e.target.closest(".book") && !e.target.closest("a")) turn(1); });
     root.addEventListener("keydown", e => { if (e.key === "ArrowRight") turn(1); else if (e.key === "ArrowLeft") turn(-1); });
     let x0 = null;
     book.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, { passive: true });
