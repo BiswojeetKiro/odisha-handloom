@@ -455,3 +455,11 @@ html.locked { overflow: hidden; }
 @media (max-width: 620px) {
   .split figure img, .step figure img, .gallery img, .heritage svg.shawl, .pagehead figure img { --scoop: 14px; }
 }
+
+/* ---------- every change of ground gets a woven edge ---------- */
+.band.tint::before, .band.tint::after, .marquee::after { content: ""; position: absolute; left: 0; right: 0; height: 22px; background: var(--teeth) repeat-x center bottom; pointer-events: none; }
+.band.tint { z-index: 1; }
+.band.tint::before { top: -21px; }
+.band.tint::after, .marquee::after { bottom: -21px; transform: scaleY(-1); }
+.marquee { position: relative; overflow-x: clip; overflow-y: visible; z-index: 1; }
+.tint + .dark, .dark + .tint { margin-top: 21px; }
