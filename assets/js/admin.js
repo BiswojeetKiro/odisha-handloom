@@ -207,10 +207,21 @@
     return new Promise((ok, bad) => {
       const img = new Image(), src = URL.createObjectURL(file);
       img.onload = () => {
-        const k = Math.min(1, 1600 / Math.max(img.width, img.height));
-        const c = el("canvas", { width: Math.round(img.width * k), height: Math.round(img.height * k) });
-        const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(img, 0, 0, c.width, c.height);
-        URL.revokeObjectURL(src); ok(c.toDataURL("image/jpeg", .82));
+        // aim for about 150 KB: lower the quality first, then the size
+        const draw = scale => {
+          const k = Math.min(1, 1600 / Math.max(img.width, img.height)) * scale;
+          const c = el("canvas", { width: Math.round(img.width * k), height: Math.round(img.height * k) });
+          const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(img, 0, 0, c.width, c.height);
+          return c;
+        };
+        let out = "";
+        for (const [scale, q] of [[1, .82], [1, .72], [.85, .74], [.7, .72], [.55, .7]]) {
+          const c = draw(scale);
+          out = c.toDataURL("image/webp", q);
+          if (!out.startsWith("data:image/webp")) out = c.toDataURL("image/jpeg", q);
+          if (out.length < 200000) break;
+        }
+        URL.revokeObjectURL(src); ok(out);
       };
       img.onerror = () => bad(new Error("This file is not a photo the browser can read."));
       img.src = src;
@@ -223,7 +234,7 @@
       if (typeof n === "string") { if (/^assets\/img\/.+\.(jpe?g|png|webp)$/i.test(n) || n.startsWith("data:image/")) seen.set(n, (seen.get(n) || 0) + 1); }
       else if (n && typeof n === "object") Object.values(n).forEach(walk);
     })(D);
-    return [...seen.keys()].filter(p => !p.endsWith("-s.jpg"));
+    return [...seen.keys()].filter(p => !/-s\.(jpg|webp)$/.test(p));
   }
   function pickFromLibrary() {
     return new Promise(res => modal("wide", (d, close) => {
@@ -584,7 +595,7 @@
       for (const k of Object.keys(node)) {
         const v = node[k];
         if (typeof v === "string" && v.startsWith("data:image/")) {
-          const path = `assets/img/uploads/${Date.now().toString(36)}-${++n}.jpg`;
+          const path = `assets/img/uploads/${Date.now().toString(36)}-${++n}.${v.startsWith("data:image/webp") ? "webp" : "jpg"}`;
           progress(`Uploading photo ${n}…`);
           await api(cfg, path, { method: "PUT", body: JSON.stringify({ message: "Add photo from admin", content: v.split(",")[1], branch: cfg.branch }) });
           node[k] = path; save();

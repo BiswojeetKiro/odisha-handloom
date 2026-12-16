@@ -27,7 +27,7 @@
   /* ---------- ornaments ---------- */
   const logo = '<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#1d1915"/><path fill="#d8b878" d="M4 31h32v3H4zM8 29l4-4v-3l4-3v-3l4-6 4 6v3l4 3v3l4 4z"/><circle cx="20" cy="23" r="2.4" fill="#8c2d21"/></svg>';
   // the Konark Sun Temple wheel, traced from a photograph of the stone
-  const wheel = () => '<img class="wheel" src="assets/img/konark-chakra.png" alt="" aria-hidden="true">';
+  const wheel = () => '<img class="wheel" src="assets/img/konark-chakra.webp" alt="" aria-hidden="true">';
   const threads = () => `<svg class="threads" viewBox="0 0 1440 56" preserveAspectRatio="none" aria-hidden="true">${["#a9772f", "#8c2d21", "#232a48", "#d8b878"].map((c, i) => `<path stroke="${c}" style="animation-delay:${i * .25}s" d="M0 ${14 + i * 10} C 240 ${-6 + i * 14}, 480 ${50 - i * 6}, 720 ${20 + i * 8} S 1200 ${i * 12}, 1440 ${24 + i * 7}"/>`).join("")}</svg>`;
   const icons = [
     '<path d="M4 8h24M4 16h24M4 24h24M9 3v26M16 3v26M23 3v26"/>',
@@ -111,7 +111,7 @@
     lifecycle: s => {
       const st = s.stages || [], n = st.length || 1;
       const nodes = st.map((t, i) => { const a = (i / n) * Math.PI * 2 - Math.PI / 2, x = 250 + 180 * Math.cos(a), y = 250 + 180 * Math.sin(a); return `<circle class="node" cx="${x}" cy="${y}" r="48"/><text x="${x}" y="${y + 6}" text-anchor="middle">${esc(t)}</text>`; }).join("");
-      return `<section class="band tint"><div class="wrap">${head(s)}<div class="cycle rv"><svg viewBox="0 0 500 500" role="img" aria-label="${esc(st.join(", then "))}"><circle class="orbit" cx="250" cy="250" r="180"/><g transform="translate(150 150) scale(.5)"><image href="assets/img/konark-chakra.png" width="400" height="400"/></g>${nodes}</svg></div></div></section>`;
+      return `<section class="band tint"><div class="wrap">${head(s)}<div class="cycle rv"><svg viewBox="0 0 500 500" role="img" aria-label="${esc(st.join(", then "))}"><circle class="orbit" cx="250" cy="250" r="180"/><g transform="translate(150 150) scale(.5)"><image href="assets/img/konark-chakra.webp" width="400" height="400"/></g>${nodes}</svg></div></div></section>`;
     },
     text: s => `<section class="band statement"><div class="wrap rv">${eyebrow(s.eyebrow)}<h2>${esc(s.title)}</h2><p class="lead">${esc(s.text)}</p></div></section>`,
     banner: s => `<section class="pagehead"><div>${eyebrow(s.eyebrow)}<h2>${esc(s.title)}</h2><p>${esc(s.text)}</p>${s.linkLabel ? `<a class="btn ghost" style="color:inherit;border-color:currentColor" href="${url(s.link)}">${esc(s.linkLabel)}</a>` : ""}</div><figure><img src="${url(s.image)}" alt="" loading="lazy"></figure></section>`
@@ -148,7 +148,7 @@
         // the half-width copy only exists for the built-in renders, not for photos uploaded in the editor
         if (src.startsWith("assets/img/rooms/")) {
           el.sizes = "(max-width: 1180px) 100vw, 1180px";
-          el.srcset = `${url(src.replace(/\.jpg$/, "-s.jpg"))} 800w, ${url(src)} 1440w`;
+          el.srcset = `${url(src.replace(/\.(jpg|webp)$/, "-s.$1"))} 800w, ${url(src)} 1440w`;
         } else el.removeAttribute("srcset");
         el.src = url(src);
       };

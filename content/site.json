@@ -19,8 +19,8 @@
           "eyebrow": "Odisha to the world",
           "title": "Cloth with a memory of the forest",
           "text": "Tussar gathered from sal and arjun groves. Eri spun without hurting the moth. Scarves and fabrics woven by hand with the artisans of Odisha, for brands, stores and importers around the world.",
-          "image": "assets/img/places/sari-weaving.jpg",
-          "inset": "assets/img/products/scarf-tussar-ghicha.jpg",
+          "image": "assets/img/places/sari-weaving.webp",
+          "inset": "assets/img/products/scarf-tussar-ghicha.webp",
           "primaryLabel": "Explore the collection",
           "primaryLink": "scarves.html",
           "secondaryLabel": "Request samples",
@@ -56,14 +56,14 @@
             {
               "title": "Scarves & Stoles",
               "text": "Mulberry, Eri, Tussar, linen and cotton. Fringed, finished and ready for your label.",
-              "image": "assets/img/products/scarf-eri-dyed.jpg",
+              "image": "assets/img/products/scarf-eri-dyed.webp",
               "link": "scarves.html",
               "linkLabel": "View scarves"
             },
             {
               "title": "Handwoven Fabrics",
               "text": "Shirting, apparel and home furnishing yardage in silk, silk blends and textured yarns.",
-              "image": "assets/img/products/fabric-tussar-band.jpg",
+              "image": "assets/img/products/fabric-tussar-band.webp",
               "link": "fabrics.html",
               "linkLabel": "View fabrics"
             }
@@ -95,37 +95,37 @@
             {
               "title": "Rearing in the wild",
               "text": "Silkworms feed on sal, asan and arjun leaves in the forests of districts such as Keonjhar, Mayurbhanj and Gajapati, tended by tribal communities.",
-              "image": "assets/img/places/eri-worm.jpg",
+              "image": "assets/img/places/eri-worm.webp",
               "caption": "Silkworms reared outdoors (Eri, shown)"
             },
             {
               "title": "Gathering cocoons",
               "text": "Cocoons are collected, sorted by size and shade, and strung up. The natural dull gold of the shell becomes the colour of the cloth.",
-              "image": "assets/img/places/cocoons.jpg",
+              "image": "assets/img/places/cocoons.webp",
               "caption": "Tasar cocoons"
             },
             {
               "title": "Saving the stem",
               "text": "The stalk that held each cocoon to its branch is called the peduncle. It is spun too, into a dark, textured yarn, so nothing is wasted.",
-              "image": "assets/img/places/museum4.jpg",
+              "image": "assets/img/places/museum4.webp",
               "caption": "Tussar peduncles"
             },
             {
               "title": "Reeling and spinning",
               "text": "Softened cocoons are reeled into filament or spun into slubbed yarns such as ghicha. Uneven by nature, this is what gives the fabric its grain.",
-              "image": "assets/img/places/museum5.jpg",
+              "image": "assets/img/places/museum5.webp",
               "caption": "Yarns at the Odisha Crafts Museum"
             },
             {
               "title": "Dyeing",
               "text": "Hanks are dipped, lifted and dried by hand. Many of our pieces stay undyed to keep the fibre's own shade.",
-              "image": "assets/img/places/dye.jpg",
+              "image": "assets/img/places/dye.webp",
               "caption": "Hand dyeing of yarn"
             },
             {
               "title": "Weaving",
               "text": "On a pit loom or frame loom, the weaver passes the shuttle pick by pick, reading tension by feel. A single length can take days.",
-              "image": "assets/img/places/loom.jpg",
+              "image": "assets/img/places/loom.webp",
               "caption": "Sambalpuri ikat loom, Odisha"
             }
           ]
@@ -143,7 +143,7 @@
           "eyebrow": "The people",
           "title": "We weave with them, not just buy from them",
           "text": "Our work starts at the weaver's doorstep. We agree the yarn, count, border and colour together, check the first metres on the loom, and plan batches around the household's rhythm, so quality holds as volume grows.",
-          "image": "assets/img/places/sari-weaving.jpg",
+          "image": "assets/img/places/sari-weaving.webp",
           "caption": "A weaver at the loom, Odisha",
           "bullets": [
             "Fair, agreed rates before a warp is set",
@@ -217,27 +217,27 @@
           "title": "The land that shapes the weave",
           "images": [
             {
-              "image": "assets/img/places/konark.jpg",
+              "image": "assets/img/places/konark.webp",
               "caption": "Stone wheel, Konark Sun Temple"
             },
             {
-              "image": "assets/img/places/museum1.jpg",
+              "image": "assets/img/places/museum1.webp",
               "caption": "Ikat textile with woven script"
             },
             {
-              "image": "assets/img/places/lingaraj.jpg",
+              "image": "assets/img/places/lingaraj.webp",
               "caption": "Lingaraj Temple, Bhubaneswar"
             },
             {
-              "image": "assets/img/places/yarn.jpg",
+              "image": "assets/img/places/yarn.webp",
               "caption": "Dyed yarn"
             },
             {
-              "image": "assets/img/places/museum3.jpg",
+              "image": "assets/img/places/museum3.webp",
               "caption": "Reeling and cocoons"
             },
             {
-              "image": "assets/img/places/museum2.jpg",
+              "image": "assets/img/places/museum2.webp",
               "caption": "Basket of cocoons"
             }
           ]
@@ -256,14 +256,14 @@
       "eyebrow": "Scarves & Stoles",
       "heading": "Light on the shoulder, rich in the hand",
       "intro": "Each stole is woven on a handloom, then finished with hand-tied or twisted fringe. Small differences in the yarn are the signature of handwork.",
-      "image": "assets/img/products/scarf-tussar-ghicha.jpg"
+      "image": "assets/img/products/scarf-tussar-ghicha.webp"
     },
     "fabrics": {
       "title": "Handloom Silk & Blended Fabrics | Odisha Handloom Exports",
       "eyebrow": "Fabrics",
       "heading": "Yardage with a grain you can feel",
       "intro": "For shirting, jackets, dresses, cushions, curtains and table linen. Ask for swatches, width, weight and volume pricing.",
-      "image": "assets/img/products/fabric-peduncle-pinstripe.jpg"
+      "image": "assets/img/products/fabric-peduncle-pinstripe.webp"
     },
     "craft": {
       "title": "The Craft: fibres, process and stories | Odisha Handloom Exports",
@@ -274,7 +274,7 @@
           "eyebrow": "The craft",
           "title": "Every thread has a biography",
           "text": "Where the fibre comes from, how it is turned into yarn, and why it behaves the way it does.",
-          "image": "assets/img/places/cocoons.jpg"
+          "image": "assets/img/places/cocoons.webp"
         },
         {
           "type": "fibres",
@@ -306,37 +306,37 @@
             {
               "title": "Fibre",
               "text": "Cocoons from forest and farm, flax and cotton from the field.",
-              "image": "assets/img/places/museum2.jpg",
+              "image": "assets/img/places/museum2.webp",
               "caption": "Cocoons"
             },
             {
               "title": "Yarn",
               "text": "Reeled for lustre or spun for texture. Count and twist decide the drape.",
-              "image": "assets/img/places/museum3.jpg",
+              "image": "assets/img/places/museum3.webp",
               "caption": "Reeling display"
             },
             {
               "title": "Colour",
               "text": "Dyed in hanks, or left natural.",
-              "image": "assets/img/places/yarn.jpg",
+              "image": "assets/img/places/yarn.webp",
               "caption": "Dyed yarn"
             },
             {
               "title": "Warp",
               "text": "Hundreds of parallel threads are measured, sized and drawn into the loom. In ikat, the yarn is tied and dyed to the pattern before this step.",
-              "image": "assets/img/places/loom.jpg",
+              "image": "assets/img/places/loom.webp",
               "caption": "Sambalpuri ikat loom"
             },
             {
               "title": "Weft",
               "text": "The shuttle goes across, the reed beats it home, and the cloth grows a few centimetres at a time.",
-              "image": "assets/img/places/sari-weaving.jpg",
+              "image": "assets/img/places/sari-weaving.webp",
               "caption": "Weaving in progress"
             },
             {
               "title": "Finishing",
               "text": "Cloth is taken off the loom, checked, fringes tied, washed where needed and folded.",
-              "image": "assets/img/products/scarf-cotton-herringbone.jpg",
+              "image": "assets/img/products/scarf-cotton-herringbone.webp",
               "caption": "Hand-tied fringe"
             }
           ]
@@ -383,7 +383,7 @@
           "eyebrow": "About us",
           "title": "A collective of looms, one promise of quality",
           "text": "Odisha Handloom Exports is based in Bhubaneswar. We work with handloom weavers and artisans of Odisha to make scarves and fabrics for buyers in India and abroad.",
-          "image": "assets/img/places/lingaraj.jpg"
+          "image": "assets/img/places/lingaraj.webp"
         },
         {
           "type": "split",
@@ -391,7 +391,7 @@
           "eyebrow": "Our purpose",
           "title": "Keep the loom busy, keep the craft alive",
           "text": "Handloom survives when weavers have steady work. By connecting their skill with wholesale and export demand, we aim to make weaving a livelihood the next generation chooses.",
-          "image": "assets/img/places/loom.jpg",
+          "image": "assets/img/places/loom.webp",
           "caption": "Sambalpuri ikat loom, Odisha",
           "bullets": [
             "Steady, planned orders for weaving households",
@@ -410,37 +410,37 @@
             {
               "title": "Your brief",
               "text": "Tell us the product, fibre, colours, quantity and target date.",
-              "image": "assets/img/places/museum1.jpg",
+              "image": "assets/img/places/museum1.webp",
               "caption": ""
             },
             {
               "title": "Swatches & samples",
               "text": "We share swatches and weave a sample for your approval.",
-              "image": "assets/img/products/fabric-mulberry-check.jpg",
+              "image": "assets/img/products/fabric-mulberry-check.webp",
               "caption": ""
             },
             {
               "title": "Quotation",
               "text": "Price per piece or metre, minimum quantity, lead time and terms.",
-              "image": "assets/img/products/fabric-ghicha-stripe.jpg",
+              "image": "assets/img/products/fabric-ghicha-stripe.webp",
               "caption": ""
             },
             {
               "title": "Weaving",
               "text": "Production is scheduled across looms, with checks along the way.",
-              "image": "assets/img/places/sari-weaving.jpg",
+              "image": "assets/img/places/sari-weaving.webp",
               "caption": ""
             },
             {
               "title": "Quality & packing",
               "text": "Inspection, labelling and export packing.",
-              "image": "assets/img/products/scarf-eri.jpg",
+              "image": "assets/img/products/scarf-eri.webp",
               "caption": ""
             },
             {
               "title": "Dispatch",
               "text": "Shipping to you or your forwarder, with documents shared.",
-              "image": "assets/img/places/konark.jpg",
+              "image": "assets/img/places/konark.webp",
               "caption": ""
             }
           ]
@@ -467,7 +467,7 @@
       "name": "Tussar",
       "local": "Kosa · Wild Silk",
       "tagline": "A fragment of the forest",
-      "image": "assets/img/places/cocoons.jpg",
+      "image": "assets/img/places/cocoons.webp",
       "story": "Tussar, called Kosa in Sanskrit, comes from silkworms reared in the open on sal, asan and arjun trees. In Odisha it is produced by tribal communities of Keonjhar, Mayurbhanj and Gajapati. Its natural dull gold shifts between two shades as the light moves across it.",
       "traits": [
         "Textured, grainy surface",
@@ -498,14 +498,14 @@
           "text": "Woven on the loom, often with the natural colour intact."
         }
       ],
-      "swatch": "assets/img/places/cocoons.jpg"
+      "swatch": "assets/img/places/cocoons.webp"
     },
     {
       "id": "peduncle",
       "name": "Tussar Peduncle",
       "local": "The yarn of life",
       "tagline": "Nothing wasted",
-      "image": "assets/img/places/museum4.jpg",
+      "image": "assets/img/places/museum4.webp",
       "story": "Before it spins its cocoon, the tussar silkworm builds a stiff dark stalk to hang it from the twig. This peduncle was once woven into the warm Katia chaddar worn by men in Odisha. Finer spun peduncle yarn now makes elegant material for jackets, kurtas and shirts.",
       "traits": [
         "Dark brown natural colour",
@@ -532,14 +532,14 @@
           "text": "Usually as weft against a finer tussar warp."
         }
       ],
-      "swatch": "assets/img/places/museum4.jpg"
+      "swatch": "assets/img/places/museum4.webp"
     },
     {
       "id": "eri",
       "name": "Eri Silk",
       "local": "Endi · Ahimsa (peace) silk",
       "tagline": "Silk that lets the moth live",
-      "image": "assets/img/products/scarf-eri.jpg",
+      "image": "assets/img/products/scarf-eri.webp",
       "story": "The name comes from the Assamese word for castor, the leaf the worm eats. Eri yarn is processed from open cocoons without sacrificing the pupa, which is why it is known as Ahimsa silk. In Odisha, eri shawls called chadars have long been woven with a cotton warp and eri weft.",
       "traits": [
         "Soft, wool-like handle",
@@ -570,14 +570,14 @@
           "text": "Handwoven into soft, matte cloth."
         }
       ],
-      "swatch": "assets/img/texture/scarf-eri.jpg"
+      "swatch": "assets/img/texture/scarf-eri.webp"
     },
     {
       "id": "mulberry",
       "name": "Mulberry Silk",
       "local": "Bombyx mori",
       "tagline": "The classic lustre",
-      "image": "assets/img/products/scarf-mulberry-silk.jpg",
+      "image": "assets/img/products/scarf-mulberry-silk.webp",
       "story": "Mulberry silk comes from the domesticated Bombyx mori silkworm, raised on mulberry leaves. Its cocoon unwinds as a long, continuous filament, giving the smoothest and most even of silk yarns.",
       "traits": [
         "Smooth with soft sheen",
@@ -608,14 +608,14 @@
           "text": "Woven into fine, lustrous cloth."
         }
       ],
-      "swatch": "assets/img/texture/scarf-mulberry-silk.jpg"
+      "swatch": "assets/img/texture/scarf-mulberry-silk.webp"
     },
     {
       "id": "ghicha",
       "name": "Ghicha",
       "local": "Hand-drawn wild silk",
       "tagline": "Texture you can read with your fingers",
-      "image": "assets/img/products/fabric-ghicha-stripe.jpg",
+      "image": "assets/img/products/fabric-ghicha-stripe.webp",
       "story": "Ghicha is drawn by hand from tussar cocoons that cannot be reeled as continuous filament. The thick-and-thin yarn leaves a lively, irregular line in the cloth.",
       "traits": [
         "Bold slubs",
@@ -638,14 +638,14 @@
           "text": "Used as weft to build texture."
         }
       ],
-      "swatch": "assets/img/texture/fabric-ghicha-stripe.jpg"
+      "swatch": "assets/img/texture/fabric-ghicha-stripe.webp"
     },
     {
       "id": "linen",
       "name": "Linen",
       "local": "Flax fibre",
       "tagline": "Cool, crisp and honest",
-      "image": "assets/img/products/scarf-linen.jpg",
+      "image": "assets/img/products/scarf-linen.webp",
       "story": "Linen is made from the flax plant. Woven on a handloom it has an airy, dry handle that becomes softer with every wash.",
       "traits": [
         "Highly breathable",
@@ -668,14 +668,14 @@
           "text": "Handwoven with an open, airy sett."
         }
       ],
-      "swatch": "assets/img/texture/scarf-linen.jpg"
+      "swatch": "assets/img/texture/scarf-linen.webp"
     },
     {
       "id": "cotton",
       "name": "Cotton",
       "local": "Including herringbone and crinkle weaves",
       "tagline": "Everyday softness",
-      "image": "assets/img/products/scarf-cotton-herringbone.jpg",
+      "image": "assets/img/products/scarf-cotton-herringbone.webp",
       "story": "Cotton is the backbone of Odisha's looms. Changing only the weave or the yarn twist gives a herringbone, a crinkle or a plain cloth with a completely different feel.",
       "traits": [
         "Soft against skin",
@@ -698,7 +698,7 @@
           "text": "Washed, fringed and folded."
         }
       ],
-      "swatch": "assets/img/texture/scarf-cotton-herringbone.jpg"
+      "swatch": "assets/img/texture/scarf-cotton-herringbone.webp"
     },
     {
       "id": "tissue",
@@ -737,8 +737,8 @@
       "category": "scarf",
       "name": "Mulberry Silk Stole",
       "fibre": "mulberry",
-      "image": "assets/img/products/scarf-mulberry-silk.jpg",
-      "detail": "assets/img/texture/scarf-mulberry-silk.jpg",
+      "image": "assets/img/products/scarf-mulberry-silk.webp",
+      "detail": "assets/img/texture/scarf-mulberry-silk.webp",
       "short": "Fine ivory silk with hand-knotted fringe.",
       "story": "A quiet, luminous stole in natural ivory. Fine mulberry yarn gives a smooth surface that drapes close and takes dye evenly if you want your own colour.",
       "weave": "Plain weave",
@@ -749,8 +749,8 @@
       "category": "scarf",
       "name": "Eri Silk Dyed Stole",
       "fibre": "eri",
-      "image": "assets/img/products/scarf-eri-dyed.jpg",
-      "detail": "assets/img/texture/scarf-eri-dyed.jpg",
+      "image": "assets/img/products/scarf-eri-dyed.webp",
+      "detail": "assets/img/texture/scarf-eri-dyed.webp",
       "short": "Sea-green peace silk with golden twisted tassels.",
       "story": "Eri holds colour with a soft, matte depth. A sea-green body is finished with twisted tassels in warm mustard.",
       "weave": "Plain weave",
@@ -761,8 +761,8 @@
       "category": "scarf",
       "name": "Eri Stole",
       "fibre": "eri",
-      "image": "assets/img/products/scarf-eri.jpg",
-      "detail": "assets/img/texture/scarf-eri.jpg",
+      "image": "assets/img/products/scarf-eri.webp",
+      "detail": "assets/img/texture/scarf-eri.webp",
       "short": "Undyed Ahimsa silk, soft and warm.",
       "story": "Left in its own cream shade, this stole shows the woolly softness that makes eri loved in both summer and winter.",
       "weave": "Plain weave",
@@ -773,8 +773,8 @@
       "category": "scarf",
       "name": "Tussar Ghicha Stole",
       "fibre": "ghicha",
-      "image": "assets/img/products/scarf-tussar-ghicha.jpg",
-      "detail": "assets/img/texture/scarf-tussar-ghicha.jpg",
+      "image": "assets/img/products/scarf-tussar-ghicha.webp",
+      "detail": "assets/img/texture/scarf-tussar-ghicha.webp",
       "short": "Honey and white bands with a raw grain.",
       "story": "Bands of hand-drawn ghicha and pale yarn create a stripe that is never perfectly regular, which is the point.",
       "weave": "Striped plain weave",
@@ -785,8 +785,8 @@
       "category": "scarf",
       "name": "Tussar Eri Stole",
       "fibre": "tussar",
-      "image": "assets/img/products/scarf-tussar-eri.jpg",
-      "detail": "assets/img/texture/scarf-tussar-eri.jpg",
+      "image": "assets/img/products/scarf-tussar-eri.webp",
+      "detail": "assets/img/texture/scarf-tussar-eri.webp",
       "short": "Two wild silks in one cloth.",
       "story": "The crisp grain of tussar meets the softness of eri. Dark flecks run through a sandy ground like lines on bark.",
       "weave": "Plain weave with slubbed weft",
@@ -797,8 +797,8 @@
       "category": "scarf",
       "name": "Linen Stole",
       "fibre": "linen",
-      "image": "assets/img/products/scarf-linen.jpg",
-      "detail": "assets/img/texture/scarf-linen.jpg",
+      "image": "assets/img/products/scarf-linen.webp",
+      "detail": "assets/img/texture/scarf-linen.webp",
       "short": "Airy white linen for warm days.",
       "story": "A simple white stole that breathes, softens with washing and goes with everything.",
       "weave": "Open plain weave",
@@ -809,8 +809,8 @@
       "category": "scarf",
       "name": "Wrinkle Stole",
       "fibre": "cotton",
-      "image": "assets/img/products/scarf-wrinkle.jpg",
-      "detail": "assets/img/texture/scarf-wrinkle.jpg",
+      "image": "assets/img/products/scarf-wrinkle.webp",
+      "detail": "assets/img/texture/scarf-wrinkle.webp",
       "short": "Crinkled texture, no ironing needed.",
       "story": "A crinkle finish gives movement and stretch. Packs small and comes out looking exactly right.",
       "weave": "Crinkle weave",
@@ -821,8 +821,8 @@
       "category": "scarf",
       "name": "Cotton Herringbone",
       "fibre": "cotton",
-      "image": "assets/img/products/scarf-cotton-herringbone.jpg",
-      "detail": "assets/img/texture/scarf-cotton-herringbone.jpg",
+      "image": "assets/img/products/scarf-cotton-herringbone.webp",
+      "detail": "assets/img/texture/scarf-cotton-herringbone.webp",
       "short": "Sage band, chevron weave, knotted fringe.",
       "story": "The herringbone twill shows as fine chevrons up close. A broad sage band and macramé-style knots finish it.",
       "weave": "Herringbone twill",
@@ -833,7 +833,7 @@
       "category": "scarf",
       "name": "Eri Temple-Border Stole",
       "fibre": "eri",
-      "image": "assets/img/products/scarf-eri-temple-border.jpg",
+      "image": "assets/img/products/scarf-eri-temple-border.webp",
       "detail": "",
       "short": "Ivory eri with an indigo temple border.",
       "story": "Odisha's temple spires march along the border in deep indigo, followed by rows of dots and fine lines.",
@@ -845,8 +845,8 @@
       "category": "fabric",
       "name": "Mulberry Silk Check",
       "fibre": "mulberry",
-      "image": "assets/img/products/fabric-mulberry-check.jpg",
-      "detail": "assets/img/texture/fabric-mulberry-check.jpg",
+      "image": "assets/img/products/fabric-mulberry-check.webp",
+      "detail": "assets/img/texture/fabric-mulberry-check.webp",
       "short": "Indigo windowpane on lustrous ivory.",
       "story": "A crisp check in pure mulberry yarn, woven for premium shirting.",
       "weave": "Yarn-dyed check",
@@ -857,8 +857,8 @@
       "category": "fabric",
       "name": "Cotton Ghicha Stripe",
       "fibre": "ghicha",
-      "image": "assets/img/products/fabric-ghicha-stripe.jpg",
-      "detail": "assets/img/texture/fabric-ghicha-stripe.jpg",
+      "image": "assets/img/products/fabric-ghicha-stripe.webp",
+      "detail": "assets/img/texture/fabric-ghicha-stripe.webp",
       "short": "Raw silk grain with bold black lines.",
       "story": "Cotton meets ghicha: a rugged, graphic cloth that looks as good on a sofa as on a jacket.",
       "weave": "Striped, cotton and ghicha",
@@ -869,8 +869,8 @@
       "category": "fabric",
       "name": "Mulberry Peduncle Pinstripe",
       "fibre": "peduncle",
-      "image": "assets/img/products/fabric-peduncle-pinstripe.jpg",
-      "detail": "assets/img/texture/fabric-peduncle-pinstripe.jpg",
+      "image": "assets/img/products/fabric-peduncle-pinstripe.webp",
+      "detail": "assets/img/texture/fabric-peduncle-pinstripe.webp",
       "short": "Taupe peduncle ground with fine white lines.",
       "story": "The natural brown of peduncle yarn against bright mulberry pinstripes. Quietly luxurious for shirts and jackets.",
       "weave": "Pinstripe",
@@ -881,8 +881,8 @@
       "category": "fabric",
       "name": "Mulberry Tussar Broad Stripe",
       "fibre": "tussar",
-      "image": "assets/img/products/fabric-tussar-band.jpg",
-      "detail": "assets/img/texture/fabric-tussar-band.jpg",
+      "image": "assets/img/products/fabric-tussar-band.webp",
+      "detail": "assets/img/texture/fabric-tussar-band.webp",
       "short": "Wide natural bands with a satin glow.",
       "story": "Alternating mulberry and tussar bands, undyed. A natural choice for dresses, cushions and curtains.",
       "weave": "Broad stripe",
@@ -893,8 +893,8 @@
       "category": "fabric",
       "name": "Silk Pencil Stripe",
       "fibre": "tussar",
-      "image": "assets/img/products/fabric-tussar-fine-stripe.jpg",
-      "detail": "assets/img/texture/fabric-tussar-fine-stripe.jpg",
+      "image": "assets/img/products/fabric-tussar-fine-stripe.webp",
+      "detail": "assets/img/texture/fabric-tussar-fine-stripe.webp",
       "short": "Slim grey stripe on warm beige silk.",
       "story": "A tailoring stripe on a softly shining silk ground.",
       "weave": "Pencil stripe",
@@ -939,196 +939,196 @@
         "name": "Mulberry Silk Check",
         "product": "mulberry-check",
         "visible": true,
-        "swatch": "assets/img/rooms/swatch-mulberry-check.jpg",
+        "swatch": "assets/img/rooms/swatch-mulberry-check.webp",
         "views": {
-          "living": "assets/img/rooms/living-mulberry-check.jpg",
-          "bedroom": "assets/img/rooms/bedroom-mulberry-check.jpg",
-          "window": "assets/img/rooms/window-mulberry-check.jpg",
-          "dining": "assets/img/rooms/dining-mulberry-check.jpg",
-          "lamp": "assets/img/rooms/lamp-mulberry-check.jpg",
-          "veranda": "assets/img/rooms/veranda-mulberry-check.jpg"
+          "living": "assets/img/rooms/living-mulberry-check.webp",
+          "bedroom": "assets/img/rooms/bedroom-mulberry-check.webp",
+          "window": "assets/img/rooms/window-mulberry-check.webp",
+          "dining": "assets/img/rooms/dining-mulberry-check.webp",
+          "lamp": "assets/img/rooms/lamp-mulberry-check.webp",
+          "veranda": "assets/img/rooms/veranda-mulberry-check.webp"
         }
       },
       {
         "name": "Black Ghicha Stripe",
         "product": "cotton-ghicha-stripe",
         "visible": true,
-        "swatch": "assets/img/rooms/swatch-ghicha-stripe.jpg",
+        "swatch": "assets/img/rooms/swatch-ghicha-stripe.webp",
         "views": {
-          "living": "assets/img/rooms/living-ghicha-stripe.jpg",
-          "bedroom": "assets/img/rooms/bedroom-ghicha-stripe.jpg",
-          "window": "assets/img/rooms/window-ghicha-stripe.jpg",
-          "dining": "assets/img/rooms/dining-ghicha-stripe.jpg",
-          "lamp": "assets/img/rooms/lamp-ghicha-stripe.jpg",
-          "veranda": "assets/img/rooms/veranda-ghicha-stripe.jpg"
+          "living": "assets/img/rooms/living-ghicha-stripe.webp",
+          "bedroom": "assets/img/rooms/bedroom-ghicha-stripe.webp",
+          "window": "assets/img/rooms/window-ghicha-stripe.webp",
+          "dining": "assets/img/rooms/dining-ghicha-stripe.webp",
+          "lamp": "assets/img/rooms/lamp-ghicha-stripe.webp",
+          "veranda": "assets/img/rooms/veranda-ghicha-stripe.webp"
         }
       },
       {
         "name": "Peduncle Pinstripe",
         "product": "peduncle-pinstripe",
         "visible": true,
-        "swatch": "assets/img/rooms/swatch-peduncle-pinstripe.jpg",
+        "swatch": "assets/img/rooms/swatch-peduncle-pinstripe.webp",
         "views": {
-          "living": "assets/img/rooms/living-peduncle-pinstripe.jpg",
-          "bedroom": "assets/img/rooms/bedroom-peduncle-pinstripe.jpg",
-          "window": "assets/img/rooms/window-peduncle-pinstripe.jpg",
-          "dining": "assets/img/rooms/dining-peduncle-pinstripe.jpg",
-          "lamp": "assets/img/rooms/lamp-peduncle-pinstripe.jpg",
-          "veranda": "assets/img/rooms/veranda-peduncle-pinstripe.jpg"
+          "living": "assets/img/rooms/living-peduncle-pinstripe.webp",
+          "bedroom": "assets/img/rooms/bedroom-peduncle-pinstripe.webp",
+          "window": "assets/img/rooms/window-peduncle-pinstripe.webp",
+          "dining": "assets/img/rooms/dining-peduncle-pinstripe.webp",
+          "lamp": "assets/img/rooms/lamp-peduncle-pinstripe.webp",
+          "veranda": "assets/img/rooms/veranda-peduncle-pinstripe.webp"
         }
       },
       {
         "name": "Tussar Broad Stripe",
         "product": "mulberry-tussar-band",
         "visible": true,
-        "swatch": "assets/img/rooms/swatch-tussar-band.jpg",
+        "swatch": "assets/img/rooms/swatch-tussar-band.webp",
         "views": {
-          "living": "assets/img/rooms/living-tussar-band.jpg",
-          "bedroom": "assets/img/rooms/bedroom-tussar-band.jpg",
-          "window": "assets/img/rooms/window-tussar-band.jpg",
-          "dining": "assets/img/rooms/dining-tussar-band.jpg",
-          "lamp": "assets/img/rooms/lamp-tussar-band.jpg",
-          "veranda": "assets/img/rooms/veranda-tussar-band.jpg"
+          "living": "assets/img/rooms/living-tussar-band.webp",
+          "bedroom": "assets/img/rooms/bedroom-tussar-band.webp",
+          "window": "assets/img/rooms/window-tussar-band.webp",
+          "dining": "assets/img/rooms/dining-tussar-band.webp",
+          "lamp": "assets/img/rooms/lamp-tussar-band.webp",
+          "veranda": "assets/img/rooms/veranda-tussar-band.webp"
         }
       },
       {
         "name": "Silk Pencil Stripe",
         "product": "silk-pencil-stripe",
         "visible": true,
-        "swatch": "assets/img/rooms/swatch-pencil-stripe.jpg",
+        "swatch": "assets/img/rooms/swatch-pencil-stripe.webp",
         "views": {
-          "living": "assets/img/rooms/living-pencil-stripe.jpg",
-          "bedroom": "assets/img/rooms/bedroom-pencil-stripe.jpg",
-          "window": "assets/img/rooms/window-pencil-stripe.jpg",
-          "dining": "assets/img/rooms/dining-pencil-stripe.jpg",
-          "lamp": "assets/img/rooms/lamp-pencil-stripe.jpg",
-          "veranda": "assets/img/rooms/veranda-pencil-stripe.jpg"
+          "living": "assets/img/rooms/living-pencil-stripe.webp",
+          "bedroom": "assets/img/rooms/bedroom-pencil-stripe.webp",
+          "window": "assets/img/rooms/window-pencil-stripe.webp",
+          "dining": "assets/img/rooms/dining-pencil-stripe.webp",
+          "lamp": "assets/img/rooms/lamp-pencil-stripe.webp",
+          "veranda": "assets/img/rooms/veranda-pencil-stripe.webp"
         }
       },
       {
         "name": "Sea-green Eri",
         "product": "eri-dyed-stole",
         "visible": true,
-        "swatch": "assets/img/rooms/swatch-eri-sage.jpg",
+        "swatch": "assets/img/rooms/swatch-eri-sage.webp",
         "views": {
-          "living": "assets/img/rooms/living-eri-sage.jpg",
-          "bedroom": "assets/img/rooms/bedroom-eri-sage.jpg",
-          "window": "assets/img/rooms/window-eri-sage.jpg",
-          "dining": "assets/img/rooms/dining-eri-sage.jpg",
-          "lamp": "assets/img/rooms/lamp-eri-sage.jpg",
-          "veranda": "assets/img/rooms/veranda-eri-sage.jpg"
+          "living": "assets/img/rooms/living-eri-sage.webp",
+          "bedroom": "assets/img/rooms/bedroom-eri-sage.webp",
+          "window": "assets/img/rooms/window-eri-sage.webp",
+          "dining": "assets/img/rooms/dining-eri-sage.webp",
+          "lamp": "assets/img/rooms/lamp-eri-sage.webp",
+          "veranda": "assets/img/rooms/veranda-eri-sage.webp"
         }
       },
       {
         "name": "Honey Ghicha Stripe",
         "product": "tussar-ghicha-stole",
         "visible": true,
-        "swatch": "assets/img/rooms/swatch-tussar-ghicha.jpg",
+        "swatch": "assets/img/rooms/swatch-tussar-ghicha.webp",
         "views": {
-          "living": "assets/img/rooms/living-tussar-ghicha.jpg",
-          "bedroom": "assets/img/rooms/bedroom-tussar-ghicha.jpg",
-          "window": "assets/img/rooms/window-tussar-ghicha.jpg",
-          "dining": "assets/img/rooms/dining-tussar-ghicha.jpg",
-          "lamp": "assets/img/rooms/lamp-tussar-ghicha.jpg",
-          "veranda": "assets/img/rooms/veranda-tussar-ghicha.jpg"
+          "living": "assets/img/rooms/living-tussar-ghicha.webp",
+          "bedroom": "assets/img/rooms/bedroom-tussar-ghicha.webp",
+          "window": "assets/img/rooms/window-tussar-ghicha.webp",
+          "dining": "assets/img/rooms/dining-tussar-ghicha.webp",
+          "lamp": "assets/img/rooms/lamp-tussar-ghicha.webp",
+          "veranda": "assets/img/rooms/veranda-tussar-ghicha.webp"
         }
       },
       {
         "name": "Tussar Eri Slub",
         "product": "tussar-eri-stole",
         "visible": true,
-        "swatch": "assets/img/rooms/swatch-tussar-eri.jpg",
+        "swatch": "assets/img/rooms/swatch-tussar-eri.webp",
         "views": {
-          "living": "assets/img/rooms/living-tussar-eri.jpg",
-          "bedroom": "assets/img/rooms/bedroom-tussar-eri.jpg",
-          "window": "assets/img/rooms/window-tussar-eri.jpg",
-          "dining": "assets/img/rooms/dining-tussar-eri.jpg",
-          "lamp": "assets/img/rooms/lamp-tussar-eri.jpg",
-          "veranda": "assets/img/rooms/veranda-tussar-eri.jpg"
+          "living": "assets/img/rooms/living-tussar-eri.webp",
+          "bedroom": "assets/img/rooms/bedroom-tussar-eri.webp",
+          "window": "assets/img/rooms/window-tussar-eri.webp",
+          "dining": "assets/img/rooms/dining-tussar-eri.webp",
+          "lamp": "assets/img/rooms/lamp-tussar-eri.webp",
+          "veranda": "assets/img/rooms/veranda-tussar-eri.webp"
         }
       },
       {
         "name": "Natural Eri",
         "product": "eri-stole",
         "visible": true,
-        "swatch": "assets/img/rooms/swatch-eri-natural.jpg",
+        "swatch": "assets/img/rooms/swatch-eri-natural.webp",
         "views": {
-          "living": "assets/img/rooms/living-eri-natural.jpg",
-          "bedroom": "assets/img/rooms/bedroom-eri-natural.jpg",
-          "window": "assets/img/rooms/window-eri-natural.jpg",
-          "dining": "assets/img/rooms/dining-eri-natural.jpg",
-          "lamp": "assets/img/rooms/lamp-eri-natural.jpg",
-          "veranda": "assets/img/rooms/veranda-eri-natural.jpg"
+          "living": "assets/img/rooms/living-eri-natural.webp",
+          "bedroom": "assets/img/rooms/bedroom-eri-natural.webp",
+          "window": "assets/img/rooms/window-eri-natural.webp",
+          "dining": "assets/img/rooms/dining-eri-natural.webp",
+          "lamp": "assets/img/rooms/lamp-eri-natural.webp",
+          "veranda": "assets/img/rooms/veranda-eri-natural.webp"
         }
       },
       {
         "name": "Ivory Mulberry",
         "product": "mulberry-silk-stole",
         "visible": true,
-        "swatch": "assets/img/rooms/swatch-mulberry-ivory.jpg",
+        "swatch": "assets/img/rooms/swatch-mulberry-ivory.webp",
         "views": {
-          "living": "assets/img/rooms/living-mulberry-ivory.jpg",
-          "bedroom": "assets/img/rooms/bedroom-mulberry-ivory.jpg",
-          "window": "assets/img/rooms/window-mulberry-ivory.jpg",
-          "dining": "assets/img/rooms/dining-mulberry-ivory.jpg",
-          "lamp": "assets/img/rooms/lamp-mulberry-ivory.jpg",
-          "veranda": "assets/img/rooms/veranda-mulberry-ivory.jpg"
+          "living": "assets/img/rooms/living-mulberry-ivory.webp",
+          "bedroom": "assets/img/rooms/bedroom-mulberry-ivory.webp",
+          "window": "assets/img/rooms/window-mulberry-ivory.webp",
+          "dining": "assets/img/rooms/dining-mulberry-ivory.webp",
+          "lamp": "assets/img/rooms/lamp-mulberry-ivory.webp",
+          "veranda": "assets/img/rooms/veranda-mulberry-ivory.webp"
         }
       },
       {
         "name": "White Linen",
         "product": "linen-stole",
         "visible": true,
-        "swatch": "assets/img/rooms/swatch-linen-white.jpg",
+        "swatch": "assets/img/rooms/swatch-linen-white.webp",
         "views": {
-          "living": "assets/img/rooms/living-linen-white.jpg",
-          "bedroom": "assets/img/rooms/bedroom-linen-white.jpg",
-          "window": "assets/img/rooms/window-linen-white.jpg",
-          "dining": "assets/img/rooms/dining-linen-white.jpg",
-          "lamp": "assets/img/rooms/lamp-linen-white.jpg",
-          "veranda": "assets/img/rooms/veranda-linen-white.jpg"
+          "living": "assets/img/rooms/living-linen-white.webp",
+          "bedroom": "assets/img/rooms/bedroom-linen-white.webp",
+          "window": "assets/img/rooms/window-linen-white.webp",
+          "dining": "assets/img/rooms/dining-linen-white.webp",
+          "lamp": "assets/img/rooms/lamp-linen-white.webp",
+          "veranda": "assets/img/rooms/veranda-linen-white.webp"
         }
       },
       {
         "name": "Crinkle Weave",
         "product": "wrinkle-stole",
         "visible": true,
-        "swatch": "assets/img/rooms/swatch-wrinkle.jpg",
+        "swatch": "assets/img/rooms/swatch-wrinkle.webp",
         "views": {
-          "living": "assets/img/rooms/living-wrinkle.jpg",
-          "bedroom": "assets/img/rooms/bedroom-wrinkle.jpg",
-          "window": "assets/img/rooms/window-wrinkle.jpg",
-          "dining": "assets/img/rooms/dining-wrinkle.jpg",
-          "lamp": "assets/img/rooms/lamp-wrinkle.jpg",
-          "veranda": "assets/img/rooms/veranda-wrinkle.jpg"
+          "living": "assets/img/rooms/living-wrinkle.webp",
+          "bedroom": "assets/img/rooms/bedroom-wrinkle.webp",
+          "window": "assets/img/rooms/window-wrinkle.webp",
+          "dining": "assets/img/rooms/dining-wrinkle.webp",
+          "lamp": "assets/img/rooms/lamp-wrinkle.webp",
+          "veranda": "assets/img/rooms/veranda-wrinkle.webp"
         }
       },
       {
         "name": "Sage Herringbone",
         "product": "cotton-herringbone",
         "visible": true,
-        "swatch": "assets/img/rooms/swatch-herringbone-sage.jpg",
+        "swatch": "assets/img/rooms/swatch-herringbone-sage.webp",
         "views": {
-          "living": "assets/img/rooms/living-herringbone-sage.jpg",
-          "bedroom": "assets/img/rooms/bedroom-herringbone-sage.jpg",
-          "window": "assets/img/rooms/window-herringbone-sage.jpg",
-          "dining": "assets/img/rooms/dining-herringbone-sage.jpg",
-          "lamp": "assets/img/rooms/lamp-herringbone-sage.jpg",
-          "veranda": "assets/img/rooms/veranda-herringbone-sage.jpg"
+          "living": "assets/img/rooms/living-herringbone-sage.webp",
+          "bedroom": "assets/img/rooms/bedroom-herringbone-sage.webp",
+          "window": "assets/img/rooms/window-herringbone-sage.webp",
+          "dining": "assets/img/rooms/dining-herringbone-sage.webp",
+          "lamp": "assets/img/rooms/lamp-herringbone-sage.webp",
+          "veranda": "assets/img/rooms/veranda-herringbone-sage.webp"
         }
       },
       {
         "name": "Indigo Temple Border",
         "product": "eri-temple-border",
         "visible": true,
-        "swatch": "assets/img/rooms/swatch-temple-border.jpg",
+        "swatch": "assets/img/rooms/swatch-temple-border.webp",
         "views": {
-          "living": "assets/img/rooms/living-temple-border.jpg",
-          "bedroom": "assets/img/rooms/bedroom-temple-border.jpg",
-          "window": "assets/img/rooms/window-temple-border.jpg",
-          "dining": "assets/img/rooms/dining-temple-border.jpg",
-          "lamp": "assets/img/rooms/lamp-temple-border.jpg",
-          "veranda": "assets/img/rooms/veranda-temple-border.jpg"
+          "living": "assets/img/rooms/living-temple-border.webp",
+          "bedroom": "assets/img/rooms/bedroom-temple-border.webp",
+          "window": "assets/img/rooms/window-temple-border.webp",
+          "dining": "assets/img/rooms/dining-temple-border.webp",
+          "lamp": "assets/img/rooms/lamp-temple-border.webp",
+          "veranda": "assets/img/rooms/veranda-temple-border.webp"
         }
       }
     ]
