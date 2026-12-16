@@ -87,6 +87,13 @@
           "link": "scarves.html"
         },
         {
+          "type": "swatchbook",
+          "visible": true,
+          "eyebrow": "The fabric book",
+          "title": "Turn the pages, see every weave up close",
+          "text": "Cut pieces from our own cloth, bound like a sample book. Turn a page to compare grain, stripe and colour, then ask us for swatches of the ones you like."
+        },
+        {
           "type": "process",
           "visible": true,
           "eyebrow": "From forest to fibre to loom",
@@ -153,13 +160,6 @@
           ],
           "linkLabel": "How we work",
           "link": "about.html"
-        },
-        {
-          "type": "swatchbook",
-          "visible": true,
-          "eyebrow": "The fabric book",
-          "title": "Turn the pages, see every weave up close",
-          "text": "Cut pieces from our own cloth, bound like a sample book. Turn a page to compare grain, stripe and colour, then ask us for swatches of the ones you like."
         },
         {
           "type": "features",
