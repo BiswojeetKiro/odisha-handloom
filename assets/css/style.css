@@ -437,3 +437,21 @@ html.locked { overflow: hidden; }
   .split figure img, .step figure img, .gallery img { padding: 4px; }
   .head h2::after, .statement h2::after, .heritage h2::after, .pagehead h1::after, .pagehead h2::after { width: 130px; margin-top: 14px; -webkit-mask-size: contain; mask-size: contain; }
 }
+
+/* ---------- shaped cloth: temple arches and scooped corners ---------- */
+.line-card, .card figure, .viewer .main { -webkit-mask-size: 100% 100%; mask-size: 100% 100%; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
+.line-card { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 115' preserveAspectRatio='none'%3E%3Cpath d='M0 115V25Q0 17 9 16Q10 8 22 9Q26 2 38 4Q46 4 50 0Q54 4 62 4Q74 2 78 9Q90 8 91 16Q100 17 100 25V115Z'/%3E%3C/svg%3E"); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 115' preserveAspectRatio='none'%3E%3Cpath d='M0 115V25Q0 17 9 16Q10 8 22 9Q26 2 38 4Q46 4 50 0Q54 4 62 4Q74 2 78 9Q90 8 91 16Q100 17 100 25V115Z'/%3E%3C/svg%3E"); }
+.card figure, .viewer .main { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 133' preserveAspectRatio='none'%3E%3Cpath d='M0 133V25Q0 17 9 16Q10 8 22 9Q26 2 38 4Q46 4 50 0Q54 4 62 4Q74 2 78 9Q90 8 91 16Q100 17 100 25V133Z'/%3E%3C/svg%3E"); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 133' preserveAspectRatio='none'%3E%3Cpath d='M0 133V25Q0 17 9 16Q10 8 22 9Q26 2 38 4Q46 4 50 0Q54 4 62 4Q74 2 78 9Q90 8 91 16Q100 17 100 25V133Z'/%3E%3C/svg%3E"); }
+.line-card::after, .card figure::after, .viewer .main::after { content: ""; position: absolute; inset: 0; border: 0; pointer-events: none; background: center / 100% 100% no-repeat; }
+.line-card::after { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 115' preserveAspectRatio='none'%3E%3Cpath d='M0 115V25Q0 17 9 16Q10 8 22 9Q26 2 38 4Q46 4 50 0Q54 4 62 4Q74 2 78 9Q90 8 91 16Q100 17 100 25V115Z' fill='none' stroke='%23e8cc92' stroke-width='1.5' vector-effect='non-scaling-stroke' transform='translate%283.5 3.56%29 scale%28.93 .945%29'/%3E%3C/svg%3E"); z-index: 1; }
+.card figure::after, .viewer .main::after { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 133' preserveAspectRatio='none'%3E%3Cpath d='M0 133V25Q0 17 9 16Q10 8 22 9Q26 2 38 4Q46 4 50 0Q54 4 62 4Q74 2 78 9Q90 8 91 16Q100 17 100 25V133Z' fill='none' stroke='%23e8cc92' stroke-width='1.5' vector-effect='non-scaling-stroke' transform='translate%283.5 4.12%29 scale%28.93 .945%29'/%3E%3C/svg%3E"); }
+.viewer .main { position: relative; }
+.line-card:focus-visible::after { background-color: rgba(216, 184, 120, .3); }
+
+.split figure img, .step figure img, .gallery img, .heritage svg.shawl, .pagehead figure img { --scoop: 22px; -webkit-mask: radial-gradient(circle at 0 0, #0000 var(--scoop), #000 calc(var(--scoop) + .5px)) left top / 51% 51% no-repeat, radial-gradient(circle at 100% 0, #0000 var(--scoop), #000 calc(var(--scoop) + .5px)) right top / 51% 51% no-repeat, radial-gradient(circle at 0 100%, #0000 var(--scoop), #000 calc(var(--scoop) + .5px)) left bottom / 51% 51% no-repeat, radial-gradient(circle at 100% 100%, #0000 var(--scoop), #000 calc(var(--scoop) + .5px)) right bottom / 51% 51% no-repeat; mask: radial-gradient(circle at 0 0, #0000 var(--scoop), #000 calc(var(--scoop) + .5px)) left top / 51% 51% no-repeat, radial-gradient(circle at 100% 0, #0000 var(--scoop), #000 calc(var(--scoop) + .5px)) right top / 51% 51% no-repeat, radial-gradient(circle at 0 100%, #0000 var(--scoop), #000 calc(var(--scoop) + .5px)) left bottom / 51% 51% no-repeat, radial-gradient(circle at 100% 100%, #0000 var(--scoop), #000 calc(var(--scoop) + .5px)) right bottom / 51% 51% no-repeat; }
+.split figure img, .step figure img, .gallery img { border: 0; outline: 1px solid var(--tussar-soft); outline-offset: -6px; }
+.rail img, .peek-row img { border-radius: 50% 50% 3px 3px / 30% 30% 3px 3px; }
+
+@media (max-width: 620px) {
+  .split figure img, .step figure img, .gallery img, .heritage svg.shawl, .pagehead figure img { --scoop: 14px; }
+}
