@@ -424,7 +424,6 @@ html.locked { overflow: hidden; }
 /* framed pictures */
 .card figure::after, .line-card::after { content: ""; position: absolute; inset: 8px; border: 1px solid rgba(232, 204, 146, .75); pointer-events: none; }
 .line-card::after { inset: 12px; z-index: 1; }
-.split figure img, .step figure img, .gallery img { padding: 6px; background: var(--paper); border: 1px solid var(--tussar-soft); }
 
 /* fibre tiles */
 .fibres { border: 3px double rgba(216, 184, 120, .55); }
@@ -434,7 +433,6 @@ html.locked { overflow: hidden; }
 .band.tint { background: var(--ikat) center top, var(--sand); }
 
 @media (max-width: 620px) {
-  .split figure img, .step figure img, .gallery img { padding: 4px; }
   .head h2::after, .statement h2::after, .heritage h2::after, .pagehead h1::after, .pagehead h2::after { width: 130px; margin-top: 14px; -webkit-mask-size: contain; mask-size: contain; }
 }
 
@@ -448,12 +446,13 @@ html.locked { overflow: hidden; }
 .viewer .main { position: relative; }
 .line-card:focus-visible::after { background-color: rgba(216, 184, 120, .3); }
 
-.split figure img, .step figure img, .gallery img, .heritage svg.shawl, .pagehead figure img { --scoop: 22px; -webkit-mask: radial-gradient(circle at 0 0, #0000 var(--scoop), #000 calc(var(--scoop) + .5px)) left top / 51% 51% no-repeat, radial-gradient(circle at 100% 0, #0000 var(--scoop), #000 calc(var(--scoop) + .5px)) right top / 51% 51% no-repeat, radial-gradient(circle at 0 100%, #0000 var(--scoop), #000 calc(var(--scoop) + .5px)) left bottom / 51% 51% no-repeat, radial-gradient(circle at 100% 100%, #0000 var(--scoop), #000 calc(var(--scoop) + .5px)) right bottom / 51% 51% no-repeat; mask: radial-gradient(circle at 0 0, #0000 var(--scoop), #000 calc(var(--scoop) + .5px)) left top / 51% 51% no-repeat, radial-gradient(circle at 100% 0, #0000 var(--scoop), #000 calc(var(--scoop) + .5px)) right top / 51% 51% no-repeat, radial-gradient(circle at 0 100%, #0000 var(--scoop), #000 calc(var(--scoop) + .5px)) left bottom / 51% 51% no-repeat, radial-gradient(circle at 100% 100%, #0000 var(--scoop), #000 calc(var(--scoop) + .5px)) right bottom / 51% 51% no-repeat; }
-.split figure img, .step figure img, .gallery img { border: 0; outline: 1px solid var(--tussar-soft); outline-offset: -6px; }
+.heritage svg.shawl, .pagehead figure img { --scoop: 22px; -webkit-mask: radial-gradient(circle at 0 0, #0000 var(--scoop), #000 calc(var(--scoop) + .5px)) left top / 51% 51% no-repeat, radial-gradient(circle at 100% 0, #0000 var(--scoop), #000 calc(var(--scoop) + .5px)) right top / 51% 51% no-repeat, radial-gradient(circle at 0 100%, #0000 var(--scoop), #000 calc(var(--scoop) + .5px)) left bottom / 51% 51% no-repeat, radial-gradient(circle at 100% 100%, #0000 var(--scoop), #000 calc(var(--scoop) + .5px)) right bottom / 51% 51% no-repeat; mask: radial-gradient(circle at 0 0, #0000 var(--scoop), #000 calc(var(--scoop) + .5px)) left top / 51% 51% no-repeat, radial-gradient(circle at 100% 0, #0000 var(--scoop), #000 calc(var(--scoop) + .5px)) right top / 51% 51% no-repeat, radial-gradient(circle at 0 100%, #0000 var(--scoop), #000 calc(var(--scoop) + .5px)) left bottom / 51% 51% no-repeat, radial-gradient(circle at 100% 100%, #0000 var(--scoop), #000 calc(var(--scoop) + .5px)) right bottom / 51% 51% no-repeat; }
+/* golden arch frame: gilt band, then a fine gold line inside the picture */
+.split figure img, .step figure img, .gallery img { padding: 4px; border: 0; border-radius: 50% 50% 16px 16px / 76px 76px 16px 16px; background: linear-gradient(160deg, #f3dc9c, #b98a35 30%, #ecd08a 55%, #9c7128 80%, #e2c277); outline: 1px solid rgba(240, 214, 150, .85); outline-offset: -11px; box-shadow: 0 14px 30px rgba(60, 35, 10, .24), 0 0 18px rgba(212, 170, 80, .22); }
 .rail img, .peek-row img { border-radius: 50% 50% 3px 3px / 30% 30% 3px 3px; }
 
 @media (max-width: 620px) {
-  .split figure img, .step figure img, .gallery img, .heritage svg.shawl, .pagehead figure img { --scoop: 14px; }
+  .heritage svg.shawl, .pagehead figure img { --scoop: 14px; }
 }
 
 /* ---------- every change of ground gets a woven edge ---------- */
@@ -537,3 +536,4 @@ html.locked { overflow: hidden; }
 .note dt { font-size: .56rem; letter-spacing: .18em; text-transform: uppercase; color: var(--tussar); line-height: 1.6; }
 .note dd { margin: 0; font-size: .78rem; line-height: 1.3; }
 .note a { display: inline-block; font-size: .66rem; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--madder); text-underline-offset: 4px; }
+@media (max-width: 620px) { .split figure img, .step figure img, .gallery img { padding: 3px; border-radius: 50% 50% 12px 12px / 44px 44px 12px 12px; outline-offset: -8px; } }
