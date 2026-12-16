@@ -341,7 +341,20 @@
     $(".peek-scroll", dlg).focus({ preventScroll: true });
   }
 
+  // phones show two lines of each description; "Read more" appears only when text is actually cut
+  function clampText() {
+    $$("#main .lead, #main .pagehead > div > p:not(.eyebrow)").forEach(p => {
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "readmore"; b.hidden = true; b.textContent = "Read more";
+      b.setAttribute("aria-expanded", "false");
+      p.classList.add("clamp"); p.after(b);
+      b.addEventListener("click", () => { const open = p.classList.toggle("open"); b.textContent = open ? "Read less" : "Read more"; b.setAttribute("aria-expanded", open); });
+      new ResizeObserver(() => { b.hidden = !p.classList.contains("open") && p.scrollHeight <= p.clientHeight + 2; }).observe(p);
+    });
+  }
+
   function wire() {
+    clampText();
     document.addEventListener("click", e => {
       const a = e.target.closest("[data-peek]");
       // leave modified clicks alone so "open in new tab" keeps working

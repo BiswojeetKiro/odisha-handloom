@@ -482,3 +482,19 @@ html.locked { overflow: hidden; }
 @media (max-width: 360px) {
   .hero .btns .btn { font-size: .6rem; letter-spacing: .04em; padding-inline: .35rem; }
 }
+
+/* ---------- short descriptions and a compact weave heading on phones ---------- */
+.readmore { display: none; border: 0; border-bottom: 1px solid currentColor; background: none; padding: 2px 0; margin: 4px 0 0; color: inherit; font: 500 .62rem/1.4 var(--body); letter-spacing: .16em; text-transform: uppercase; opacity: .8; cursor: pointer; }
+@media (max-width: 620px) {
+  .clamp:not(.open) { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+  p.clamp { margin-bottom: 0; }
+  .readmore:not([hidden]) { display: inline-block; }
+  .head { margin-bottom: 26px; }
+
+  .stage-info { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 12px; row-gap: 4px; align-items: center; margin: 22px 0 24px; }
+  .stage-info > div { display: contents; }
+  .stage-info h3 { grid-area: 1 / 1; margin: 0; font-size: 1.35rem; }
+  .stage-info .btn { grid-area: 1 / 2; min-height: 32px; padding: .45rem .7rem; font-size: .6rem; letter-spacing: .1em; white-space: nowrap; }
+  .stage-info .btn::after { inset: 2px; }
+  .stage-info p { grid-column: 1 / -1; }
+}
