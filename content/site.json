@@ -94,6 +94,13 @@
           "text": "Cut pieces from our own cloth, bound like a sample book. Turn a page to compare grain, stripe and colour, then ask us for swatches of the ones you like."
         },
         {
+          "type": "studio",
+          "visible": true,
+          "eyebrow": "Premium value addition",
+          "title": "One fabric, many lives",
+          "text": "Choose a weave and walk it through six rooms: sofa, bed, window, dining table, lamplight and veranda. Each view is a 3D visualisation using textures made from photographs of our own weaves."
+        },
+        {
           "type": "process",
           "visible": true,
           "eyebrow": "From forest to fibre to loom",
@@ -136,13 +143,6 @@
               "caption": "Sambalpuri ikat loom, Odisha"
             }
           ]
-        },
-        {
-          "type": "studio",
-          "visible": true,
-          "eyebrow": "Premium value addition",
-          "title": "One fabric, many lives",
-          "text": "Choose a weave and walk it through six rooms: sofa, bed, window, dining table, lamplight and veranda. Each view is a 3D visualisation using textures made from photographs of our own weaves."
         },
         {
           "type": "split",
