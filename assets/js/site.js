@@ -81,7 +81,7 @@
           <div class="btns">${s.primaryLabel ? `<a class="btn" href="${url(s.primaryLink)}">${esc(s.primaryLabel)}</a>` : ""}${s.secondaryLabel ? `<a class="btn ghost" href="${url(s.secondaryLink)}">${esc(s.secondaryLabel)}</a>` : ""}</div></div>
         <div class="hero-art"><div class="arch"><img src="${url(s.image)}" alt="Handloom weaving in Odisha" fetchpriority="high"></div>${s.inset ? `<img class="inset" src="${url(s.inset)}" alt="">` : ""}</div>
       </div>${threads()}</section><div class="temple" aria-hidden="true"></div>`,
-    marquee: s => { const w = (s.words || []).map(x => `<span>${esc(x)}</span>`).join(""); return `<div class="marquee" aria-hidden="true"><div>${w}${w}</div></div>`; },
+    marquee: s => { const w = (s.words || []).map(x => `<span>${esc(x)}</span>`).join(""); return `<div class="marquee" aria-hidden="true"><div>${w}${w}${w}${w}</div></div>`; },
     statement: s => `<section class="band statement"><div class="wrap">${wheel()}<div class="rv">${eyebrow(s.eyebrow)}<h2>${esc(s.title)}</h2><p class="lead">${esc(s.text)}</p></div></div></section>`,
     cards: s => `<section class="band"><div class="wrap">${head(s)}<div class="lines">${(s.cards || []).map(c => `<a class="line-card rv" href="${url(c.link)}"><img src="${url(c.image)}" alt="" loading="lazy"><div><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p><span class="more">${esc(c.linkLabel || "View more")}</span></div></a>`).join("")}</div></div></section>`,
     fibres: s => `<section class="band dark" id="fibres"><div class="wrap">${head(s)}<div class="fibres rv">${D.fibres.map(fibreTile).join("")}</div></div></section>`,
