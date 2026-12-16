@@ -463,3 +463,22 @@ html.locked { overflow: hidden; }
 .band.tint::after, .marquee::after { bottom: -21px; transform: scaleY(-1); }
 .marquee { position: relative; overflow-x: clip; overflow-y: visible; z-index: 1; }
 .tint + .dark, .dark + .tint { margin-top: 21px; }
+
+/* ---------- phones: compact hero and one-line fibre rows ---------- */
+@media (max-width: 620px) {
+  .hero .btns { flex-wrap: nowrap; gap: 8px; }
+  .hero .btns .btn { flex: 1 1 auto; justify-content: center; padding: .9rem .6rem; font-size: .68rem; letter-spacing: .08em; white-space: nowrap; }
+  .hero-art { width: 76%; padding-left: 18px; }
+
+  .fibres { grid-template-columns: 1fr; }
+  .fibre { display: grid; grid-template-columns: 76px minmax(0, 1fr); grid-template-rows: repeat(4, auto); column-gap: 18px; row-gap: 2px; align-content: center; min-height: 0; padding: 18px 16px; }
+  .fibre > .swatch { grid-column: 1; grid-row: 1 / -1; align-self: center; width: 70px; height: 70px; margin: 0; }
+  .fibre > :not(.swatch) { grid-column: 2; }
+  .fibre p { font-size: .8rem; }
+  .fibre small { font-size: .6rem; letter-spacing: .12em; }
+  .fibre p { margin: 0 0 8px; }
+  .fibre .more { margin: 0; justify-self: start; white-space: nowrap; }
+}
+@media (max-width: 360px) {
+  .hero .btns .btn { font-size: .6rem; letter-spacing: .04em; padding-inline: .35rem; }
+}
