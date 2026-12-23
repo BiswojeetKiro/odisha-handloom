@@ -634,3 +634,6 @@ body { background: var(--ivory) url(../img/v2/tex-cream.webp) repeat; background
   .studio-band .stage-info h3 { font-size: 1.6rem; }
   .studio-band .stage-info p { font-size: .85rem; line-height: 1.55; }
 }
+/* process steps: smaller, squarer pictures */
+.step figure { width: min(420px, 100%); margin-inline: auto; }
+.step figure img { aspect-ratio: 6 / 5; }
