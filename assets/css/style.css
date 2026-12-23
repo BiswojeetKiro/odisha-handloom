@@ -461,7 +461,10 @@ html.locked { overflow: hidden; }
 .band.tint::before { top: -21px; }
 .band.tint::after, .marquee::after { bottom: -21px; transform: scaleY(-1); }
 .marquee { position: relative; overflow-x: clip; overflow-y: visible; z-index: 1; border: 0; }
-.marquee::after { top: 100%; bottom: auto; }
+/* the edge lives inside the strip's own box, so nothing overlaps the next section and it cannot flicker on scroll */
+.marquee { overflow: hidden; padding-bottom: 40px; }
+.marquee::after { bottom: -1px; height: 23px; top: auto; background: var(--teeth) repeat-x center bottom, var(--ivory); }
+.marquee div { will-change: transform; }
 .temple:has(+ .marquee) { display: none; }
 .tint + .dark, .dark + .tint { margin-top: 21px; }
 
@@ -582,7 +585,13 @@ body { background: var(--ivory) url(../img/v2/tex-cream.webp) repeat; background
 @media (max-width: 700px) {
   .hero-film { min-height: clamp(520px, 100svh - 80px, 720px); }
   .hero-film::after { background: linear-gradient(transparent 25%, rgba(14, 11, 8, .82)); }
-  .hero-film .wrap { padding-block: 26px; }
+  /* phones: tagline and headline sit at the top of the film, the rest stays at the foot */
+  .hero-film { align-items: stretch; }
+  .hero-film::after { background: linear-gradient(rgba(14, 11, 8, .72), rgba(14, 11, 8, .34) 24%, transparent 40%, transparent 52%, rgba(14, 11, 8, .84) 82%); }
+  .hero-film .wrap { display: flex; flex-direction: column; padding-block: 24px 26px; }
+  .hero-film .wrap > div { flex: 1; display: flex; flex-direction: column; align-items: flex-start; }
+  .hero-film .lead { margin-top: auto; }
+  .hero-film .btns { align-self: stretch; }
   .hero-film .btns .btn.ghost { color: var(--paper); }
   .hero-film .lead { font-size: .95rem; }
   .hero-film .btns { flex-wrap: nowrap; gap: 8px; }

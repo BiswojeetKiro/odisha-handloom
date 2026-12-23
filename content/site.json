@@ -51,7 +51,7 @@
         },
         {
           "type": "films",
-          "visible": true,
+          "visible": false,
           "eyebrow": "Filmed in Bhubaneswar",
           "title": "See the cloth move",
           "text": "Our own pieces, filmed by the temple lake. No studio tricks: what you see is the weave.",
@@ -62,7 +62,7 @@
               "text": "Fine weaves that lift and settle."
             },
             {
-              "video": "assets/video/ghat-fabrics.mp4",
+              "video": "assets/video/by-the-metre.mp4",
               "title": "Fabrics by the metre",
               "text": "Black check, leaf green and natural stripe."
             },
@@ -99,6 +99,15 @@
               "linkLabel": "View fabrics"
             }
           ]
+        },
+        {
+          "type": "split",
+          "visible": true,
+          "eyebrow": "At the loom",
+          "title": "Woven pick by pick",
+          "text": "On a pit loom or frame loom, the weaver passes the shuttle across, beats it home, and the cloth grows a few centimetres at a time. A single length can take days.",
+          "image": "assets/img/places/sari-weaving.webp",
+          "caption": "Weaving a Sambalpuri sari, Odisha"
         },
         {
           "type": "fibres",
