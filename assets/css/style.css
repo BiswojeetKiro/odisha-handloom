@@ -589,10 +589,11 @@ body { background: var(--ivory) url(../img/v2/tex-cream.webp) repeat; background
   .hero-film { align-items: stretch; }
   .hero-film::after { background: linear-gradient(rgba(14, 11, 8, .72), rgba(14, 11, 8, .46) 32%, transparent 48%, transparent 66%, rgba(14, 11, 8, .78) 92%); }
   .hero-film .wrap { display: flex; flex-direction: column; padding-block: 46px 26px; }
-  .hero-film .wrap > div { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto auto auto 1fr; column-gap: 10px; align-items: start; }
+  .hero-film .wrap > div { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto auto auto auto 1fr; column-gap: 10px; align-items: start; }
   .hero-film .wrap > div > .eyebrow, .hero-film h1, .hero-film .btns { grid-column: 1 / -1; }
   .hero-film .lead.clamp:not(.open) { -webkit-line-clamp: 1; line-clamp: 1; }
-  .hero-film .lead + .readmore { margin-top: 3px; justify-self: end; }
+  .hero-film .lead, .hero-film .lead + .readmore { grid-column: 1 / -1; }
+  .hero-film .lead + .readmore { margin-top: 6px; justify-self: start; }
   .hero-film .btns { align-self: end; }
   .hero-film .btns .btn.ghost { color: var(--paper); }
   .hero-film .lead { font-size: .95rem; }
@@ -611,3 +612,11 @@ body { background: var(--ivory) url(../img/v2/tex-cream.webp) repeat; background
 .band.dark.studio-band { --studio: #4a1c17; background: var(--studio); }
 .studio-band .stage { box-shadow: 0 0 0 1px rgba(216, 184, 120, .5), 0 0 0 7px var(--studio), 0 0 0 8px rgba(216, 184, 120, .35), 0 36px 70px rgba(0, 0, 0, .4); }
 .studio-band .rooms button[aria-pressed="true"] { color: var(--studio); }
+/* the two buttons on the film: same width, same height, same outline; only the fill differs */
+.hero-film .btns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: max-content; max-width: 100%; }
+.hero-film .btns .btn { justify-content: center; text-align: center; border-color: rgba(255, 253, 248, .8); }
+.hero-film .btns .btn:hover { border-color: #fff; }
+@media (max-width: 700px) {
+  .hero-film .btns { width: 100%; }
+  .hero-film .btns .btn { padding-inline: .25rem; font-size: .62rem; letter-spacing: .04em; }
+}
