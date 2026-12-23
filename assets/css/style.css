@@ -620,3 +620,17 @@ body { background: var(--ivory) url(../img/v2/tex-cream.webp) repeat; background
   .hero-film .btns { width: 100%; }
   .hero-film .btns .btn { padding-inline: .25rem; font-size: .62rem; letter-spacing: .04em; }
 }
+/* laptop: swatches and their details on the left, rooms and the picture on the right */
+@media (min-width: 1000px) {
+  .studio-band .studio { display: grid; grid-template-columns: 300px minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto; grid-template-areas: "head bar" "rail stage" "info stage"; column-gap: 40px; max-width: calc((100vh - 190px) * 1.5 + 340px); }
+  .studio-band .studio-bar { grid-area: bar; }
+  .studio-band .stage { grid-area: stage; align-self: start; }
+  .studio-band .rail-head { grid-area: head; border: 0; padding: 0; margin-bottom: 18px; align-self: center; }
+  .studio-band .rail-head button { transform: rotate(90deg); }
+  .studio-band .rail { grid-area: rail; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; gap: 18px 14px; height: 0; min-height: 100%; overflow-x: hidden; overflow-y: auto; scroll-snap-type: y proximity; padding: 2px 10px 8px 2px; }
+  .studio-band .rail img { width: 100%; height: auto; aspect-ratio: 1; }
+  .studio-band .rail button { font-size: .95rem; }
+  .studio-band .stage-info { grid-area: info; flex-direction: column; align-items: flex-start; gap: 14px; margin: 16px 0 0; padding-top: 16px; border-top: 1px solid rgba(216, 184, 120, .3); }
+  .studio-band .stage-info h3 { font-size: 1.6rem; }
+  .studio-band .stage-info p { font-size: .85rem; line-height: 1.55; }
+}

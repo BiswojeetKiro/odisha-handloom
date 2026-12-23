@@ -165,7 +165,7 @@
         } else el.removeAttribute("srcset");
         el.src = url(src);
       };
-      const keep = (strip, el) => strip.scrollTo({ left: el.offsetLeft - (strip.clientWidth - el.offsetWidth) / 2, behavior: "smooth" });
+      const keep = (strip, el) => strip.scrollTo({ left: el.offsetLeft - (strip.clientWidth - el.offsetWidth) / 2, top: el.offsetTop - (strip.clientHeight - el.offsetHeight) / 2, behavior: "smooth" });
       const paint = first => {
         const l = looks[look], r = rooms[room], src = source(l, r) || Object.values(l.views || {})[0] || "";
         $$("[data-room]", tabs).forEach((b, i) => b.setAttribute("aria-pressed", i === room));
@@ -194,7 +194,11 @@
       };
       box.addEventListener("click", e => {
         const r = e.target.closest("[data-room]"), l = e.target.closest("[data-look]"), step = e.target.closest("[data-step]"), sc = e.target.closest("[data-scroll]");
-        if (sc) return rail.scrollBy({ left: +sc.dataset.scroll * rail.clientWidth * .8, behavior: "smooth" });
+        if (sc) {
+          // the strip runs sideways on phones and top to bottom beside the picture on laptops
+          const down = rail.scrollHeight > rail.clientHeight + 4;
+          return rail.scrollBy({ [down ? "top" : "left"]: +sc.dataset.scroll * (down ? rail.clientHeight : rail.clientWidth) * .8, behavior: "smooth" });
+        }
         if (e.target.closest(".stage-zoom")) {
           const dlg = $("#lightbox");
           $("img", dlg).src = url(source(looks[look], rooms[room]));
