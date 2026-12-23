@@ -87,14 +87,14 @@
             {
               "title": "Scarves & Stoles",
               "text": "Mulberry, Eri, Tussar, linen and cotton. Fringed, finished and ready for your label.",
-              "image": "assets/img/v2/eri-dyed-stole.webp",
+              "image": "assets/img/v2/card-scarves.webp",
               "link": "scarves.html",
               "linkLabel": "View scarves"
             },
             {
               "title": "Handwoven Fabrics",
               "text": "Shirting, apparel and home furnishing yardage in silk, silk blends and textured yarns.",
-              "image": "assets/img/v2/tussar-bamboo-fabric.webp",
+              "image": "assets/img/v2/card-fabrics.webp",
               "link": "fabrics.html",
               "linkLabel": "View fabrics"
             }

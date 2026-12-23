@@ -601,3 +601,7 @@ body { background: var(--ivory) url(../img/v2/tex-cream.webp) repeat; background
   .film figcaption span { display: none; }
   .book { height: clamp(420px, 100svh - 200px, 580px); }
 }
+/* the two product lines: the whole photograph on top, words underneath so nothing covers the cloth */
+.line-card { aspect-ratio: auto; display: flex; flex-direction: column; }
+.line-card img { height: auto; aspect-ratio: 5 / 4; object-position: center; }
+.line-card > div { position: static; flex: 1; background: none; padding-top: clamp(18px, 2.4vw, 28px); }
