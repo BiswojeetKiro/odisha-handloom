@@ -544,3 +544,55 @@ html.locked { overflow: hidden; }
   .gallery img { aspect-ratio: 4 / 5; object-fit: cover; padding: 2px; border-radius: 50% 50% 9px 9px / 28px 28px 9px 9px; outline-offset: -6px; }
   .gallery figcaption { font-size: .68rem; line-height: 1.35; margin-top: 6px; }
 }
+
+/* ---------- filmed edition: grounds woven from our own cloth, video, square pieces ---------- */
+:root { --leaf: #4f6b3c; --leaf-deep: #27341f; }
+body { background: var(--ivory) url(../img/v2/tex-cream.webp) repeat; background-size: 420px; background-blend-mode: soft-light; }
+.band.dark { background: linear-gradient(rgba(14, 12, 10, .8), rgba(14, 12, 10, .86)), url(../img/v2/tex-check.webp) repeat; background-size: auto, 460px; }
+.band.tint { background: linear-gradient(rgba(236, 225, 201, .87), rgba(236, 225, 201, .87)), url(../img/v2/tex-stripe.webp) repeat; background-size: auto, 380px; }
+.band.heritage { background: linear-gradient(rgba(37, 50, 29, .86), rgba(30, 40, 24, .9)), url(../img/v2/tex-green.webp) repeat; background-size: auto, 340px; }
+.films-band { background: linear-gradient(rgba(247, 242, 232, .945), rgba(247, 242, 232, .945)), url(../img/v2/tex-stripe.webp) repeat; background-size: auto, 300px; }
+
+.hero-film { position: relative; min-height: clamp(520px, 100svh - 90px, 780px); display: flex; align-items: flex-end; background: var(--ink); color: var(--paper); overflow: hidden; }
+.hero-film > video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero-film::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(14, 11, 8, .72), rgba(14, 11, 8, .3) 55%, rgba(14, 11, 8, .05)), linear-gradient(transparent 45%, rgba(14, 11, 8, .55)); }
+.hero-film .wrap { position: relative; z-index: 1; width: min(var(--wrap), 100% - 2 * var(--pad)); margin-inline: auto; padding: 56px 0 44px; }
+.hero-film .wrap > div { max-width: 620px; text-shadow: 0 1px 16px rgba(0, 0, 0, .45); }
+.hero-film .eyebrow { color: var(--tussar-soft); }
+.hero-film h1 { color: var(--paper); margin-bottom: .3em; }
+.hero-film .lead { color: rgba(255, 253, 248, .9); }
+.hero-film .btn { text-shadow: none; }
+.hero-film .btn.ghost { color: var(--paper); border-color: rgba(255, 253, 248, .8); }
+
+.films { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(10px, 2.4vw, 30px); }
+.film { margin: 0; }
+.film video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--sand); padding: 4px; border-radius: 16px; background: linear-gradient(160deg, #f3dc9c, #b98a35 40%, #ecd08a 65%, #9c7128); }
+.film figcaption { padding-top: 10px; }
+.film figcaption b { display: block; font: 600 1.35rem/1.2 var(--display); }
+.film figcaption span { font-size: .9rem; color: var(--muted); }
+
+.card figure { aspect-ratio: 1 / 1; }
+.card figure video, .viewer .main video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.viewer .main { position: relative; aspect-ratio: 1 / 1; }
+.viewer .main img { width: 100%; height: 100%; object-fit: cover; }
+.viewer:not(.playing) .main video { display: none; }
+.viewer.playing .main { cursor: default; }
+.thumbs .play { position: relative; }
+.thumbs .play::after { content: "\25B6"; position: absolute; inset: 0; display: grid; place-items: center; color: #fff; font-size: 1.1rem; background: rgba(20, 14, 8, .35); }
+
+.book-jump { display: block; width: min(300px, 80%); margin: 10px auto 0; accent-color: var(--tussar-soft); }
+.book { height: clamp(420px, 100svh - 240px, 640px); }
+
+@media (max-width: 700px) {
+  .hero-film { min-height: clamp(520px, 100svh - 80px, 720px); }
+  .hero-film::after { background: linear-gradient(transparent 25%, rgba(14, 11, 8, .82)); }
+  .hero-film .wrap { padding-block: 26px; }
+  .hero-film .btns .btn.ghost { color: var(--paper); }
+  .hero-film .lead { font-size: .95rem; }
+  .hero-film .btns { flex-wrap: nowrap; gap: 8px; }
+  .hero-film .btns .btn { flex: 1 1 auto; justify-content: center; padding: .9rem .5rem; font-size: .66rem; letter-spacing: .08em; white-space: nowrap; }
+  .film video { aspect-ratio: 4 / 5; padding: 2px; border-radius: 10px; }
+  .film figcaption b { font-size: 1.05rem; }
+  .film figcaption span { display: none; }
+  .book { height: clamp(420px, 100svh - 200px, 580px); }
+}

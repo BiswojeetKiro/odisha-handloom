@@ -63,7 +63,7 @@
   const html = s => { const t = document.createElement("template"); t.innerHTML = s; return t.content.firstChild; };
 
   /* ---------- vocabulary ---------- */
-  const IMG_KEYS = ["image", "inset", "detail", "swatch", "living", "bedroom", "window", "dining", "lamp", "veranda"];
+  const IMG_KEYS = ["image", "inset", "detail", "poster", "swatch", "living", "bedroom", "window", "dining", "lamp", "veranda"];
   const LONG = ["text", "story", "intro", "summary", "short", "footerNote", "meaning", "uses", "weave", "colour"];
   const LABELS = {
     primaryLabel: "Main button text", primaryLink: "Main button link", secondaryLabel: "Second button text", secondaryLink: "Second button link",
@@ -96,10 +96,12 @@
     heritage: ["Story band", "book", "A dark band with story and artwork"], features: ["Highlights", "star", "Short points with icons"], gallery: ["Photo gallery", "grid", "A grid of enlargeable photos"],
     enquiry: ["Enquiry form", "mail", "Contact details and the enquiry form"], lifecycle: ["Cycle diagram", "loom", "A circle of stages"], pagehead: ["Page header", "flag", "Heading with a photo"],
     swatchbook: ["Fabric book", "book", "Turning pages of cut fabric pieces (edit the pieces under Fabric book)"],
+    films: ["Video clips", "image", "Short silent loops with a title"],
     text: ["Heading and text", "quote", "A centred heading and paragraph"], banner: ["Banner", "flag", "A call-to-action banner with photo"]
   };
   const TEMPLATES = {
     swatchbook: { type: "swatchbook", visible: true, eyebrow: "The fabric book", title: "Turn the pages", text: "" },
+    films: { type: "films", visible: true, eyebrow: "On film", title: "See the cloth move", text: "", items: [{ video: "assets/video/by-hand.mp4", title: "New clip", text: "" }] },
     text: { type: "text", visible: true, eyebrow: "", title: "New heading", text: "" },
     split: { type: "split", visible: true, eyebrow: "", title: "New section", text: "", image: "", caption: "", bullets: [], linkLabel: "", link: "" },
     banner: { type: "banner", visible: true, eyebrow: "", title: "New banner", text: "", image: "", linkLabel: "", link: "contact.html" },
@@ -111,7 +113,7 @@
     enquiry: { type: "enquiry", visible: true, eyebrow: "Enquire", title: "Write to us", text: "" }
   };
   const BLANK = {
-    products: { id: "", category: "scarf", name: "New product", fibre: "tussar", image: "", detail: "", gallery: [], short: "", story: "", weave: "", colour: "" },
+    products: { id: "", category: "scarf", name: "New product", fibre: "tussar", image: "", video: "", detail: "", gallery: [], short: "", story: "", weave: "", colour: "" },
     fibres: { id: "", name: "New fibre", local: "", tagline: "", image: "", swatch: "", story: "", traits: [], uses: "", steps: [{ title: "", text: "" }] },
     images: { image: "", caption: "" }, items: { title: "", text: "" }, cards: { title: "", text: "", image: "", link: "", linkLabel: "View more" },
     steps: { title: "", text: "", image: "", caption: "" }, colours: { name: "", hex: "#a9772f", meaning: "" },

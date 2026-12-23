@@ -42,8 +42,10 @@
 
   /* ---------- reusable pieces ---------- */
   const fibreOf = id => D.fibres.find(f => f.id === id);
+  // silent loop: the file is only fetched once it is near the screen (see wireMedia)
+  const clipTag = (src, poster) => `<video data-src="${url(src)}" poster="${url(poster || src.replace(/\.mp4$/, ".webp"))}" muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true"></video>`;
   const productCard = p => `<a class="card rv" href="product.html?id=${encodeURIComponent(p.id)}">
-      <figure><img src="${url(p.image)}" alt="${esc(p.name)}" loading="lazy">${p.detail ? `<img class="alt" src="${url(p.detail)}" alt="" loading="lazy">` : ""}</figure>
+      <figure><img src="${url(p.image)}" alt="${esc(p.name)}" loading="lazy">${p.video ? clipTag(p.video, p.image) : p.detail ? `<img class="alt" src="${url(p.detail)}" alt="" loading="lazy">` : ""}</figure>
       <h3>${esc(p.name)}</h3><p>${esc(p.short)}</p><span class="more">View more</span></a>`;
   const fibreTile = f => `<a class="fibre" data-peek="${esc(f.id)}" href="product.html?fibre=${encodeURIComponent(f.id)}">
       ${f.swatch || f.image ? `<img class="swatch" src="${url(f.swatch || f.image)}" alt="" loading="lazy">` : '<span class="swatch woven"></span>'}
@@ -76,7 +78,12 @@
 
   /* ---------- section renderers (the admin can add, hide and reorder these) ---------- */
   const R = {
-    hero: s => `<section class="hero">${wheel()}<div class="wrap">
+    films: s => `<section class="band films-band"><div class="wrap">${head(s)}<div class="films">${(s.items || []).map(f => `<figure class="film rv">${f.video ? clipTag(f.video) : ""}<figcaption><b>${esc(f.title)}</b><span>${esc(f.text)}</span></figcaption></figure>`).join("")}</div></div></section>`,
+    hero: s => s.video ? `<section class="hero-film">
+        <video data-src="${url(s.video)}" data-tall="${url(s.videoTall || s.video)}" poster="${url(s.image)}" muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true"></video>
+        <div class="wrap"><div>${eyebrow(s.eyebrow)}<h1>${esc(s.title)}</h1><p class="lead">${esc(s.text)}</p>
+          <div class="btns">${s.primaryLabel ? `<a class="btn" href="${url(s.primaryLink)}">${esc(s.primaryLabel)}</a>` : ""}${s.secondaryLabel ? `<a class="btn ghost" href="${url(s.secondaryLink)}">${esc(s.secondaryLabel)}</a>` : ""}</div></div></div>
+      </section><div class="temple" aria-hidden="true"></div>` : `<section class="hero">${wheel()}<div class="wrap">
         <div>${eyebrow(s.eyebrow)}<h1>${esc(s.title)}</h1><p class="lead">${esc(s.text)}</p>
           <div class="btns">${s.primaryLabel ? `<a class="btn" href="${url(s.primaryLink)}">${esc(s.primaryLabel)}</a>` : ""}${s.secondaryLabel ? `<a class="btn ghost" href="${url(s.secondaryLink)}">${esc(s.secondaryLabel)}</a>` : ""}</div></div>
         <div class="hero-art"><div class="arch"><img src="${url(s.image)}" alt="Handloom weaving in Odisha" fetchpriority="high"></div>${s.inset ? `<img class="inset" src="${url(s.inset)}" alt="">` : ""}</div>
@@ -108,6 +115,7 @@
         <div class="rv swatchbook" tabindex="0" role="group" aria-label="Fabric sample book">
           <div class="book"><div class="page" aria-live="polite"></div></div>
           <div class="book-bar"><button type="button" data-turn="-1" aria-label="Previous fabric">&#8249;</button><span class="book-count"></span><button type="button" data-turn="1" aria-label="Next fabric">&#8250;</button></div>
+          <input class="book-jump" type="range" min="1" value="1" aria-label="Jump to a page">
         </div></div></section><div class="temple flip" aria-hidden="true"></div>`,
     features: s => `<section class="band"><div class="wrap">${head(s)}<div class="features">${(s.items || []).map((f, i) => `<div class="feature rv"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">${icons[i % icons.length]}</svg><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p></div>`).join("")}</div></div></section>`,
     gallery: s => `<section class="band tint"><div class="wrap">${head(s)}<div class="gallery">${(s.images || []).map(g => `<figure class="rv"><button type="button" data-zoom="${url(g.image)}" aria-label="Enlarge ${esc(g.caption)}"><img src="${url(g.image)}" alt="${esc(g.caption)}" loading="lazy"></button><figcaption>${esc(g.caption)}</figcaption></figure>`).join("")}</div></div></section>`,
@@ -246,13 +254,13 @@
     const p = D.products.find(x => x.id === params.get("id"));
     if (!p) return missing();
     document.title = `${p.name} | ${D.settings.brand}`;
-    const f = fibreOf(p.fibre), shots = [p.image, p.detail, ...(p.gallery || [])].filter(Boolean);
+    const f = fibreOf(p.fibre), shots = [p.image, p.detail, ...(p.gallery || [])].filter(Boolean), v = p.video;
     const related = D.products.filter(x => x.category === p.category && x.id !== p.id).slice(0, 4);
     const cat = p.category === "fabric" ? ["fabrics.html", "Fabrics"] : ["scarves.html", "Scarves"];
     return `<div class="wrap crumbs"><a href="index.html">Home</a> / <a href="${cat[0]}">${cat[1]}</a> / ${esc(p.name)}</div>
       <section class="band" style="padding-top:28px"><div class="wrap detail">
-        <div class="viewer"><button type="button" class="main" data-zoom="${url(shots[0])}" aria-label="Enlarge photo"><img src="${url(shots[0])}" alt="${esc(p.name)}"></button>
-          <div class="thumbs">${shots.map((s, i) => `<button type="button" data-shot="${url(s)}" aria-pressed="${i === 0}" aria-label="Photo ${i + 1}"><img src="${url(s)}" alt=""></button>`).join("")}</div></div>
+        <div class="viewer${v ? " playing" : ""}"><button type="button" class="main" data-zoom="${url(shots[0])}" aria-label="Enlarge photo"><img src="${url(shots[0])}" alt="${esc(p.name)}">${v ? clipTag(v, p.image) : ""}</button>
+          <div class="thumbs">${v ? `<button type="button" class="play" data-clip aria-pressed="true" aria-label="Video"><img src="${url(p.image)}" alt=""></button>` : ""}${shots.map((s, i) => `<button type="button" data-shot="${url(s)}" aria-pressed="${!v && i === 0}" aria-label="Photo ${i + 1}"><img src="${url(s)}" alt=""></button>`).join("")}</div></div>
         <div>${eyebrow(f ? f.name : cat[1])}<h1 style="font-size:clamp(2.2rem,4.4vw,3.6rem)">${esc(p.name)}</h1><p class="lead">${esc(p.story || p.short)}</p>
           <table class="specs">${[["Fibre", f?.name], ["Weave", p.weave], ["Colour", p.colour], ["Best for", f?.uses], ["Origin", "Handwoven in Odisha, India"], ["Price", "On enquiry. We discuss it when you contact us."], ["Order", "Wholesale and custom. Samples on request."]].filter(r => r[1]).map(r => `<tr><th scope="row">${esc(r[0])}</th><td>${esc(r[1])}</td></tr>`).join("")}</table>
           <div class="btns"><a class="btn" href="#enquiry">Request a quote</a>${f ? `<a class="btn ghost" href="product.html?fibre=${encodeURIComponent(f.id)}">The fibre story</a>` : ""}</div></div></div></section>
@@ -371,7 +379,13 @@
       const fibre = (fibreOf(x.fibre) || {}).name, made = D.products.find(p => p.id === x.product);
       return `<div class="cut"><div class="cloth" style="background-image:url('${url(x.image)}')"></div></div><div class="note"><h3>${esc(x.name)}</h3>${x.text ? `<p>${esc(x.text)}</p>` : ""}<dl>${[["Fibre", fibre], ["Weave", x.weave], ["Colour", x.colour], ["Best for", x.uses]].filter(r => r[1]).map(r => `<div><dt>${r[0]}</dt><dd>${esc(r[1])}</dd></div>`).join("")}</dl>${made ? `<a href="product.html?id=${encodeURIComponent(made.id)}">View this piece</a>` : `<a href="contact.html">Ask for a swatch</a>`}</div>`;
     };
-    const details = () => { count.textContent = `${at + 1} / ${list.length}`; };
+    const jump = $(".book-jump", root);
+    jump.max = list.length;
+    const details = () => {
+      count.textContent = `${at + 1} / ${list.length}`; jump.value = at + 1;
+      [1, 2, -1].forEach(n => { new Image().src = url(list[(at + n + list.length) % list.length].image); });
+    };
+    jump.addEventListener("input", () => { if (busy) return; at = jump.value - 1; base.innerHTML = leaf(list[at]); details(); });
     function turn(step) {
       if (busy || list.length < 2) return;
       const next = (at + step + list.length) % list.length;
@@ -419,15 +433,29 @@
       requestAnimationFrame(frame);
     }
     root.addEventListener("click", e => { const b = e.target.closest("[data-turn]"); if (b) turn(+b.dataset.turn); else if (e.target.closest(".book") && !e.target.closest("a")) turn(1); });
-    root.addEventListener("keydown", e => { if (e.key === "ArrowRight") turn(1); else if (e.key === "ArrowLeft") turn(-1); });
+    root.addEventListener("keydown", e => { if (e.target.type === "range") return; if (e.key === "ArrowRight") turn(1); else if (e.key === "ArrowLeft") turn(-1); });
     let x0 = null;
     book.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, { passive: true });
     book.addEventListener("touchend", e => { const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) { e.preventDefault(); turn(dx < 0 ? 1 : -1); } x0 = null; });
     base.innerHTML = leaf(list[0]); details();
-    list.forEach(x => { new Image().src = url(x.image); });
+  }
+
+  function wireMedia() {
+    // respect "reduce motion" and data saver: the posters stay as still pictures
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches || navigator.connection?.saveData) return;
+    const tall = matchMedia("(max-width: 700px)").matches;
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      const v = e.target;
+      if (!e.isIntersecting) return v.pause();
+      if (!v.getAttribute("src")) v.src = (tall && v.dataset.tall) || v.dataset.src;
+      v.muted = true;
+      v.play().catch(() => {});
+    }), { threshold: .2 });
+    $$("video[data-src]").forEach(v => io.observe(v));
   }
 
   function wire() {
+    wireMedia();
     wireBook();
     clampText();
     document.addEventListener("click", e => {
@@ -446,14 +474,16 @@
         $$("[data-filters] .chip").forEach(c => c.setAttribute("aria-pressed", c === chip));
         $$("[data-grid] .card").forEach(c => { c.hidden = !!chip.dataset.f && c.dataset.fibre !== chip.dataset.f; c.classList.add("in"); });
       }
+      if (e.target.closest("[data-clip]")) { $(".viewer").classList.add("playing"); $$(".thumbs button").forEach(b => b.setAttribute("aria-pressed", b.hasAttribute("data-clip"))); }
       const shot = e.target.closest("[data-shot]");
       if (shot) {
         const main = $(".viewer .main");
+        $(".viewer").classList.remove("playing");
         $("img", main).src = shot.dataset.shot; main.dataset.zoom = shot.dataset.shot;
-        $$("[data-shot]").forEach(b => b.setAttribute("aria-pressed", b === shot));
+        $$(".thumbs button").forEach(b => b.setAttribute("aria-pressed", b === shot));
       }
       const zoom = e.target.closest("[data-zoom]");
-      if (zoom) { $("img", box).src = zoom.dataset.zoom; box.showModal(); }
+      if (zoom && !zoom.closest(".viewer.playing")) { $("img", box).src = zoom.dataset.zoom; box.showModal(); }
       else if (e.target.closest("#lightbox")) box.close();
     });
     const main = $(".viewer .main");

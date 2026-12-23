@@ -18,13 +18,15 @@
           "visible": true,
           "eyebrow": "Odisha to the world",
           "title": "Cloth with a memory of the forest",
-          "text": "Tussar gathered from sal and arjun groves. Eri spun without hurting the moth. Scarves and fabrics woven by hand with the artisans of Odisha, for brands, stores and importers around the world.",
-          "image": "assets/img/places/sari-weaving.webp",
-          "inset": "assets/img/products/scarf-tussar-ghicha.webp",
+          "text": "Tussar gathered from sal and arjun groves. Eri spun without hurting the moth. Scarves and fabrics woven by hand in Odisha.",
+          "image": "assets/video/hero.webp",
+          "inset": "",
           "primaryLabel": "Explore the collection",
           "primaryLink": "scarves.html",
           "secondaryLabel": "Request samples",
-          "secondaryLink": "contact.html"
+          "secondaryLink": "contact.html",
+          "video": "assets/video/hero.mp4",
+          "videoTall": "assets/video/hero-tall.mp4"
         },
         {
           "type": "marquee",
@@ -48,6 +50,35 @@
           "text": "We work collectively with weaving families and artisans across Odisha. They bring generations of skill. We bring design briefs, quality checks, packing and export coordination, so that a small village loom can serve a buyer on another continent."
         },
         {
+          "type": "films",
+          "visible": true,
+          "eyebrow": "Filmed in Bhubaneswar",
+          "title": "See the cloth move",
+          "text": "Our own pieces, filmed by the temple lake. No studio tricks: what you see is the weave.",
+          "items": [
+            {
+              "video": "assets/video/lake-breeze.mp4",
+              "title": "Light as the lake breeze",
+              "text": "Fine weaves that lift and settle."
+            },
+            {
+              "video": "assets/video/ghat-fabrics.mp4",
+              "title": "Fabrics by the metre",
+              "text": "Black check, leaf green and natural stripe."
+            },
+            {
+              "video": "assets/video/by-hand.mp4",
+              "title": "Feel the difference",
+              "text": "Grain, slub and fall you can judge by touch."
+            },
+            {
+              "video": "assets/video/turning-folds.mp4",
+              "title": "Fold after fold",
+              "text": "Each piece has its own character."
+            }
+          ]
+        },
+        {
           "type": "cards",
           "visible": true,
           "eyebrow": "What we make",
@@ -56,14 +87,14 @@
             {
               "title": "Scarves & Stoles",
               "text": "Mulberry, Eri, Tussar, linen and cotton. Fringed, finished and ready for your label.",
-              "image": "assets/img/products/scarf-eri-dyed.webp",
+              "image": "assets/img/v2/eri-dyed-stole.webp",
               "link": "scarves.html",
               "linkLabel": "View scarves"
             },
             {
               "title": "Handwoven Fabrics",
               "text": "Shirting, apparel and home furnishing yardage in silk, silk blends and textured yarns.",
-              "image": "assets/img/products/fabric-tussar-band.webp",
+              "image": "assets/img/v2/tussar-bamboo-fabric.webp",
               "link": "fabrics.html",
               "linkLabel": "View fabrics"
             }
@@ -150,8 +181,8 @@
           "eyebrow": "The people",
           "title": "We weave with them, not just buy from them",
           "text": "Our work starts at the weaver's doorstep. We agree the yarn, count, border and colour together, check the first metres on the loom, and plan batches around the household's rhythm, so quality holds as volume grows.",
-          "image": "assets/img/places/sari-weaving.webp",
-          "caption": "A weaver at the loom, Odisha",
+          "image": "assets/img/v2/hand-fabrics.webp",
+          "caption": "Comparing weaves by hand",
           "bullets": [
             "Fair, agreed rates before a warp is set",
             "Sampling before every bulk order",
@@ -200,6 +231,30 @@
           "title": "The land that shapes the weave",
           "images": [
             {
+              "image": "assets/img/v2/lake-temple.webp",
+              "caption": "Temple lake, Bhubaneswar"
+            },
+            {
+              "image": "assets/img/v2/tree-scarves.webp",
+              "caption": "Scarves in the shade"
+            },
+            {
+              "image": "assets/img/v2/lake-drape.webp",
+              "caption": "Stoles by the water"
+            },
+            {
+              "image": "assets/img/v2/three-fabrics.webp",
+              "caption": "Three fabrics on the ghat"
+            },
+            {
+              "image": "assets/img/v2/group-white.webp",
+              "caption": "Fringes, hand knotted"
+            },
+            {
+              "image": "assets/img/v2/stack.webp",
+              "caption": "Folded and ready"
+            },
+            {
               "image": "assets/img/places/konark.webp",
               "caption": "Stone wheel, Konark Sun Temple"
             },
@@ -239,14 +294,14 @@
       "eyebrow": "Scarves & Stoles",
       "heading": "Light on the shoulder, rich in the hand",
       "intro": "Each stole is woven on a handloom, then finished with hand-tied or twisted fringe. Small differences in the yarn are the signature of handwork.",
-      "image": "assets/img/products/scarf-tussar-ghicha.webp"
+      "image": "assets/img/v2/lake-drape.webp"
     },
     "fabrics": {
       "title": "Handloom Silk & Blended Fabrics | Odisha Handloom Exports",
       "eyebrow": "Fabrics",
       "heading": "Yardage with a grain you can feel",
       "intro": "For shirting, jackets, dresses, cushions, curtains and table linen. Ask for swatches, width, weight and volume pricing.",
-      "image": "assets/img/products/fabric-peduncle-pinstripe.webp"
+      "image": "assets/img/v2/three-fabrics.webp"
     },
     "craft": {
       "title": "The Craft: fibres, process and stories | Odisha Handloom Exports",
@@ -716,6 +771,162 @@
   ],
   "products": [
     {
+      "id": "tussar-eri-stole",
+      "category": "scarf",
+      "name": "Tussar Silk Scarf",
+      "fibre": "tussar",
+      "image": "assets/img/v2/tussar-eri-stole.webp",
+      "detail": "assets/img/v2/tussar-eri-stole-d.webp",
+      "short": "Natural tussar with a lively slubbed grain.",
+      "story": "Wild tussar in its own sandy shade. Dark flecks run through the weft like lines on bark, and the fringe is left soft and loose.",
+      "weave": "Plain weave with slubbed weft",
+      "colour": "Natural sand with dark flecks",
+      "video": "assets/video/tussar-eri-stole.mp4"
+    },
+    {
+      "id": "eri-dyed-stole",
+      "category": "scarf",
+      "name": "Eri Silk Dyed Stole",
+      "fibre": "eri",
+      "image": "assets/img/v2/eri-dyed-stole.webp",
+      "detail": "assets/img/v2/eri-dyed-stole-d.webp",
+      "short": "Sea-green peace silk with golden twisted tassels.",
+      "story": "Eri holds colour with a soft, matte depth. A sea-green body is finished with twisted tassels in warm mustard.",
+      "weave": "Plain weave",
+      "colour": "Sea green with mustard, custom colours on request",
+      "video": "assets/video/eri-dyed-stole.mp4"
+    },
+    {
+      "id": "eri-stole",
+      "category": "scarf",
+      "name": "Eri Stole",
+      "fibre": "eri",
+      "image": "assets/img/v2/eri-stole.webp",
+      "detail": "assets/img/v2/eri-stole-d.webp",
+      "short": "Undyed Ahimsa silk, soft and warm.",
+      "story": "Left in its own cream shade, this stole shows the woolly softness that makes eri loved in both summer and winter.",
+      "weave": "Plain weave",
+      "colour": "Natural cream",
+      "video": "assets/video/eri-stole.mp4"
+    },
+    {
+      "id": "tussar-ghicha-stole",
+      "category": "scarf",
+      "name": "Tussar Ghicha Stole",
+      "fibre": "ghicha",
+      "image": "assets/img/v2/tussar-ghicha-stole.webp",
+      "detail": "assets/img/v2/tussar-ghicha-stole-d.webp",
+      "short": "Honey and white bands with a raw grain.",
+      "story": "Bands of hand-drawn ghicha and pale yarn create a stripe that is never perfectly regular, which is the point.",
+      "weave": "Striped plain weave",
+      "colour": "Natural honey and off-white",
+      "video": "assets/video/tussar-ghicha-stole.mp4"
+    },
+    {
+      "id": "tussar-scarf",
+      "category": "scarf",
+      "name": "Tussar Scarf",
+      "fibre": "tussar",
+      "short": "Fresh leaf green with a woven stripe border.",
+      "story": "A clear leaf green, finished with a band of gold and black weaving near the end and a fine tied fringe.",
+      "weave": "Plain weave with woven stripe border",
+      "colour": "Leaf green with gold and black",
+      "image": "assets/img/v2/tussar-scarf.webp",
+      "detail": "assets/img/v2/tussar-scarf-d.webp",
+      "video": "assets/video/tussar-scarf.mp4"
+    },
+    {
+      "id": "tussar-wrinkle-scarf",
+      "category": "scarf",
+      "name": "Tussar Wrinkle Scarf",
+      "fibre": "tussar",
+      "short": "Crinkled ivory with a floral spray.",
+      "story": "A light crinkled ground carries leaves and blossoms in green, yellow and orange. It drapes softly and needs no pressing.",
+      "weave": "Crinkle weave with floral decoration",
+      "colour": "Ivory with green, yellow and orange",
+      "image": "assets/img/v2/tussar-wrinkle-scarf.webp",
+      "detail": "assets/img/v2/tussar-wrinkle-scarf-d.webp",
+      "video": "assets/video/tussar-wrinkle-scarf.mp4"
+    },
+    {
+      "id": "linen-stole",
+      "category": "scarf",
+      "name": "Linen Stole",
+      "fibre": "linen",
+      "image": "assets/img/v2/linen-stole.webp",
+      "detail": "assets/img/v2/linen-stole-d.webp",
+      "short": "Airy white linen for warm days.",
+      "story": "A simple white stole that breathes, softens with washing and goes with everything.",
+      "weave": "Open plain weave",
+      "colour": "White",
+      "video": "assets/video/linen-stole.mp4"
+    },
+    {
+      "id": "wrinkle-stole",
+      "category": "scarf",
+      "name": "Wrinkle Stole",
+      "fibre": "cotton",
+      "image": "assets/img/v2/wrinkle-stole.webp",
+      "detail": "assets/img/v2/wrinkle-stole-d.webp",
+      "short": "Crinkled texture, no ironing needed.",
+      "story": "A crinkle finish gives movement and stretch. Packs small and comes out looking exactly right.",
+      "weave": "Crinkle weave",
+      "colour": "Pale grey-ivory",
+      "video": "assets/video/wrinkle-stole.mp4"
+    },
+    {
+      "id": "cotton-herringbone",
+      "category": "scarf",
+      "name": "Noile Cotton Herringbone Stole",
+      "fibre": "cotton",
+      "image": "assets/img/v2/cotton-herringbone.webp",
+      "detail": "assets/img/v2/cotton-herringbone-d.webp",
+      "short": "Sage band, chevron weave, knotted fringe.",
+      "story": "The herringbone twill shows as fine chevrons up close. A broad sage band and macramé-style knots finish it.",
+      "weave": "Herringbone twill",
+      "colour": "White with sage band",
+      "video": "assets/video/cotton-herringbone.mp4"
+    },
+    {
+      "id": "black-check-cotton",
+      "category": "fabric",
+      "name": "Black Check Cotton Fabric",
+      "fibre": "cotton",
+      "short": "Black cotton with fine golden checks, 58 inch.",
+      "story": "A deep black ground crossed by fine golden lines in a wide, calm check. Woven 58 inches wide.",
+      "weave": "Yarn-dyed check",
+      "colour": "Black with golden lines",
+      "image": "assets/img/v2/black-check-cotton.webp",
+      "detail": "assets/img/v2/black-check-cotton-d.webp",
+      "video": "assets/video/black-check-cotton.mp4"
+    },
+    {
+      "id": "bamboo-silk-fabric",
+      "category": "fabric",
+      "name": "Bamboo Silk Fabric",
+      "fibre": "",
+      "short": "Soft leaf green with a smooth fall.",
+      "story": "A soft leaf green made from bamboo yarn, with a smooth hand and an easy fall for dresses, shirts and linings.",
+      "weave": "Plain weave",
+      "colour": "Leaf green",
+      "image": "assets/img/v2/bamboo-silk-fabric.webp",
+      "detail": "assets/img/v2/bamboo-silk-fabric-d.webp",
+      "video": "assets/video/bamboo-silk-fabric.mp4"
+    },
+    {
+      "id": "tussar-bamboo-fabric",
+      "category": "fabric",
+      "name": "Tussar Bamboo Fabric",
+      "fibre": "tussar",
+      "short": "Natural stripes with a textured hand.",
+      "story": "Ivory and natural brown stripes of uneven widths, with the grain you can feel under your fingers.",
+      "weave": "Striped plain weave",
+      "colour": "Ivory with natural brown stripes",
+      "image": "assets/img/v2/tussar-bamboo-fabric.webp",
+      "detail": "assets/img/v2/tussar-bamboo-fabric-d.webp",
+      "video": "assets/video/tussar-bamboo-fabric.mp4"
+    },
+    {
       "id": "mulberry-silk-stole",
       "category": "scarf",
       "name": "Mulberry Silk Stole",
@@ -726,90 +937,6 @@
       "story": "A quiet, luminous stole in natural ivory. Fine mulberry yarn gives a smooth surface that drapes close and takes dye evenly if you want your own colour.",
       "weave": "Plain weave",
       "colour": "Natural ivory, dyeable to order"
-    },
-    {
-      "id": "eri-dyed-stole",
-      "category": "scarf",
-      "name": "Eri Silk Dyed Stole",
-      "fibre": "eri",
-      "image": "assets/img/products/scarf-eri-dyed.webp",
-      "detail": "assets/img/texture/scarf-eri-dyed.webp",
-      "short": "Sea-green peace silk with golden twisted tassels.",
-      "story": "Eri holds colour with a soft, matte depth. A sea-green body is finished with twisted tassels in warm mustard.",
-      "weave": "Plain weave",
-      "colour": "Sea green with mustard, custom colours on request"
-    },
-    {
-      "id": "eri-stole",
-      "category": "scarf",
-      "name": "Eri Stole",
-      "fibre": "eri",
-      "image": "assets/img/products/scarf-eri.webp",
-      "detail": "assets/img/texture/scarf-eri.webp",
-      "short": "Undyed Ahimsa silk, soft and warm.",
-      "story": "Left in its own cream shade, this stole shows the woolly softness that makes eri loved in both summer and winter.",
-      "weave": "Plain weave",
-      "colour": "Natural cream"
-    },
-    {
-      "id": "tussar-ghicha-stole",
-      "category": "scarf",
-      "name": "Tussar Ghicha Stole",
-      "fibre": "ghicha",
-      "image": "assets/img/products/scarf-tussar-ghicha.webp",
-      "detail": "assets/img/texture/scarf-tussar-ghicha.webp",
-      "short": "Honey and white bands with a raw grain.",
-      "story": "Bands of hand-drawn ghicha and pale yarn create a stripe that is never perfectly regular, which is the point.",
-      "weave": "Striped plain weave",
-      "colour": "Natural honey and off-white"
-    },
-    {
-      "id": "tussar-eri-stole",
-      "category": "scarf",
-      "name": "Tussar Eri Stole",
-      "fibre": "tussar",
-      "image": "assets/img/products/scarf-tussar-eri.webp",
-      "detail": "assets/img/texture/scarf-tussar-eri.webp",
-      "short": "Two wild silks in one cloth.",
-      "story": "The crisp grain of tussar meets the softness of eri. Dark flecks run through a sandy ground like lines on bark.",
-      "weave": "Plain weave with slubbed weft",
-      "colour": "Natural sand with dark flecks"
-    },
-    {
-      "id": "linen-stole",
-      "category": "scarf",
-      "name": "Linen Stole",
-      "fibre": "linen",
-      "image": "assets/img/products/scarf-linen.webp",
-      "detail": "assets/img/texture/scarf-linen.webp",
-      "short": "Airy white linen for warm days.",
-      "story": "A simple white stole that breathes, softens with washing and goes with everything.",
-      "weave": "Open plain weave",
-      "colour": "White"
-    },
-    {
-      "id": "wrinkle-stole",
-      "category": "scarf",
-      "name": "Wrinkle Stole",
-      "fibre": "cotton",
-      "image": "assets/img/products/scarf-wrinkle.webp",
-      "detail": "assets/img/texture/scarf-wrinkle.webp",
-      "short": "Crinkled texture, no ironing needed.",
-      "story": "A crinkle finish gives movement and stretch. Packs small and comes out looking exactly right.",
-      "weave": "Crinkle weave",
-      "colour": "Pale grey-ivory"
-    },
-    {
-      "id": "cotton-herringbone",
-      "category": "scarf",
-      "name": "Cotton Herringbone",
-      "fibre": "cotton",
-      "image": "assets/img/products/scarf-cotton-herringbone.webp",
-      "detail": "assets/img/texture/scarf-cotton-herringbone.webp",
-      "short": "Sage band, chevron weave, knotted fringe.",
-      "story": "The herringbone twill shows as fine chevrons up close. A broad sage band and macramé-style knots finish it.",
-      "weave": "Herringbone twill",
-      "colour": "White with sage band"
     },
     {
       "id": "eri-temple-border",
@@ -1118,6 +1245,376 @@
   },
   "swatches": [
     {
+      "name": "Black Check Cotton Fabric",
+      "image": "assets/img/v2/black-check-cotton-d.webp",
+      "fibre": "cotton",
+      "weave": "Yarn-dyed check",
+      "colour": "Black with golden lines",
+      "uses": "",
+      "text": "Black cotton with fine golden checks, 58 inch.",
+      "product": "black-check-cotton"
+    },
+    {
+      "name": "Bamboo Silk Fabric",
+      "image": "assets/img/v2/bamboo-silk-fabric-d.webp",
+      "fibre": "",
+      "weave": "Plain weave",
+      "colour": "Leaf green",
+      "uses": "",
+      "text": "Soft leaf green with a smooth fall.",
+      "product": "bamboo-silk-fabric"
+    },
+    {
+      "name": "Tussar Bamboo Fabric",
+      "image": "assets/img/v2/tussar-bamboo-fabric-d.webp",
+      "fibre": "tussar",
+      "weave": "Striped plain weave",
+      "colour": "Ivory with natural brown stripes",
+      "uses": "",
+      "text": "Natural stripes with a textured hand.",
+      "product": "tussar-bamboo-fabric"
+    },
+    {
+      "name": "Marigold Rib",
+      "image": "assets/img/v2/sw-520.webp",
+      "fibre": "",
+      "weave": "Raised rib stripe",
+      "colour": "Marigold yellow",
+      "uses": "",
+      "text": "Swatch 520 · 54 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Rani Pink Rib",
+      "image": "assets/img/v2/sw-516.webp",
+      "fibre": "",
+      "weave": "Raised rib stripe",
+      "colour": "Rani pink",
+      "uses": "",
+      "text": "Swatch 516 · 54 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Sindoor Rib",
+      "image": "assets/img/v2/sw-517.webp",
+      "fibre": "",
+      "weave": "Raised rib stripe",
+      "colour": "Deep red",
+      "uses": "",
+      "text": "Swatch 517 · 54 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Wine Rib",
+      "image": "assets/img/v2/sw-519.webp",
+      "fibre": "",
+      "weave": "Raised rib stripe",
+      "colour": "Wine",
+      "uses": "",
+      "text": "Swatch 519 · 54 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Coffee Rib",
+      "image": "assets/img/v2/sw-518.webp",
+      "fibre": "",
+      "weave": "Raised rib stripe",
+      "colour": "Dark coffee",
+      "uses": "",
+      "text": "Swatch 518 · 54 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Scarlet Slub",
+      "image": "assets/img/v2/sw-531.webp",
+      "fibre": "",
+      "weave": "Plain weave with slub",
+      "colour": "Bright red",
+      "uses": "",
+      "text": "Swatch 531 · 50 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Fuchsia Slub",
+      "image": "assets/img/v2/sw-562.webp",
+      "fibre": "",
+      "weave": "Plain weave with slub",
+      "colour": "Fuchsia",
+      "uses": "",
+      "text": "Swatch 562 · 54 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Teal Slub",
+      "image": "assets/img/v2/sw-566.webp",
+      "fibre": "",
+      "weave": "Plain weave with slub",
+      "colour": "Teal",
+      "uses": "",
+      "text": "Swatch 566 · 54 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Olive Gold",
+      "image": "assets/img/v2/sw-564.webp",
+      "fibre": "",
+      "weave": "Two-tone slub",
+      "colour": "Olive with gold",
+      "uses": "",
+      "text": "Swatch 564 · 54 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Charcoal Melange",
+      "image": "assets/img/v2/sw-529.webp",
+      "fibre": "",
+      "weave": "Slub rib",
+      "colour": "Charcoal grey",
+      "uses": "",
+      "text": "Swatch 529 · 54 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Silver Grey",
+      "image": "assets/img/v2/sw-563.webp",
+      "fibre": "",
+      "weave": "Two-tone slub",
+      "colour": "Grey",
+      "uses": "",
+      "text": "Swatch 563 · 54 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Ink Black",
+      "image": "assets/img/v2/sw-571.webp",
+      "fibre": "",
+      "weave": "Plain weave",
+      "colour": "Black",
+      "uses": "",
+      "text": "Swatch 571 · 54 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Sand Natural",
+      "image": "assets/img/v2/sw-530.webp",
+      "fibre": "",
+      "weave": "Plain weave",
+      "colour": "Sand",
+      "uses": "",
+      "text": "Swatch 530 · 45 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Peach Beige",
+      "image": "assets/img/v2/sw-565.webp",
+      "fibre": "",
+      "weave": "Plain weave",
+      "colour": "Peach beige",
+      "uses": "",
+      "text": "Swatch 565 · 54 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Khaki",
+      "image": "assets/img/v2/sw-568.webp",
+      "fibre": "",
+      "weave": "Plain weave",
+      "colour": "Khaki",
+      "uses": "",
+      "text": "Swatch 568 · 54 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Wheat",
+      "image": "assets/img/v2/sw-570.webp",
+      "fibre": "",
+      "weave": "Plain weave",
+      "colour": "Wheat",
+      "uses": "",
+      "text": "Swatch 570 · 54 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Natural Beige",
+      "image": "assets/img/v2/sw-534.webp",
+      "fibre": "",
+      "weave": "Open plain weave",
+      "colour": "Beige",
+      "uses": "",
+      "text": "Swatch 534 · 45 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Pearl Ivory",
+      "image": "assets/img/v2/sw-528.webp",
+      "fibre": "",
+      "weave": "Plain weave",
+      "colour": "Ivory",
+      "uses": "",
+      "text": "Swatch 528 · 45 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Ivory Slub",
+      "image": "assets/img/v2/sw-532.webp",
+      "fibre": "",
+      "weave": "Plain weave with slub",
+      "colour": "Ivory",
+      "uses": "",
+      "text": "Swatch 532 · 54 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Open Ivory",
+      "image": "assets/img/v2/sw-533.webp",
+      "fibre": "",
+      "weave": "Open plain weave",
+      "colour": "Ivory",
+      "uses": "",
+      "text": "Swatch 533 · 45 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Soft Cream",
+      "image": "assets/img/v2/sw-561.webp",
+      "fibre": "",
+      "weave": "Plain weave",
+      "colour": "Cream",
+      "uses": "",
+      "text": "Swatch 561 · 54 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Ecru Slub",
+      "image": "assets/img/v2/sw-567.webp",
+      "fibre": "",
+      "weave": "Slub weft",
+      "colour": "Ecru",
+      "uses": "",
+      "text": "Swatch 567 · 54 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Ivory Herringbone",
+      "image": "assets/img/v2/sw-576.webp",
+      "fibre": "",
+      "weave": "Herringbone",
+      "colour": "Ivory and beige",
+      "uses": "",
+      "text": "Swatch 576 · 45 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Open Grey White",
+      "image": "assets/img/v2/sw-572.webp",
+      "fibre": "",
+      "weave": "Open plain weave",
+      "colour": "Grey white",
+      "uses": "",
+      "text": "Swatch 572 · 54 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Cool White",
+      "image": "assets/img/v2/sw-573.webp",
+      "fibre": "",
+      "weave": "Fine plain weave",
+      "colour": "White",
+      "uses": "",
+      "text": "Swatch 573 · 54 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Paper White",
+      "image": "assets/img/v2/sw-574.webp",
+      "fibre": "",
+      "weave": "Fine plain weave",
+      "colour": "White",
+      "uses": "",
+      "text": "Swatch 574 · 45 inch wide",
+      "product": ""
+    },
+    {
+      "name": "Sheer Band",
+      "image": "assets/img/v2/sw-s1.webp",
+      "fibre": "",
+      "weave": "Sheer weave with woven band",
+      "colour": "Ivory",
+      "uses": "",
+      "text": "",
+      "product": ""
+    },
+    {
+      "name": "Sheer Window Check",
+      "image": "assets/img/v2/sw-s2.webp",
+      "fibre": "",
+      "weave": "Sheer check",
+      "colour": "Ivory",
+      "uses": "",
+      "text": "",
+      "product": ""
+    },
+    {
+      "name": "Knotted Sheer",
+      "image": "assets/img/v2/sw-s3.webp",
+      "fibre": "",
+      "weave": "Sheer check with cotton knots",
+      "colour": "Ivory",
+      "uses": "",
+      "text": "",
+      "product": ""
+    },
+    {
+      "name": "Sheer Ladder Stripe",
+      "image": "assets/img/v2/sw-s4.webp",
+      "fibre": "",
+      "weave": "Sheer stripe",
+      "colour": "Ivory",
+      "uses": "",
+      "text": "",
+      "product": ""
+    },
+    {
+      "name": "Plain White Cut",
+      "image": "assets/img/v2/sw-s5.webp",
+      "fibre": "",
+      "weave": "Plain weave",
+      "colour": "White",
+      "uses": "",
+      "text": "",
+      "product": ""
+    },
+    {
+      "name": "Raw Silk Grain",
+      "image": "assets/img/v2/sw-s6.webp",
+      "fibre": "",
+      "weave": "Raw yarn weft",
+      "colour": "Natural tussar gold",
+      "uses": "",
+      "text": "",
+      "product": ""
+    },
+    {
+      "name": "Brown Raw Weave",
+      "image": "assets/img/v2/sw-brown.webp",
+      "fibre": "",
+      "weave": "Heavy raw yarn",
+      "colour": "Natural brown",
+      "uses": "",
+      "text": "",
+      "product": ""
+    },
+    {
+      "name": "Charcoal Handspun",
+      "image": "assets/img/v2/sw-k806.webp",
+      "fibre": "",
+      "weave": "Plain weave",
+      "colour": "Charcoal",
+      "uses": "",
+      "text": "Swatch K-806",
+      "product": ""
+    },
+    {
       "name": "Mulberry Silk Check",
       "image": "assets/img/texture/fabric-mulberry-check.webp",
       "fibre": "mulberry",
@@ -1166,96 +1663,6 @@
       "uses": "Stoles, jackets, shirting, sarees, cushions",
       "text": "Slim grey stripe on warm beige silk.",
       "product": "silk-pencil-stripe"
-    },
-    {
-      "name": "Mulberry Silk Stole",
-      "image": "assets/img/texture/scarf-mulberry-silk.webp",
-      "fibre": "mulberry",
-      "weave": "Plain weave",
-      "colour": "Natural ivory, dyeable to order",
-      "uses": "Scarves, shirting, dresses, linings",
-      "text": "Fine ivory silk with hand-knotted fringe.",
-      "product": "mulberry-silk-stole"
-    },
-    {
-      "name": "Eri Silk Dyed Stole",
-      "image": "assets/img/texture/scarf-eri-dyed.webp",
-      "fibre": "eri",
-      "weave": "Plain weave",
-      "colour": "Sea green with mustard, custom colours on request",
-      "uses": "Stoles, shawls, sarees, home furnishings",
-      "text": "Sea-green peace silk with golden twisted tassels.",
-      "product": "eri-dyed-stole"
-    },
-    {
-      "name": "Eri Stole",
-      "image": "assets/img/texture/scarf-eri.webp",
-      "fibre": "eri",
-      "weave": "Plain weave",
-      "colour": "Natural cream",
-      "uses": "Stoles, shawls, sarees, home furnishings",
-      "text": "Undyed Ahimsa silk, soft and warm.",
-      "product": "eri-stole"
-    },
-    {
-      "name": "Tussar Ghicha Stole",
-      "image": "assets/img/texture/scarf-tussar-ghicha.webp",
-      "fibre": "ghicha",
-      "weave": "Striped plain weave",
-      "colour": "Natural honey and off-white",
-      "uses": "Shirting, jackets, stoles, upholstery accents",
-      "text": "Honey and white bands with a raw grain.",
-      "product": "tussar-ghicha-stole"
-    },
-    {
-      "name": "Tussar Eri Stole",
-      "image": "assets/img/texture/scarf-tussar-eri.webp",
-      "fibre": "tussar",
-      "weave": "Plain weave with slubbed weft",
-      "colour": "Natural sand with dark flecks",
-      "uses": "Stoles, jackets, shirting, sarees, cushions",
-      "text": "Two wild silks in one cloth.",
-      "product": "tussar-eri-stole"
-    },
-    {
-      "name": "Linen Stole",
-      "image": "assets/img/texture/scarf-linen.webp",
-      "fibre": "linen",
-      "weave": "Open plain weave",
-      "colour": "White",
-      "uses": "Summer stoles, shirting, table linen, curtains",
-      "text": "Airy white linen for warm days.",
-      "product": "linen-stole"
-    },
-    {
-      "name": "Wrinkle Stole",
-      "image": "assets/img/texture/scarf-wrinkle.webp",
-      "fibre": "cotton",
-      "weave": "Crinkle weave",
-      "colour": "Pale grey-ivory",
-      "uses": "Scarves, towels, apparel, home textiles",
-      "text": "Crinkled texture, no ironing needed.",
-      "product": "wrinkle-stole"
-    },
-    {
-      "name": "Cotton Herringbone",
-      "image": "assets/img/texture/scarf-cotton-herringbone.webp",
-      "fibre": "cotton",
-      "weave": "Herringbone twill",
-      "colour": "White with sage band",
-      "uses": "Scarves, towels, apparel, home textiles",
-      "text": "Sage band, chevron weave, knotted fringe.",
-      "product": "cotton-herringbone"
-    },
-    {
-      "name": "Eri Temple-Border Stole",
-      "image": "assets/img/products/scarf-eri-temple-border.webp",
-      "fibre": "eri",
-      "weave": "Plain weave with woven border",
-      "colour": "Ivory and indigo",
-      "uses": "Stoles, shawls, sarees, home furnishings",
-      "text": "Ivory eri with an indigo temple border.",
-      "product": "eri-temple-border"
     }
   ]
 }
