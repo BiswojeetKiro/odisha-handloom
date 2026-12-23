@@ -43,12 +43,12 @@
   /* ---------- reusable pieces ---------- */
   const fibreOf = id => D.fibres.find(f => f.id === id);
   // silent loop: the file is only fetched once it is near the screen (see wireMedia)
-  const clipTag = (src, poster) => `<video data-src="${url(src)}" poster="${url(poster || src.replace(/\.mp4$/, ".webp"))}" muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true"></video>`;
+  const clipTag = (src, poster) => `<video data-src="${url(src)}" poster="${url(poster || src.replace(/\.mp4$/, ".webp"))}" muted loop playsinline preload="auto" disablepictureinpicture aria-hidden="true"></video>`;
   const productCard = p => `<a class="card rv" href="product.html?id=${encodeURIComponent(p.id)}">
-      <figure><img src="${url(p.image)}" alt="${esc(p.name)}" loading="lazy">${p.video ? clipTag(p.video, p.image) : p.detail ? `<img class="alt" src="${url(p.detail)}" alt="" loading="lazy">` : ""}</figure>
+      <figure><img src="${url(p.image)}" alt="${esc(p.name)}">${p.video ? clipTag(p.video, p.image) : p.detail ? `<img class="alt" src="${url(p.detail)}" alt="">` : ""}</figure>
       <h3>${esc(p.name)}</h3><p>${esc(p.short)}</p><span class="more">View more</span></a>`;
   const fibreTile = f => `<a class="fibre" data-peek="${esc(f.id)}" href="product.html?fibre=${encodeURIComponent(f.id)}">
-      ${f.swatch || f.image ? `<img class="swatch" src="${url(f.swatch || f.image)}" alt="" loading="lazy">` : '<span class="swatch woven"></span>'}
+      ${f.swatch || f.image ? `<img class="swatch" src="${url(f.swatch || f.image)}" alt="">` : '<span class="swatch woven"></span>'}
       <small>${esc(f.local)}</small><h3>${esc(f.name)}</h3><p>${esc(f.tagline)}</p><span class="more">Read more</span></a>`;
 
   function enquiryForm(subject) {
@@ -80,7 +80,7 @@
   const R = {
     films: s => `<section class="band films-band"><div class="wrap">${head(s)}<div class="films">${(s.items || []).map(f => `<figure class="film rv">${f.video ? clipTag(f.video) : ""}<figcaption><b>${esc(f.title)}</b><span>${esc(f.text)}</span></figcaption></figure>`).join("")}</div></div></section>`,
     hero: s => s.video ? `<section class="hero-film">
-        <video data-src="${url(s.video)}" data-tall="${url(s.videoTall || s.video)}" poster="${url(s.image)}" muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true"></video>
+        <video data-src="${url(s.video)}" data-tall="${url(s.videoTall || s.video)}" poster="${url(s.image)}" muted loop playsinline preload="auto" disablepictureinpicture aria-hidden="true"></video>
         <div class="wrap"><div>${eyebrow(s.eyebrow)}<h1>${esc(s.title)}</h1><p class="lead">${esc(s.text)}</p>
           <div class="btns">${s.primaryLabel ? `<a class="btn" href="${url(s.primaryLink)}">${esc(s.primaryLabel)}</a>` : ""}${s.secondaryLabel ? `<a class="btn ghost" href="${url(s.secondaryLink)}">${esc(s.secondaryLabel)}</a>` : ""}</div></div></div>
       </section><div class="temple" aria-hidden="true"></div>` : `<section class="hero">${wheel()}<div class="wrap">
@@ -90,13 +90,13 @@
       </div>${threads()}</section><div class="temple" aria-hidden="true"></div>`,
     marquee: s => { const w = (s.words || []).map(x => `<span>${esc(x)}</span>`).join(""); return `<div class="marquee" aria-hidden="true"><div>${w}${w}${w}${w}</div></div>`; },
     statement: s => `<section class="band statement"><div class="wrap">${wheel()}<div class="rv">${eyebrow(s.eyebrow)}<h2>${esc(s.title)}</h2><p class="lead">${esc(s.text)}</p></div></div></section>`,
-    cards: s => `<section class="band"><div class="wrap">${head(s)}<div class="lines">${(s.cards || []).map(c => `<a class="line-card rv" href="${url(c.link)}"><img src="${url(c.image)}" alt="" loading="lazy"><div><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p><span class="more">${esc(c.linkLabel || "View more")}</span></div></a>`).join("")}</div></div></section>`,
+    cards: s => `<section class="band"><div class="wrap">${head(s)}<div class="lines">${(s.cards || []).map(c => `<a class="line-card rv" href="${url(c.link)}"><img src="${url(c.image)}" alt=""><div><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p><span class="more">${esc(c.linkLabel || "View more")}</span></div></a>`).join("")}</div></div></section>`,
     fibres: s => `<section class="band dark" id="fibres"><div class="wrap">${head(s)}<div class="fibres rv">${D.fibres.map(fibreTile).join("")}</div></div></section>`,
     products: s => {
       const all = D.products.filter(p => !s.category || p.category === s.category);
       return `<section class="band"><div class="wrap">${head(s)}<div class="grid">${all.slice(0, +s.limit || 8).map(productCard).join("")}</div>${s.linkLabel ? `<p class="center"><a class="btn ghost" href="${url(s.link)}">${esc(s.linkLabel)}</a></p>` : ""}</div></section>`;
     },
-    process: s => `<section class="band"><div class="wrap">${head(s)}<ol class="steps">${(s.steps || []).map(t => `<li class="step rv"><figure><img src="${url(t.image)}" alt="${esc(t.caption || t.title)}" loading="lazy">${t.caption ? `<figcaption>${esc(t.caption)}</figcaption>` : ""}</figure><div><h3>${esc(t.title)}</h3><p>${esc(t.text)}</p></div></li>`).join("")}</ol></div></section>`,
+    process: s => `<section class="band"><div class="wrap">${head(s)}<ol class="steps">${(s.steps || []).map(t => `<li class="step rv"><figure><img src="${url(t.image)}" alt="${esc(t.caption || t.title)}">${t.caption ? `<figcaption>${esc(t.caption)}</figcaption>` : ""}</figure><div><h3>${esc(t.title)}</h3><p>${esc(t.text)}</p></div></li>`).join("")}</ol></div></section>`,
     studio: s => `<section class="band dark studio-band" id="rooms"><div class="wrap">${head(s)}<div class="studio rv">
         <div class="studio-bar"><div class="rooms" role="group" aria-label="Choose a room"></div></div>
         <div class="stage"><img alt="" decoding="async"><span class="stage-load" aria-hidden="true"></span>
@@ -106,7 +106,7 @@
         <div class="rail-head"><h4>Choose a weave</h4><div><button type="button" data-scroll="-1" aria-label="Scroll weaves left">&#8249;</button><button type="button" data-scroll="1" aria-label="Scroll weaves right">&#8250;</button></div></div>
         <div class="rail" role="group" aria-label="Choose a weave"></div>
       </div></div></section>`,
-    split: s => `<section class="band"><div class="wrap split"><figure class="rv"><img src="${url(s.image)}" alt="${esc(s.caption || "")}" loading="lazy">${s.caption ? `<figcaption>${esc(s.caption)}</figcaption>` : ""}</figure>
+    split: s => `<section class="band"><div class="wrap split"><figure class="rv"><img src="${url(s.image)}" alt="${esc(s.caption || "")}">${s.caption ? `<figcaption>${esc(s.caption)}</figcaption>` : ""}</figure>
         <div class="rv">${eyebrow(s.eyebrow)}<h2>${esc(s.title)}</h2><p class="lead">${esc(s.text)}</p><ul class="ticks">${(s.bullets || []).map(b => `<li>${esc(b)}</li>`).join("")}</ul>${s.linkLabel ? `<a class="more" href="${url(s.link)}">${esc(s.linkLabel)}</a>` : ""}</div></div></section>`,
     heritage: s => `<div class="temple" aria-hidden="true"></div><section class="band heritage"><div class="wrap split"><div class="rv">${eyebrow(s.eyebrow)}<h2>${esc(s.title)}</h2><p class="lead">${esc(s.text)}</p>
         <div class="legend">${(s.colours || []).map(c => `<span><i style="background:${esc(c.hex)}"></i>${esc(c.name)}: ${esc(c.meaning)}</span>`).join("")}</div></div>
@@ -118,7 +118,7 @@
           <input class="book-jump" type="range" min="1" value="1" aria-label="Jump to a page">
         </div></div></section><div class="temple flip" aria-hidden="true"></div>`,
     features: s => `<section class="band"><div class="wrap">${head(s)}<div class="features">${(s.items || []).map((f, i) => `<div class="feature rv"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">${icons[i % icons.length]}</svg><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p></div>`).join("")}</div></div></section>`,
-    gallery: s => `<section class="band tint"><div class="wrap">${head(s)}<div class="gallery">${(s.images || []).map(g => `<figure class="rv"><button type="button" data-zoom="${url(g.image)}" aria-label="Enlarge ${esc(g.caption)}"><img src="${url(g.image)}" alt="${esc(g.caption)}" loading="lazy"></button><figcaption>${esc(g.caption)}</figcaption></figure>`).join("")}</div></div></section>`,
+    gallery: s => `<section class="band tint"><div class="wrap">${head(s)}<div class="gallery">${(s.images || []).map(g => `<figure class="rv"><button type="button" data-zoom="${url(g.image)}" aria-label="Enlarge ${esc(g.caption)}"><img src="${url(g.image)}" alt="${esc(g.caption)}"></button><figcaption>${esc(g.caption)}</figcaption></figure>`).join("")}</div></div></section>`,
     enquiry: s => `<section class="band" id="enquiry"><div class="wrap enquiry"><div class="rv">${eyebrow(s.eyebrow)}<h2>${esc(s.title)}</h2><p class="lead">${esc(s.text)}</p>${contactLines()}</div><div class="rv">${enquiryForm()}</div></div></section>`,
     pagehead: s => `<section class="pagehead"><div>${eyebrow(s.eyebrow)}<h1>${esc(s.title)}</h1><p>${esc(s.text)}</p></div><figure><img src="${url(s.image)}" alt=""></figure></section><div class="temple" aria-hidden="true"></div>`,
     lifecycle: s => {
@@ -127,7 +127,7 @@
       return `<section class="band tint"><div class="wrap">${head(s)}<div class="cycle rv"><svg viewBox="0 0 500 500" role="img" aria-label="${esc(st.join(", then "))}"><circle class="orbit" cx="250" cy="250" r="180"/><g transform="translate(150 150) scale(.5)"><image href="assets/img/konark-chakra.webp" width="400" height="400"/></g>${nodes}</svg></div></div></section>`;
     },
     text: s => `<section class="band statement"><div class="wrap rv">${eyebrow(s.eyebrow)}<h2>${esc(s.title)}</h2><p class="lead">${esc(s.text)}</p></div></section>`,
-    banner: s => `<section class="pagehead"><div>${eyebrow(s.eyebrow)}<h2>${esc(s.title)}</h2><p>${esc(s.text)}</p>${s.linkLabel ? `<a class="btn ghost" style="color:inherit;border-color:currentColor" href="${url(s.link)}">${esc(s.linkLabel)}</a>` : ""}</div><figure><img src="${url(s.image)}" alt="" loading="lazy"></figure></section>`
+    banner: s => `<section class="pagehead"><div>${eyebrow(s.eyebrow)}<h2>${esc(s.title)}</h2><p>${esc(s.text)}</p>${s.linkLabel ? `<a class="btn ghost" style="color:inherit;border-color:currentColor" href="${url(s.link)}">${esc(s.linkLabel)}</a>` : ""}</div><figure><img src="${url(s.image)}" alt=""></figure></section>`
   };
 
   // cocoon on its stalk, a striped weave, and the temple border: drawn in the colours listed beside it
@@ -155,7 +155,7 @@
       let room = 0, look = 0, wanted = "";
       const stage = $(".stage", box), img = $("img", stage), rail = $(".rail", box), tabs = $(".rooms", box);
       tabs.innerHTML = rooms.map((r, i) => `<button type="button" data-room="${i}">${esc(r.name)}</button>`).join("");
-      rail.innerHTML = looks.map((l, i) => `<button type="button" data-look="${i}"><img src="${url(l.swatch)}" alt="" loading="lazy"><span>${esc(l.name)}</span></button>`).join("");
+      rail.innerHTML = looks.map((l, i) => `<button type="button" data-look="${i}"><img src="${url(l.swatch)}" alt=""><span>${esc(l.name)}</span></button>`).join("");
       const source = (l, r) => (l.views || {})[r.key] || "";
       const setSrc = (el, src) => {
         // the half-width copy only exists for the built-in renders, not for photos uploaded in the editor
@@ -343,7 +343,7 @@
           <h3>What makes it special</h3><ul class="ticks">${(f.traits || []).map(t => `<li>${esc(t)}</li>`).join("")}</ul>
           <h3>How it is made</h3><ol class="peek-steps">${(f.steps || []).map(t => `<li><h4>${esc(t.title)}</h4><p>${esc(t.text)}</p></li>`).join("")}</ol>
           <p><strong>Best for:</strong> ${esc(f.uses)}</p>
-          ${made.length ? `<h3>In our collection</h3><div class="peek-row">${made.map(p => `<a href="product.html?id=${encodeURIComponent(p.id)}"><img src="${url(p.image)}" alt="" loading="lazy"><span>${esc(p.name)}</span></a>`).join("")}</div>` : ""}
+          ${made.length ? `<h3>In our collection</h3><div class="peek-row">${made.map(p => `<a href="product.html?id=${encodeURIComponent(p.id)}"><img src="${url(p.image)}" alt=""><span>${esc(p.name)}</span></a>`).join("")}</div>` : ""}
         </div>
       </div>
       <div class="peek-foot"><a class="btn" href="${full}">Open full page</a><button type="button" class="btn ghost" data-close>Close</button></div>
@@ -366,7 +366,7 @@
     });
   }
 
-  // the fabric book: each page is a cut piece; turning bends the leaf in narrow strips so it moves like cloth
+  // the fabric book: each page is a cut piece; a swipe slides the page straight across
   function wireBook() {
     const root = $(".swatchbook");
     if (!root) return;
@@ -386,57 +386,57 @@
       [1, 2, -1].forEach(n => { new Image().src = url(list[(at + n + list.length) % list.length].image); });
     };
     jump.addEventListener("input", () => { if (busy) return; at = jump.value - 1; base.innerHTML = leaf(list[at]); details(); });
-    function turn(step) {
-      if (busy || list.length < 2) return;
-      const next = (at + step + list.length) % list.length;
-      if (matchMedia("(prefers-reduced-motion: reduce)").matches) { at = next; base.innerHTML = leaf(list[at]); details(); return; }
+    // one flat page slides over the other and follows the finger; nothing lifts, bends or changes shade
+    const sheet = document.createElement("div"), win = document.createElement("div");
+    sheet.className = "page turning"; win.className = "page-window"; win.hidden = true;
+    win.append(sheet); book.append(win);
+    let step = 0, x = 0;
+    const next = () => (at + step + list.length) % list.length;
+    const lift = dir => {                       // dir 1: this page leaves to the left; -1: the previous one comes back
+      step = dir;
+      sheet.innerHTML = leaf(list[dir > 0 ? at : next()]);
+      if (dir > 0) base.innerHTML = leaf(list[next()]);
+      win.hidden = false;
+    };
+    const place = p => { x = p; sheet.style.transform = `translate3d(${(step > 0 ? -p : p - 1) * 101}%,0,0)`; };
+    const settle = done => {
       busy = true;
-      const forward = step > 0, moving = leaf(list[forward ? at : next]);
-      const N = 14, W = base.offsetWidth, w = W / N, flip = document.createElement("div");
-      flip.className = "flip-leaf";
-      let parent = flip;
-      const strips = [...Array(N)].map((_, i) => {
-        const strip = document.createElement("div");
-        strip.className = "strip";
-        strip.style.cssText = `width:${w}px;left:${i ? w : 0}px`;
-        strip.innerHTML = `<div class="face"><div class="page" style="width:${W}px;left:${-i * w}px">${moving}</div></div><div class="face back"></div>`;
-        parent.append(strip); parent = strip;
-        return strip;
-      });
-      const pose = e => {
-        let before = 0;
-        strips.forEach((strip, i) => {
-          const u = i / (N - 1);
-          // the outer edge lags behind the binding, with a small ripple running across the leaf
-          const lead = Math.min(1, Math.max(0, e * 1.45 - .45 * u));
-          const angle = -178 * lead + Math.sin(Math.PI * e) * Math.sin(u * 7 - e * 9) * 7 * u;
-          strip.style.transform = `rotateY(${angle - before}deg)`;
-          const shade = a => (Math.abs(Math.sin(a * Math.PI / 180)) * .5).toFixed(3);
-          strip.style.setProperty("--from", shade(i ? before : angle));
-          strip.style.setProperty("--to", shade(angle));
-          before = angle;
-        });
-        flip.style.opacity = e > .8 ? String(Math.max(0, (1 - e) / .2)) : "1";
-      };
-      if (forward) base.innerHTML = leaf(list[next]);
-      pose(forward ? 0 : 1);
-      book.append(flip);
-      at = next; details();
+      const from = x, to = done ? 1 : 0, ms = matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 120 + 260 * Math.abs(to - from);
       let start;
       const frame = t => {
         start ??= t;
-        const k = Math.min(1, (t - start) / 1100), ease = k < .5 ? 2 * k * k : 1 - (-2 * k + 2) ** 2 / 2;
-        pose(forward ? ease : 1 - ease);
+        const k = ms ? Math.min(1, (t - start) / ms) : 1;
+        place(from + (to - from) * (1 - (1 - k) ** 3));
         if (k < 1) return requestAnimationFrame(frame);
-        base.innerHTML = leaf(list[at]); flip.remove(); busy = false;
+        if (done) { at = next(); details(); }
+        base.innerHTML = leaf(list[at]); win.hidden = true; busy = false; step = 0;
       };
       requestAnimationFrame(frame);
-    }
-    root.addEventListener("click", e => { const b = e.target.closest("[data-turn]"); if (b) turn(+b.dataset.turn); else if (e.target.closest(".book") && !e.target.closest("a")) turn(1); });
+    };
+    const turn = dir => { if (busy || step || list.length < 2) return; lift(dir); place(0); settle(true); };
+
+    let drag = null, moved = false;
+    book.addEventListener("pointerdown", e => { moved = false; if (!busy && e.button === 0 && list.length > 1) drag = { x: e.clientX, y: e.clientY, t: e.timeStamp }; });
+    book.addEventListener("pointermove", e => {
+      if (!drag) return;
+      const dx = e.clientX - drag.x;
+      if (!step) {
+        if (Math.abs(dx) < 6 || Math.abs(dx) < Math.abs(e.clientY - drag.y)) return;
+        moved = true; book.setPointerCapture(e.pointerId); lift(dx < 0 ? 1 : -1);
+      }
+      place(Math.min(1, Math.max(0, -step * dx / book.offsetWidth)));
+    });
+    const release = e => {
+      if (!drag) return;
+      const quick = e.timeStamp - drag.t < 300 && x > .04;
+      drag = null;
+      if (step) settle(e.type !== "pointercancel" && (x > .3 || quick));
+    };
+    book.addEventListener("pointerup", release);
+    book.addEventListener("pointercancel", release);
+    book.addEventListener("dragstart", e => e.preventDefault());
+    root.addEventListener("click", e => { const b = e.target.closest("[data-turn]"); if (b) turn(+b.dataset.turn); else if (!moved && e.target.closest(".book") && !e.target.closest("a")) turn(1); });
     root.addEventListener("keydown", e => { if (e.target.type === "range") return; if (e.key === "ArrowRight") turn(1); else if (e.key === "ArrowLeft") turn(-1); });
-    let x0 = null;
-    book.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, { passive: true });
-    book.addEventListener("touchend", e => { const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) { e.preventDefault(); turn(dx < 0 ? 1 : -1); } x0 = null; });
     base.innerHTML = leaf(list[0]); details();
   }
 
@@ -444,14 +444,13 @@
     // respect "reduce motion" and data saver: the posters stay as still pictures
     if (matchMedia("(prefers-reduced-motion: reduce)").matches || navigator.connection?.saveData) return;
     const tall = matchMedia("(max-width: 700px)").matches;
+    // every clip is fetched as the page opens, so none has to load mid-scroll; only the ones on screen play
+    const videos = $$("video[data-src]");
+    videos.forEach(v => { v.muted = true; v.src = (tall && v.dataset.tall) || v.dataset.src; });
     const io = new IntersectionObserver(es => es.forEach(e => {
-      const v = e.target;
-      if (!e.isIntersecting) return v.pause();
-      if (!v.getAttribute("src")) v.src = (tall && v.dataset.tall) || v.dataset.src;
-      v.muted = true;
-      v.play().catch(() => {});
-    }), { threshold: .2 });
-    $$("video[data-src]").forEach(v => io.observe(v));
+      if (e.isIntersecting) e.target.play().catch(() => {}); else e.target.pause();
+    }), { rootMargin: "25% 0px" });
+    videos.forEach(v => io.observe(v));
   }
 
   function wire() {
@@ -492,8 +491,7 @@
       main.addEventListener("mousemove", e => { const r = main.getBoundingClientRect(); img.style.transformOrigin = `${(e.clientX - r.left) / r.width * 100}% ${(e.clientY - r.top) / r.height * 100}%`; img.style.transform = "scale(2)"; });
       main.addEventListener("mouseleave", () => { img.style.transform = ""; });
     }
-    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px", threshold: .05 });
-    $$(".rv").forEach(el => io.observe(el));
+    $$(".rv").forEach(el => el.classList.add("in"));
   }
 
   load().then(data => {
@@ -504,6 +502,13 @@
     const title = D.pages[page]?.title;
     if (title && D.pages[page].sections !== undefined) document.title = title;
     wire();
+    const later = [...(D.swatches || []).map(x => x.image), ...(D.studio?.looks || []).flatMap(l => Object.values(l.views || {}))].filter(Boolean);
+    const warm = () => later.forEach(src => {
+      const i = new Image();
+      if (src.startsWith("assets/img/rooms/")) { i.sizes = "(max-width: 1180px) 100vw, 1180px"; i.srcset = `${url(src.replace(/\.(jpg|webp)$/, "-s.$1"))} 800w, ${url(src)} 1440w`; }
+      i.src = url(src);
+    });
+    if (document.readyState === "complete") warm(); else addEventListener("load", warm, { once: true });
     if (previewing) document.body.insertAdjacentHTML("beforeend", '<a class="preview-flag" href="index.html?preview=0">Previewing unpublished draft · Exit</a>');
     if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
   }).catch(err => {

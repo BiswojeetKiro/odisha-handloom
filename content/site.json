@@ -19,14 +19,14 @@
           "eyebrow": "Odisha to the world",
           "title": "Cloth with a memory of the forest",
           "text": "Tussar gathered from sal and arjun groves. Eri spun without hurting the moth. Scarves and fabrics woven by hand in Odisha.",
-          "image": "assets/video/hero.webp",
+          "image": "assets/video/hero-hd.webp",
           "inset": "",
           "primaryLabel": "Explore the collection",
           "primaryLink": "scarves.html",
           "secondaryLabel": "Request samples",
           "secondaryLink": "contact.html",
-          "video": "assets/video/hero.mp4",
-          "videoTall": "assets/video/hero-tall.mp4"
+          "video": "assets/video/hero-hd.mp4",
+          "videoTall": "assets/video/hero-tall-hd.mp4"
         },
         {
           "type": "marquee",
@@ -129,7 +129,7 @@
           "visible": true,
           "eyebrow": "Premium value addition",
           "title": "One fabric, many lives",
-          "text": "Choose a weave and walk it through six rooms: sofa, bed, window, dining table, lamplight and veranda. Each view is a 3D visualisation using textures made from photographs of our own weaves."
+          "text": ""
         },
         {
           "type": "process",
@@ -1276,7 +1276,7 @@
     },
     {
       "name": "Marigold Rib",
-      "image": "assets/img/v2/sw-520.webp",
+      "image": "assets/img/v2/swc-520.webp",
       "fibre": "",
       "weave": "Raised rib stripe",
       "colour": "Marigold yellow",
@@ -1286,7 +1286,7 @@
     },
     {
       "name": "Rani Pink Rib",
-      "image": "assets/img/v2/sw-516.webp",
+      "image": "assets/img/v2/swc-516.webp",
       "fibre": "",
       "weave": "Raised rib stripe",
       "colour": "Rani pink",
@@ -1296,7 +1296,7 @@
     },
     {
       "name": "Sindoor Rib",
-      "image": "assets/img/v2/sw-517.webp",
+      "image": "assets/img/v2/swc-517.webp",
       "fibre": "",
       "weave": "Raised rib stripe",
       "colour": "Deep red",
@@ -1306,7 +1306,7 @@
     },
     {
       "name": "Wine Rib",
-      "image": "assets/img/v2/sw-519.webp",
+      "image": "assets/img/v2/swc-519.webp",
       "fibre": "",
       "weave": "Raised rib stripe",
       "colour": "Wine",
@@ -1316,7 +1316,7 @@
     },
     {
       "name": "Coffee Rib",
-      "image": "assets/img/v2/sw-518.webp",
+      "image": "assets/img/v2/swc-518.webp",
       "fibre": "",
       "weave": "Raised rib stripe",
       "colour": "Dark coffee",
@@ -1326,7 +1326,7 @@
     },
     {
       "name": "Scarlet Slub",
-      "image": "assets/img/v2/sw-531.webp",
+      "image": "assets/img/v2/swc-531.webp",
       "fibre": "",
       "weave": "Plain weave with slub",
       "colour": "Bright red",
@@ -1336,7 +1336,7 @@
     },
     {
       "name": "Fuchsia Slub",
-      "image": "assets/img/v2/sw-562.webp",
+      "image": "assets/img/v2/swc-562.webp",
       "fibre": "",
       "weave": "Plain weave with slub",
       "colour": "Fuchsia",
@@ -1346,7 +1346,7 @@
     },
     {
       "name": "Teal Slub",
-      "image": "assets/img/v2/sw-566.webp",
+      "image": "assets/img/v2/swc-566.webp",
       "fibre": "",
       "weave": "Plain weave with slub",
       "colour": "Teal",
@@ -1356,7 +1356,7 @@
     },
     {
       "name": "Olive Gold",
-      "image": "assets/img/v2/sw-564.webp",
+      "image": "assets/img/v2/swc-564.webp",
       "fibre": "",
       "weave": "Two-tone slub",
       "colour": "Olive with gold",
@@ -1366,7 +1366,7 @@
     },
     {
       "name": "Charcoal Melange",
-      "image": "assets/img/v2/sw-529.webp",
+      "image": "assets/img/v2/swc-529.webp",
       "fibre": "",
       "weave": "Slub rib",
       "colour": "Charcoal grey",
@@ -1376,7 +1376,7 @@
     },
     {
       "name": "Silver Grey",
-      "image": "assets/img/v2/sw-563.webp",
+      "image": "assets/img/v2/swc-563.webp",
       "fibre": "",
       "weave": "Two-tone slub",
       "colour": "Grey",
@@ -1386,7 +1386,7 @@
     },
     {
       "name": "Ink Black",
-      "image": "assets/img/v2/sw-571.webp",
+      "image": "assets/img/v2/swc-571.webp",
       "fibre": "",
       "weave": "Plain weave",
       "colour": "Black",
@@ -1396,7 +1396,7 @@
     },
     {
       "name": "Sand Natural",
-      "image": "assets/img/v2/sw-530.webp",
+      "image": "assets/img/v2/swc-530.webp",
       "fibre": "",
       "weave": "Plain weave",
       "colour": "Sand",
@@ -1406,7 +1406,7 @@
     },
     {
       "name": "Peach Beige",
-      "image": "assets/img/v2/sw-565.webp",
+      "image": "assets/img/v2/swc-565.webp",
       "fibre": "",
       "weave": "Plain weave",
       "colour": "Peach beige",
@@ -1416,7 +1416,7 @@
     },
     {
       "name": "Khaki",
-      "image": "assets/img/v2/sw-568.webp",
+      "image": "assets/img/v2/swc-568.webp",
       "fibre": "",
       "weave": "Plain weave",
       "colour": "Khaki",
@@ -1425,8 +1425,18 @@
       "product": ""
     },
     {
+      "name": "Oat Beige",
+      "image": "assets/img/v2/swc-569.webp",
+      "fibre": "",
+      "weave": "Plain weave",
+      "colour": "Oat beige",
+      "uses": "",
+      "text": "Swatch 569 · 54 inch wide",
+      "product": ""
+    },
+    {
       "name": "Wheat",
-      "image": "assets/img/v2/sw-570.webp",
+      "image": "assets/img/v2/swc-570.webp",
       "fibre": "",
       "weave": "Plain weave",
       "colour": "Wheat",
@@ -1436,7 +1446,7 @@
     },
     {
       "name": "Natural Beige",
-      "image": "assets/img/v2/sw-534.webp",
+      "image": "assets/img/v2/swc-534.webp",
       "fibre": "",
       "weave": "Open plain weave",
       "colour": "Beige",
@@ -1446,7 +1456,7 @@
     },
     {
       "name": "Pearl Ivory",
-      "image": "assets/img/v2/sw-528.webp",
+      "image": "assets/img/v2/swc-528.webp",
       "fibre": "",
       "weave": "Plain weave",
       "colour": "Ivory",
@@ -1456,7 +1466,7 @@
     },
     {
       "name": "Ivory Slub",
-      "image": "assets/img/v2/sw-532.webp",
+      "image": "assets/img/v2/swc-532.webp",
       "fibre": "",
       "weave": "Plain weave with slub",
       "colour": "Ivory",
@@ -1466,7 +1476,7 @@
     },
     {
       "name": "Open Ivory",
-      "image": "assets/img/v2/sw-533.webp",
+      "image": "assets/img/v2/swc-533.webp",
       "fibre": "",
       "weave": "Open plain weave",
       "colour": "Ivory",
@@ -1476,7 +1486,7 @@
     },
     {
       "name": "Soft Cream",
-      "image": "assets/img/v2/sw-561.webp",
+      "image": "assets/img/v2/swc-561.webp",
       "fibre": "",
       "weave": "Plain weave",
       "colour": "Cream",
@@ -1486,7 +1496,7 @@
     },
     {
       "name": "Ecru Slub",
-      "image": "assets/img/v2/sw-567.webp",
+      "image": "assets/img/v2/swc-567.webp",
       "fibre": "",
       "weave": "Slub weft",
       "colour": "Ecru",
@@ -1496,7 +1506,7 @@
     },
     {
       "name": "Ivory Herringbone",
-      "image": "assets/img/v2/sw-576.webp",
+      "image": "assets/img/v2/swc-576.webp",
       "fibre": "",
       "weave": "Herringbone",
       "colour": "Ivory and beige",
@@ -1506,7 +1516,7 @@
     },
     {
       "name": "Open Grey White",
-      "image": "assets/img/v2/sw-572.webp",
+      "image": "assets/img/v2/swc-572.webp",
       "fibre": "",
       "weave": "Open plain weave",
       "colour": "Grey white",
@@ -1516,7 +1526,7 @@
     },
     {
       "name": "Cool White",
-      "image": "assets/img/v2/sw-573.webp",
+      "image": "assets/img/v2/swc-573.webp",
       "fibre": "",
       "weave": "Fine plain weave",
       "colour": "White",
@@ -1526,7 +1536,7 @@
     },
     {
       "name": "Paper White",
-      "image": "assets/img/v2/sw-574.webp",
+      "image": "assets/img/v2/swc-574.webp",
       "fibre": "",
       "weave": "Fine plain weave",
       "colour": "White",
@@ -1536,7 +1546,7 @@
     },
     {
       "name": "Sheer Band",
-      "image": "assets/img/v2/sw-s1.webp",
+      "image": "assets/img/v2/swc-s1.webp",
       "fibre": "",
       "weave": "Sheer weave with woven band",
       "colour": "Ivory",
@@ -1546,7 +1556,7 @@
     },
     {
       "name": "Sheer Window Check",
-      "image": "assets/img/v2/sw-s2.webp",
+      "image": "assets/img/v2/swc-s2.webp",
       "fibre": "",
       "weave": "Sheer check",
       "colour": "Ivory",
@@ -1556,7 +1566,7 @@
     },
     {
       "name": "Knotted Sheer",
-      "image": "assets/img/v2/sw-s3.webp",
+      "image": "assets/img/v2/swc-s3.webp",
       "fibre": "",
       "weave": "Sheer check with cotton knots",
       "colour": "Ivory",
@@ -1566,7 +1576,7 @@
     },
     {
       "name": "Sheer Ladder Stripe",
-      "image": "assets/img/v2/sw-s4.webp",
+      "image": "assets/img/v2/swc-s4.webp",
       "fibre": "",
       "weave": "Sheer stripe",
       "colour": "Ivory",
@@ -1576,7 +1586,7 @@
     },
     {
       "name": "Plain White Cut",
-      "image": "assets/img/v2/sw-s5.webp",
+      "image": "assets/img/v2/swc-s5.webp",
       "fibre": "",
       "weave": "Plain weave",
       "colour": "White",
@@ -1586,10 +1596,20 @@
     },
     {
       "name": "Raw Silk Grain",
-      "image": "assets/img/v2/sw-s6.webp",
+      "image": "assets/img/v2/swc-s6.webp",
       "fibre": "",
       "weave": "Raw yarn weft",
       "colour": "Natural tussar gold",
+      "uses": "",
+      "text": "",
+      "product": ""
+    },
+    {
+      "name": "Plain White Weave",
+      "image": "assets/img/v2/swc-s7.webp",
+      "fibre": "",
+      "weave": "Plain weave",
+      "colour": "White",
       "uses": "",
       "text": "",
       "product": ""
@@ -1613,56 +1633,6 @@
       "uses": "",
       "text": "Swatch K-806",
       "product": ""
-    },
-    {
-      "name": "Mulberry Silk Check",
-      "image": "assets/img/texture/fabric-mulberry-check.webp",
-      "fibre": "mulberry",
-      "weave": "Yarn-dyed check",
-      "colour": "Ivory with indigo lines",
-      "uses": "Scarves, shirting, dresses, linings",
-      "text": "Indigo windowpane on lustrous ivory.",
-      "product": "mulberry-check"
-    },
-    {
-      "name": "Cotton Ghicha Stripe",
-      "image": "assets/img/texture/fabric-ghicha-stripe.webp",
-      "fibre": "ghicha",
-      "weave": "Striped, cotton and ghicha",
-      "colour": "Grey-beige with black",
-      "uses": "Shirting, jackets, stoles, upholstery accents",
-      "text": "Raw silk grain with bold black lines.",
-      "product": "cotton-ghicha-stripe"
-    },
-    {
-      "name": "Mulberry Peduncle Pinstripe",
-      "image": "assets/img/texture/fabric-peduncle-pinstripe.webp",
-      "fibre": "peduncle",
-      "weave": "Pinstripe",
-      "colour": "Natural taupe and white",
-      "uses": "Jackets, kurtas, shirting, throws",
-      "text": "Taupe peduncle ground with fine white lines.",
-      "product": "peduncle-pinstripe"
-    },
-    {
-      "name": "Mulberry Tussar Broad Stripe",
-      "image": "assets/img/texture/fabric-tussar-band.webp",
-      "fibre": "tussar",
-      "weave": "Broad stripe",
-      "colour": "Pearl and natural tussar",
-      "uses": "Stoles, jackets, shirting, sarees, cushions",
-      "text": "Wide natural bands with a satin glow.",
-      "product": "mulberry-tussar-band"
-    },
-    {
-      "name": "Silk Pencil Stripe",
-      "image": "assets/img/texture/fabric-tussar-fine-stripe.webp",
-      "fibre": "tussar",
-      "weave": "Pencil stripe",
-      "colour": "Warm beige with grey",
-      "uses": "Stoles, jackets, shirting, sarees, cushions",
-      "text": "Slim grey stripe on warm beige silk.",
-      "product": "silk-pencil-stripe"
     }
   ]
 }

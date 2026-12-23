@@ -32,7 +32,7 @@ body {
 /* paper grain */
 body::after {
   content: "";
-  position: fixed; inset: 0; pointer-events: none; z-index: 100; opacity: .35; mix-blend-mode: multiply;
+  position: fixed; inset: 0; pointer-events: none; z-index: 100; opacity: .25;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .38 0 0 0 0 .28 0 0 0 .16 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 img { max-width: 100%; display: block; }
@@ -64,7 +64,7 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .more:hover, a:hover .more { background-size: 100% 1px; }
 
 /* header */
-.top { position: sticky; top: 0; z-index: 50; background: rgba(247, 242, 232, .93); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.top { position: sticky; top: 0; z-index: 50; background: rgb(247, 242, 232); border-bottom: 1px solid var(--line); }
 .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 72px; gap: 20px; }
 .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; font-family: var(--display); font-size: 1.55rem; font-weight: 600; white-space: nowrap; }
 .logo svg { width: 34px; height: 34px; flex: none; }
@@ -297,7 +297,7 @@ form.enq { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; background:
 .preview-flag { position: fixed; z-index: 120; bottom: 14px; left: 14px; background: var(--madder); color: #fff; padding: 8px 14px; font-size: .8rem; text-decoration: none; }
 
 /* reveal on scroll */
-.js .rv { opacity: 0; transform: translateY(28px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
+
 .js .rv.in { opacity: 1; transform: none; }
 
 @media (max-width: 1040px) {
@@ -460,7 +460,9 @@ html.locked { overflow: hidden; }
 .band.tint { z-index: 1; }
 .band.tint::before { top: -21px; }
 .band.tint::after, .marquee::after { bottom: -21px; transform: scaleY(-1); }
-.marquee { position: relative; overflow-x: clip; overflow-y: visible; z-index: 1; }
+.marquee { position: relative; overflow-x: clip; overflow-y: visible; z-index: 1; border: 0; }
+.marquee::after { top: 100%; bottom: auto; }
+.temple:has(+ .marquee) { display: none; }
 .tint + .dark, .dark + .tint { margin-top: 21px; }
 
 /* ---------- phones: compact hero and one-line fibre rows ---------- */
@@ -500,7 +502,7 @@ html.locked { overflow: hidden; }
 
 /* ---------- fabric sample book ---------- */
 .swatchbook { max-width: 470px; width: 100%; margin-inline: auto; scroll-margin-top: 92px; }
-.book { position: relative; height: clamp(430px, 100vh - 210px, 660px); height: clamp(430px, 100svh - 210px, 660px); perspective: 1900px; cursor: pointer; user-select: none; }
+.book { position: relative; height: clamp(430px, 100vh - 210px, 660px); height: clamp(430px, 100svh - 210px, 660px); touch-action: pan-y; -webkit-user-select: none; cursor: pointer; user-select: none; }
 .book::before { content: ""; position: absolute; inset: -10px -14px -12px -12px; border-radius: 6px 14px 14px 6px; background: linear-gradient(90deg, #2a170f, #5a3320 6%, #4a2a1a); box-shadow: 0 30px 50px rgba(0, 0, 0, .45), inset 0 0 0 1px rgba(216, 184, 120, .45); }
 .book .page { position: absolute; inset: 0; display: flex; flex-direction: column; padding: 6% 6% 4% 11%; color: var(--ink); background: linear-gradient(90deg, rgba(60, 40, 20, .28), rgba(60, 40, 20, 0) 9%), #f4eddd; }
 .book > .page { box-shadow: 3px 0 0 #e4d9c0, 6px 0 0 #cfc2a5; }
@@ -508,14 +510,8 @@ html.locked { overflow: hidden; }
 .cut { flex: 1; min-height: 0; position: relative; filter: drop-shadow(0 6px 7px rgba(40, 25, 10, .38)); }
 .cloth { position: absolute; inset: 0; background-size: cover; background-position: center; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpolygon points='0.00%2C0.00 3.85%2C1.60 7.69%2C0.00 11.54%2C1.60 15.38%2C0.00 19.23%2C1.60 23.08%2C0.00 26.92%2C1.60 30.77%2C0.00 34.62%2C1.60 38.46%2C0.00 42.31%2C1.60 46.15%2C0.00 50.00%2C1.60 53.85%2C0.00 57.69%2C1.60 61.54%2C0.00 65.38%2C1.60 69.23%2C0.00 73.08%2C1.60 76.92%2C0.00 80.77%2C1.60 84.62%2C0.00 88.46%2C1.60 92.31%2C0.00 96.15%2C1.60 100.00%2C0.00 98.70%2C3.12 100.00%2C6.25 98.70%2C9.38 100.00%2C12.50 98.70%2C15.62 100.00%2C18.75 98.70%2C21.88 100.00%2C25.00 98.70%2C28.12 100.00%2C31.25 98.70%2C34.38 100.00%2C37.50 98.70%2C40.62 100.00%2C43.75 98.70%2C46.88 100.00%2C50.00 98.70%2C53.12 100.00%2C56.25 98.70%2C59.38 100.00%2C62.50 98.70%2C65.62 100.00%2C68.75 98.70%2C71.88 100.00%2C75.00 98.70%2C78.12 100.00%2C81.25 98.70%2C84.38 100.00%2C87.50 98.70%2C90.62 100.00%2C93.75 98.70%2C96.88 100.00%2C100.00 96.15%2C98.40 92.31%2C100.00 88.46%2C98.40 84.62%2C100.00 80.77%2C98.40 76.92%2C100.00 73.08%2C98.40 69.23%2C100.00 65.38%2C98.40 61.54%2C100.00 57.69%2C98.40 53.85%2C100.00 50.00%2C98.40 46.15%2C100.00 42.31%2C98.40 38.46%2C100.00 34.62%2C98.40 30.77%2C100.00 26.92%2C98.40 23.08%2C100.00 19.23%2C98.40 15.38%2C100.00 11.54%2C98.40 7.69%2C100.00 3.85%2C98.40 0.00%2C100.00 1.30%2C96.88 0.00%2C93.75 1.30%2C90.62 0.00%2C87.50 1.30%2C84.38 0.00%2C81.25 1.30%2C78.12 0.00%2C75.00 1.30%2C71.88 0.00%2C68.75 1.30%2C65.62 0.00%2C62.50 1.30%2C59.38 0.00%2C56.25 1.30%2C53.12 0.00%2C50.00 1.30%2C46.88 0.00%2C43.75 1.30%2C40.62 0.00%2C37.50 1.30%2C34.38 0.00%2C31.25 1.30%2C28.12 0.00%2C25.00 1.30%2C21.88 0.00%2C18.75 1.30%2C15.62 0.00%2C12.50 1.30%2C9.38 0.00%2C6.25 1.30%2C3.12'/%3E%3C/svg%3E") center / 100% 100% no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpolygon points='0.00%2C0.00 3.85%2C1.60 7.69%2C0.00 11.54%2C1.60 15.38%2C0.00 19.23%2C1.60 23.08%2C0.00 26.92%2C1.60 30.77%2C0.00 34.62%2C1.60 38.46%2C0.00 42.31%2C1.60 46.15%2C0.00 50.00%2C1.60 53.85%2C0.00 57.69%2C1.60 61.54%2C0.00 65.38%2C1.60 69.23%2C0.00 73.08%2C1.60 76.92%2C0.00 80.77%2C1.60 84.62%2C0.00 88.46%2C1.60 92.31%2C0.00 96.15%2C1.60 100.00%2C0.00 98.70%2C3.12 100.00%2C6.25 98.70%2C9.38 100.00%2C12.50 98.70%2C15.62 100.00%2C18.75 98.70%2C21.88 100.00%2C25.00 98.70%2C28.12 100.00%2C31.25 98.70%2C34.38 100.00%2C37.50 98.70%2C40.62 100.00%2C43.75 98.70%2C46.88 100.00%2C50.00 98.70%2C53.12 100.00%2C56.25 98.70%2C59.38 100.00%2C62.50 98.70%2C65.62 100.00%2C68.75 98.70%2C71.88 100.00%2C75.00 98.70%2C78.12 100.00%2C81.25 98.70%2C84.38 100.00%2C87.50 98.70%2C90.62 100.00%2C93.75 98.70%2C96.88 100.00%2C100.00 96.15%2C98.40 92.31%2C100.00 88.46%2C98.40 84.62%2C100.00 80.77%2C98.40 76.92%2C100.00 73.08%2C98.40 69.23%2C100.00 65.38%2C98.40 61.54%2C100.00 57.69%2C98.40 53.85%2C100.00 50.00%2C98.40 46.15%2C100.00 42.31%2C98.40 38.46%2C100.00 34.62%2C98.40 30.77%2C100.00 26.92%2C98.40 23.08%2C100.00 19.23%2C98.40 15.38%2C100.00 11.54%2C98.40 7.69%2C100.00 3.85%2C98.40 0.00%2C100.00 1.30%2C96.88 0.00%2C93.75 1.30%2C90.62 0.00%2C87.50 1.30%2C84.38 0.00%2C81.25 1.30%2C78.12 0.00%2C75.00 1.30%2C71.88 0.00%2C68.75 1.30%2C65.62 0.00%2C62.50 1.30%2C59.38 0.00%2C56.25 1.30%2C53.12 0.00%2C50.00 1.30%2C46.88 0.00%2C43.75 1.30%2C40.62 0.00%2C37.50 1.30%2C34.38 0.00%2C31.25 1.30%2C28.12 0.00%2C25.00 1.30%2C21.88 0.00%2C18.75 1.30%2C15.62 0.00%2C12.50 1.30%2C9.38 0.00%2C6.25 1.30%2C3.12'/%3E%3C/svg%3E") center / 100% 100% no-repeat; }
 /* soft folds, so the piece reads as cloth and not as a flat picture */
-.cloth::after { content: ""; position: absolute; inset: 0; mix-blend-mode: soft-light; background: repeating-linear-gradient(103deg, rgba(0, 0, 0, .55) 0, rgba(255, 255, 255, .7) 14%, rgba(0, 0, 0, .4) 27%, rgba(255, 255, 255, .45) 38%, rgba(0, 0, 0, .55) 52%); background-size: 200% 100%; animation: drape 11s ease-in-out infinite alternate; }
-@keyframes drape { to { background-position: 60% 0; } }
-.flip-leaf { position: absolute; inset: 0; transform-style: preserve-3d; pointer-events: none; }
-.strip { position: absolute; top: 0; height: 100%; transform-origin: left center; transform-style: preserve-3d; }
-.face { position: absolute; inset: 0 -0.6px 0 0; overflow: hidden; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
-.face .page { right: auto; }
-.face::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(42, 26, 12, var(--from, 0)), rgba(42, 26, 12, var(--to, 0))); }
-.face.back { transform: rotateY(180deg); background: #e9dfc8; }
+.page-window { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.page.turning { will-change: transform; }
 .book-bar { display: flex; justify-content: center; align-items: center; gap: 22px; margin: 22px 0 0; }
 .book-bar button { width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(216, 184, 120, .55); background: none; color: inherit; font-size: 1.7rem; line-height: 1; padding-bottom: 5px; cursor: pointer; }
 .book-bar button:hover { background: var(--tussar-soft); color: var(--ink); }
