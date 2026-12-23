@@ -585,13 +585,15 @@ body { background: var(--ivory) url(../img/v2/tex-cream.webp) repeat; background
 @media (max-width: 700px) {
   .hero-film { min-height: clamp(520px, 100svh - 80px, 720px); }
   .hero-film::after { background: linear-gradient(transparent 25%, rgba(14, 11, 8, .82)); }
-  /* phones: tagline and headline sit at the top of the film, the rest stays at the foot */
+  /* phones: tagline, headline and a one-line subtitle sit at the top of the film, the buttons stay at the foot */
   .hero-film { align-items: stretch; }
-  .hero-film::after { background: linear-gradient(rgba(14, 11, 8, .72), rgba(14, 11, 8, .34) 24%, transparent 40%, transparent 52%, rgba(14, 11, 8, .84) 82%); }
-  .hero-film .wrap { display: flex; flex-direction: column; padding-block: 24px 26px; }
-  .hero-film .wrap > div { flex: 1; display: flex; flex-direction: column; align-items: flex-start; }
-  .hero-film .lead { margin-top: auto; }
-  .hero-film .btns { align-self: stretch; }
+  .hero-film::after { background: linear-gradient(rgba(14, 11, 8, .72), rgba(14, 11, 8, .46) 32%, transparent 48%, transparent 66%, rgba(14, 11, 8, .78) 92%); }
+  .hero-film .wrap { display: flex; flex-direction: column; padding-block: 46px 26px; }
+  .hero-film .wrap > div { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto auto auto 1fr; column-gap: 10px; align-items: start; }
+  .hero-film .wrap > div > .eyebrow, .hero-film h1, .hero-film .btns { grid-column: 1 / -1; }
+  .hero-film .lead.clamp:not(.open) { -webkit-line-clamp: 1; line-clamp: 1; }
+  .hero-film .lead + .readmore { margin-top: 3px; justify-self: end; }
+  .hero-film .btns { align-self: end; }
   .hero-film .btns .btn.ghost { color: var(--paper); }
   .hero-film .lead { font-size: .95rem; }
   .hero-film .btns { flex-wrap: nowrap; gap: 8px; }
@@ -605,3 +607,7 @@ body { background: var(--ivory) url(../img/v2/tex-cream.webp) repeat; background
 .line-card { aspect-ratio: auto; display: flex; flex-direction: column; }
 .line-card img { height: auto; aspect-ratio: 5 / 4; object-position: center; }
 .line-card > div { position: static; flex: 1; background: none; padding-top: clamp(18px, 2.4vw, 28px); }
+/* value addition section: one solid deep madder, no cloth texture behind the room pictures */
+.band.dark.studio-band { --studio: #4a1c17; background: var(--studio); }
+.studio-band .stage { box-shadow: 0 0 0 1px rgba(216, 184, 120, .5), 0 0 0 7px var(--studio), 0 0 0 8px rgba(216, 184, 120, .35), 0 36px 70px rgba(0, 0, 0, .4); }
+.studio-band .rooms button[aria-pressed="true"] { color: var(--studio); }
