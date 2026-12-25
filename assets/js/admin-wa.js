@@ -44,7 +44,7 @@ window.WhatsAppPage = (() => {
     const { el, head } = ui;
     const tabs = el("div", { class: "tabs", role: "tablist" }, [["connect", "WhatsApp"], ["crm", `Customers (${people().length})`]].map(([id, text]) =>
       el("button", { type: "button", role: "tab", "aria-selected": String(tab === id), onclick: () => { tab = id; ui.rerender(); } }, text)));
-    return [head("WhatsApp", "Connect your number and keep track of the people who enquire."), tabs, ...(tab === "connect" ? connectTab(ui) : crmTab(ui))];
+    return [head("WhatsApp CRM", "Connect your number and keep track of the people who enquire."), tabs, ...(tab === "connect" ? connectTab(ui) : crmTab(ui))];
   }
 
   /* ---------- tab 1: connect ---------- */

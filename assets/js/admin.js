@@ -139,7 +139,7 @@
       { id: "fibres", label: "Fibres", icon: "leaf", count: () => D.fibres.length },
       { id: "book", label: "Fabric book", icon: "book", count: () => (D.swatches || []).length },
       { id: "rooms", label: "Room views", icon: "image", count: () => (D.studio?.looks || []).length }] },
-    { group: "Customers", items: [{ id: "whatsapp", label: "WhatsApp", icon: "chat" }] },
+    { group: "Customers", items: [{ id: "whatsapp", label: "WhatsApp CRM", icon: "chat" }] },
     { group: "Settings", items: [{ id: "settings", label: "Business details", icon: "gear", form: () => D.settings }] }
   ];
   const flatNav = NAV.flatMap(g => g.items);
