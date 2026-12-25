@@ -614,6 +614,11 @@
   }
   async function publish(cfg, progress) {
     let n = 0;
+    const cur = await api(cfg, "content/site.json"), base = localStorage.getItem("oh-base");
+    if (cur?.content && base) {
+      const live = new TextDecoder().decode(Uint8Array.from(atob(cur.content.replace(/\s/g, "")), c => c.charCodeAt(0)));
+      if (JSON.stringify(JSON.parse(live)) !== base) throw new Error("The website changed after you opened this page. Reload the admin, make your edit again, then publish.");
+    }
     async function uploadPhotos(node) {
       for (const k of Object.keys(node)) {
         const v = node[k];
@@ -627,10 +632,9 @@
     }
     await uploadPhotos(D);
     progress("Publishing your changes…");
-    const cur = await api(cfg, "content/site.json");
     await api(cfg, "content/site.json", { method: "PUT", body: JSON.stringify({ message: "Update website content from admin", content: b64(JSON.stringify(D, null, 2) + "\n"), sha: cur?.sha, branch: cfg.branch }) });
     published = clone(D);
-    localStorage.removeItem("oh-draft"); localStorage.removeItem("oh-base");
+    localStorage.removeItem("oh-draft"); localStorage.setItem("oh-base", JSON.stringify(D));
   }
   function guessRepo() {
     const m = location.hostname.match(/^([^.]+)\.github\.io$/);
@@ -727,7 +731,7 @@
       el("span", { id: "chip", class: "chip ok hide-s" }),
       el("button", { class: "btn ghost", id: "discard", type: "button", title: "Throw away unpublished changes", onclick: async () => {
         if (!(await confirmBox("Discard unpublished changes?", "Your draft will be thrown away and the live website content reloaded.", "Discard draft", true))) return;
-        clearTimeout(timer); localStorage.removeItem("oh-draft"); localStorage.removeItem("oh-base"); D = clone(published); log("Discarded the draft"); render(); toast("Draft discarded");
+        clearTimeout(timer); localStorage.removeItem("oh-draft"); localStorage.setItem("oh-base", JSON.stringify(published)); D = clone(published); log("Discarded the draft"); render(); toast("Draft discarded");
       } }, ico("undo"), el("span", {}, "Discard")),
       el("a", { class: "btn hide-s", href: "index.html?preview=1", target: "oh-preview", onclick: e => { if (!save()) e.preventDefault(); } }, ico("eye"), el("span", {}, "Preview")),
       el("button", { class: "btn primary", type: "button", onclick: openPublish }, ico("upload"), el("span", {}, "Publish")));
@@ -747,12 +751,17 @@
 
   fetch("content/site.json", { cache: "no-store" }).then(r => r.json()).then(data => {
     published = data;
-    const draft = localStorage.getItem("oh-draft"), base = localStorage.getItem("oh-base");
+    let draft = localStorage.getItem("oh-draft");
+    const stale = !!draft && localStorage.getItem("oh-base") !== JSON.stringify(data);
+    if (stale) {
+      try { localStorage.setItem("oh-draft-old", draft); } catch { /* no room for a backup copy */ }
+      localStorage.removeItem("oh-draft"); draft = null;
+    }
     D = draft ? JSON.parse(draft) : clone(data);
     if (!draft) localStorage.setItem("oh-base", JSON.stringify(data));
     route = location.hash.replace(/^#\//, "") || "overview";
     buildShell(); render();
-    if (draft && base && base !== JSON.stringify(data)) toast("You have a draft, but the live site changed since you started it. Use Discard to start from the live version.", "bad");
+    if (stale) toast("The website was updated, so your older draft was set aside. You are now editing the live version.");
     else if (draft && changes().n) toast("Restored your unpublished draft.");
   }).catch(err => { $("#app").textContent = "Could not load the website content. " + err; });
 })();
