@@ -23,8 +23,8 @@
           "inset": "",
           "primaryLabel": "Explore the collection",
           "primaryLink": "scarves.html",
-          "secondaryLabel": "Request samples",
-          "secondaryLink": "contact.html",
+          "secondaryLabel": "Order sample",
+          "secondaryLink": "mailto:biswajeetkiro@gmail.com?subject=Sample%20order&body=Hello%2C%0A%0AI%20would%20like%20to%20order%20samples.%0A%0AFabrics%20or%20scarves%3A%0AQuantity%3A%0AName%3A%0ACountry%3A%0A",
           "video": "assets/video/hero-hd.mp4",
           "videoTall": "assets/video/hero-tall-hd.mp4"
         },
