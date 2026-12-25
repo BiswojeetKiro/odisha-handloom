@@ -56,6 +56,7 @@
     grid2: '<rect x="3" y="3" width="18" height="7" rx="1.5"/><rect x="3" y="14" width="18" height="7" rx="1.5"/>',
     quote: '<path d="M5 7h5v5H7a2 2 0 0 0 2 3M14 7h5v5h-3a2 2 0 0 0 2 3"/>',
     list: '<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/>',
+    chat: '<path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c.3 2.6 2.9 5.2 5.5 5.5l1-1.3-1.8-1-.8.8c-.9-.4-2-1.5-2.4-2.4l.8-.8-1-1.8z"/>',
     flag: '<path d="M5 21V4M5 4h12l-2 4 2 4H5"/>'
   };
   const ico = n => { const t = document.createElement("template"); t.innerHTML = `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${PATHS[n] || PATHS.info}</svg>`; return t.content.firstChild; };
@@ -138,6 +139,7 @@
       { id: "fibres", label: "Fibres", icon: "leaf", count: () => D.fibres.length },
       { id: "book", label: "Fabric book", icon: "book", count: () => (D.swatches || []).length },
       { id: "rooms", label: "Room views", icon: "image", count: () => (D.studio?.looks || []).length }] },
+    { group: "Customers", items: [{ id: "whatsapp", label: "WhatsApp", icon: "chat" }] },
     { group: "Settings", items: [{ id: "settings", label: "Business details", icon: "gear", form: () => D.settings }] }
   ];
   const flatNav = NAV.flatMap(g => g.items);
@@ -587,6 +589,7 @@
     else if (item.id === "products") content = productsView();
     else if (item.id === "fibres") content = fibresView();
     else if (item.id === "book") content = bookView();
+    else if (item.id === "whatsapp") content = window.WhatsAppPage.view({ el, ico, head, field, modal, toast, confirmBox, rerender: render });
     else content = roomsView();
     view().replaceChildren(el("div", { class: "inner" }, ...content));
     paintStatus();
