@@ -498,6 +498,16 @@
     $$(".rv").forEach(el => el.classList.add("in"));
   }
 
+  // visitor counting: only on the published site, never in preview or on this computer
+  function track(id) {
+    if (previewing || !/^G-[A-Z0-9]{4,}$/.test(id || "") || ["localhost", "127.0.0.1"].includes(location.hostname)) return;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    gtag("js", new Date());
+    gtag("config", id);
+    document.head.append(Object.assign(document.createElement("script"), { async: true, src: "https://www.googletagmanager.com/gtag/js?id=" + id }));
+  }
+
   load().then(data => {
     D = data;
     const page = document.body.dataset.page;
@@ -514,6 +524,7 @@
     });
     if (document.readyState === "complete") warm(); else addEventListener("load", warm, { once: true });
     if (previewing) document.body.insertAdjacentHTML("beforeend", '<a class="preview-flag" href="index.html?preview=0">Previewing unpublished draft · Exit</a>');
+    track(data.settings.gaId);
     if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
   }).catch(err => {
     console.error(err);

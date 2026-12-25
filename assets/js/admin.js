@@ -57,6 +57,7 @@
     quote: '<path d="M5 7h5v5H7a2 2 0 0 0 2 3M14 7h5v5h-3a2 2 0 0 0 2 3"/>',
     list: '<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/>',
     chat: '<path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c.3 2.6 2.9 5.2 5.5 5.5l1-1.3-1.8-1-.8.8c-.9-.4-2-1.5-2.4-2.4l.8-.8-1-1.8z"/>',
+    chart: '<path d="M4 20V4M4 20h16M8 16v-5M12 16V8M16 16v-7"/>',
     flag: '<path d="M5 21V4M5 4h12l-2 4 2 4H5"/>'
   };
   const ico = n => { const t = document.createElement("template"); t.innerHTML = `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${PATHS[n] || PATHS.info}</svg>`; return t.content.firstChild; };
@@ -139,6 +140,7 @@
       { id: "fibres", label: "Fibres", icon: "leaf", count: () => D.fibres.length },
       { id: "book", label: "Fabric book", icon: "book", count: () => (D.swatches || []).length },
       { id: "rooms", label: "Room views", icon: "image", count: () => (D.studio?.looks || []).length }] },
+    { group: "Visitors", items: [{ id: "analytics", label: "Analytics", icon: "chart" }] },
     { group: "Customers", items: [{ id: "whatsapp", label: "WhatsApp CRM", icon: "chat" }] },
     { group: "Settings", items: [{ id: "settings", label: "Business details", icon: "gear", form: () => D.settings }] }
   ];
@@ -275,7 +277,7 @@
   }
 
   /* ---------- generic editor ---------- */
-  const HIDE = new Set(["id", "type"]);
+  const HIDE = new Set(["id", "type", "gaId"]);
   function textInput(obj, key, name, hint) {
     const v = obj[key], long = LONG.includes(key) && typeof v === "string" && (v.length > 70 || key === "story" || key === "text" || key === "intro" || key === "summary");
     let input;
@@ -589,6 +591,7 @@
     else if (item.id === "products") content = productsView();
     else if (item.id === "fibres") content = fibresView();
     else if (item.id === "book") content = bookView();
+    else if (item.id === "analytics") content = window.AnalyticsPage.view({ el, ico, head, field, toast, settings: D.settings, changed, rerender: render });
     else if (item.id === "whatsapp") content = window.WhatsAppPage.view({ el, ico, head, field, modal, toast, confirmBox, rerender: render });
     else content = roomsView();
     view().replaceChildren(el("div", { class: "inner" }, ...content));

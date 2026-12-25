@@ -326,3 +326,10 @@ dialog.modal::backdrop { background: rgba(23, 19, 15, .55); backdrop-filter: blu
   .side-foot { padding-block: 6px; gap: 0; }
   .side-foot a, .side-foot button, .side-foot label { padding-block: 3px !important; }
 }
+/* ---------- Analytics page ---------- */
+.an-setup { margin-bottom: 16px; }
+.an-setup summary { display: flex; gap: 10px; align-items: center; padding: 14px 20px; cursor: pointer; font-weight: 650; }
+.an-setup summary small { margin-left: auto; color: var(--muted); font-weight: 500; }
+.an-setup[open] summary { border-bottom: 1px solid var(--line); }
+.an-report { overflow: hidden; }
+.an-report iframe { display: block; width: 100%; height: max(560px, calc(100vh - 230px)); border: 0; }
